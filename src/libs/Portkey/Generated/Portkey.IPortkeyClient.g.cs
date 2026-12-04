@@ -272,6 +272,36 @@ namespace Portkey
         public OcrClient Ocr { get; }
 
         /// <summary>
+        /// Manage organisation sign-in and JWT settings.
+        /// </summary>
+        public OrganisationAuthSettingsClient OrganisationAuthSettings { get; }
+
+        /// <summary>
+        /// Manage and verify organisation email domains.
+        /// </summary>
+        public OrganisationEmailDomainsClient OrganisationEmailDomains { get; }
+
+        /// <summary>
+        /// Manage organisation-wide enforcements.
+        /// </summary>
+        public OrganisationEnforcementsClient OrganisationEnforcements { get; }
+
+        /// <summary>
+        /// Manage organisation SCIM settings and SCIM group mappings.
+        /// </summary>
+        public OrganisationScimClient OrganisationScim { get; }
+
+        /// <summary>
+        /// Manage organisation permissions, data plane security and encryption settings.
+        /// </summary>
+        public OrganisationSecuritySettingsClient OrganisationSecuritySettings { get; }
+
+        /// <summary>
+        /// Retrieve and update organisation settings.
+        /// </summary>
+        public OrganisationSettingsClient OrganisationSettings { get; }
+
+        /// <summary>
         /// Create, List, Retrieve, Update, and Delete prompt partials.
         /// </summary>
         public PromptPartialsClient PromptPartials { get; }

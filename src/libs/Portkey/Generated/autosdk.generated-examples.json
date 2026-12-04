@@ -574,6 +574,182 @@
     },
     {
       "Order": 53,
+      "Title": "Update Organisation Auth Settings",
+      "Slug": "update-organisation-auth-settings",
+      "Description": "Update sign-in settings. Only the fields you send are changed, and at least one field is required.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationAuthSettingsRequest\u003E(\n    @\u0022{\n  \u0022\u0022is_email_enabled\u0022\u0022: true,\n  \u0022\u0022is_social_enabled\u0022\u0022: true\n}\u0022)!;\n\nvar response = await client.OrganisationAuthSettings.PutAdminOrganisationAuthSettingsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationAuthSettings",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 54,
+      "Title": "Update JWT Settings",
+      "Slug": "update-jwt-settings",
+      "Description": "Configure how JWT bearer tokens are verified, using either a remote JWKS URL or an inline public JWKS. At least one of \u0060jwks_url\u0060 or \u0060jwks\u0060 is required.\n\nAvailable on plans that include JWT authentication.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationAuthSettingsJwtRequest\u003E(\n    @\u0022{\n  \u0022\u0022jwks_url\u0022\u0022: \u0022\u0022https://idp.example.com/.well-known/jwks.json\u0022\u0022\n}\u0022)!;\n\nvar response = await client.OrganisationAuthSettings.PutAdminOrganisationAuthSettingsJwtAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationAuthSettingsJwt",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 55,
+      "Title": "Add Email Domain",
+      "Slug": "add-email-domain",
+      "Description": "Add an email domain to the organisation. Public mail provider domains are not accepted. The first domain added becomes the default domain.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.CreateAdminOrganisationAuthSettingsDomainsRequest\u003E(\n    @\u0022{\n  \u0022\u0022domain\u0022\u0022: \u0022\u0022@example.com\u0022\u0022,\n  \u0022\u0022allow_subdomains\u0022\u0022: 0\n}\u0022)!;\n\nvar response = await client.OrganisationEmailDomains.CreateAdminOrganisationAuthSettingsDomainsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "createAdminOrganisationAuthSettingsDomains",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 56,
+      "Title": "Verify Email Domain",
+      "Slug": "verify-email-domain",
+      "Description": "Verify ownership of a domain using a one-time code. Verification takes two calls:\n\n1. Send \u0060email\u0060 (an address on the domain) to receive a verification code. Resend requests are rate limited.\n2. Send the received \u0060verification_code\u0060 to complete verification. Codes expire after a limited time.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "http",
+      "Code": "### Verify Email Domain\nPOST {{host}}/admin/organisation/auth-settings/domains/{{id}}/verify\nx-portkey-api-key: {{api_key}}\nContent-Type: application/json\nAccept: application/json\n\n{\n  \u0022email\u0022: \u0022admin@example.com\u0022\n}\n\n## Responses\n# 200\n# Description: OK\n# Content-Type: application/json\n# 400\n# Description: Invalid request.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid API key.\n# Content-Type: application/json\n# 403\n# Description: The API key lacks the required scope, or the plan does not include the feature.\n# Content-Type: application/json\n# 404\n# Description: Not found.\n# Content-Type: application/json\n# 500\n# Description: Server error.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "createAdminOrganisationAuthSettingsDomainsByIdVerify",
+      "Setup": null
+    },
+    {
+      "Order": 57,
+      "Title": "Update Email Domain",
+      "Slug": "update-email-domain",
+      "Description": "Update auto sign-in or subdomain handling for a domain. At least one field is required. Domain ownership is verified with the verify endpoint.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "http",
+      "Code": "### Update Email Domain\nPUT {{host}}/admin/organisation/auth-settings/domains/{{id}}\nx-portkey-api-key: {{api_key}}\nContent-Type: application/json\nAccept: application/json\n\n{\n  \u0022is_auto_signin\u0022: true\n}\n\n## Responses\n# 200\n# Description: OK\n# Content-Type: application/json\n# 400\n# Description: Invalid request.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid API key.\n# Content-Type: application/json\n# 403\n# Description: The API key lacks the required scope, or the plan does not include the feature.\n# Content-Type: application/json\n# 404\n# Description: Not found.\n# Content-Type: application/json\n# 500\n# Description: Server error.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "putAdminOrganisationAuthSettingsDomainsById",
+      "Setup": null
+    },
+    {
+      "Order": 58,
+      "Title": "Update Data Plane Enforcements",
+      "Slug": "update-data-plane-enforcements",
+      "Description": "Update organisation-wide data plane enforcements. Only the fields you send are changed, and at least one field is required. \u0060debug_log\u0060 is applied to workspaces that have not overridden it.\n\nSetting \u0060cache_ttl\u0060 is available on Enterprise plans and cannot exceed the maximum TTL allowed by your plan; larger values are rejected.\n\nRequires an organisation API key with the \u0060organisation_enforcements.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationEnforcementsDataPlaneRequest\u003E(\n    @\u0022{\n  \u0022\u0022debug_log\u0022\u0022: 1,\n  \u0022\u0022cache_ttl\u0022\u0022: 3600\n}\u0022)!;\n\nvar response = await client.OrganisationEnforcements.PutAdminOrganisationEnforcementsDataPlaneAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationEnforcementsDataPlane",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 59,
+      "Title": "Update Log Export Enforcements",
+      "Slug": "update-log-export-enforcements",
+      "Description": "Replace the list of log fields excluded from exports. The list is replaced as a whole rather than merged, so send the complete list; send \u0060[]\u0060 or \u0060null\u0060 to deny nothing. Duplicates are ignored. Changes apply to workspaces that have not overridden their export settings.\n\nRequires an organisation API key with the \u0060organisation_enforcements.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationEnforcementsLogExportsRequest\u003E(\n    @\u0022{\n  \u0022\u0022denied_fields\u0022\u0022: [\n    \u0022\u0022request\u0022\u0022,\n    \u0022\u0022response\u0022\u0022\n  ]\n}\u0022)!;\n\nvar response = await client.OrganisationEnforcements.PutAdminOrganisationEnforcementsLogExportsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationEnforcementsLogExports",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 60,
+      "Title": "Update Metadata Schema Enforcements",
+      "Slug": "update-metadata-schema-enforcements",
+      "Description": "Update metadata schema enforcement. Only the fields you send are changed, and at least one field is required. Disabling \u0060user_key_metadata\u0060 also disables \u0060user_key_metadata_override\u0060, and the override cannot be enabled while enforcement is off. Changes apply to workspaces that have not overridden them.\n\nRequires an organisation API key with the \u0060organisation_enforcements.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaRequest\u003E(\n    @\u0022{\n  \u0022\u0022user_key_metadata\u0022\u0022: 1,\n  \u0022\u0022user_key_metadata_override\u0022\u0022: 0\n}\u0022)!;\n\nvar response = await client.OrganisationEnforcements.PutAdminOrganisationEnforcementsMetadataSchemaAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationEnforcementsMetadataSchema",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 61,
+      "Title": "Update User API Key Enforcements",
+      "Slug": "update-user-api-key-enforcements",
+      "Description": "Update limits applied to user API keys. Only the fields you send are changed, and at least one field is required. Lowering \u0060user_api_key_count\u0060 is rejected if any user already holds more keys than the new limit. Changes apply to workspaces that have not overridden them, except \u0060default_workspace_user_api_key_auto_create\u0060.\n\nRequires an organisation API key with the \u0060organisation_enforcements.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequest\u003E(\n    @\u0022{\n  \u0022\u0022user_api_key_ttl\u0022\u0022: 86400,\n  \u0022\u0022user_api_key_rotation_period\u0022\u0022: \u0022\u0022monthly\u0022\u0022\n}\u0022)!;\n\nvar response = await client.OrganisationEnforcements.PutAdminOrganisationEnforcementsUserApiKeyAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationEnforcementsUserApiKey",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 62,
+      "Title": "Create SCIM Group Mapping",
+      "Slug": "create-scim-group-mapping",
+      "Description": "Map a SCIM group onto a workspace with a role. Provide either \u0060scim_group_id\u0060 or \u0060scim_group_name\u0060; a group name that does not exist yet is created. Posting the same mapping again returns the existing mapping.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequest\u003E(\n    @\u0022{\n  \u0022\u0022workspace_id\u0022\u0022: \u0022\u0022ws-example\u0022\u0022,\n  \u0022\u0022role\u0022\u0022: \u0022\u0022member\u0022\u0022,\n  \u0022\u0022scim_group_name\u0022\u0022: \u0022\u0022engineering\u0022\u0022\n}\u0022)!;\n\nvar response = await client.OrganisationScim.CreateAdminOrganisationAuthSettingsScimMappingsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "createAdminOrganisationAuthSettingsScimMappings",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 63,
+      "Title": "Update SCIM Settings",
+      "Slug": "update-scim-settings",
+      "Description": "Enable or disable SCIM, configure how SCIM groups map onto workspaces, and restrict sign-in to SCIM-provisioned users. At least one field is required.\n\nEnabling SCIM generates a token that is returned **once** in this response. Disabling SCIM revokes the token and clears the SCIM-only restrictions.\n\nAvailable on plans that include SCIM.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationAuthSettingsScimRequest\u003E(\n    @\u0022{\n  \u0022\u0022scim_enabled\u0022\u0022: true\n}\u0022)!;\n\nvar response = await client.OrganisationScim.PutAdminOrganisationAuthSettingsScimAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationAuthSettingsScim",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 64,
+      "Title": "Update SCIM Group Mapping",
+      "Slug": "update-scim-group-mapping",
+      "Description": "Change the role granted by an existing SCIM group mapping.\n\nRequires an organisation API key with the \u0060organisation_auth.update\u0060 scope.",
+      "Language": "http",
+      "Code": "### Update SCIM Group Mapping\nPUT {{host}}/admin/organisation/auth-settings/scim/mappings/{{id}}\nx-portkey-api-key: {{api_key}}\nContent-Type: application/json\nAccept: application/json\n\n{\n  \u0022role\u0022: \u0022manager\u0022\n}\n\n## Responses\n# 200\n# Description: OK\n# Content-Type: application/json\n# 400\n# Description: Invalid request.\n# Content-Type: application/json\n# 401\n# Description: Missing or invalid API key.\n# Content-Type: application/json\n# 403\n# Description: The API key lacks the required scope, or the plan does not include the feature.\n# Content-Type: application/json\n# 404\n# Description: Not found.\n# Content-Type: application/json\n# 500\n# Description: Server error.\n# Content-Type: application/json",
+      "Format": "http",
+      "OperationId": "putAdminOrganisationAuthSettingsScimMappingsById",
+      "Setup": null
+    },
+    {
+      "Order": 65,
+      "Title": "Update Data Plane Security Settings",
+      "Slug": "update-data-plane-security-settings",
+      "Description": "Update security settings enforced on gateway requests. Only the fields you send are changed.\n\nRequires an organisation API key with the \u0060organisation_security.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneRequest\u003E(\n    @\u0022{\n  \u0022\u0022blockInlineConfig\u0022\u0022: true\n}\u0022)!;\n\nvar response = await client.OrganisationSecuritySettings.PutAdminOrganisationSecuritySettingsDataPlaneAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationSecuritySettingsDataPlane",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 66,
+      "Title": "Update Encryption Settings",
+      "Slug": "update-encryption-settings",
+      "Description": "Set or clear the KMS envelope-encryption configuration. The configuration is replaced as a whole: \u0060region\u0060 and \u0060key_arn\u0060 must both be provided. Send \u0060encryption_settings: null\u0060 to clear it.\n\nAvailable on Enterprise plans.\n\nRequires an organisation API key with the \u0060organisation_security.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationSecuritySettingsEncryptionRequest\u003E(\n    @\u0022{\n  \u0022\u0022encryption_settings\u0022\u0022: {\n    \u0022\u0022region\u0022\u0022: \u0022\u0022us-east-1\u0022\u0022,\n    \u0022\u0022key_arn\u0022\u0022: \u0022\u0022arn:aws:kms:us-east-1:111122223333:key/example-key-id\u0022\u0022\n  }\n}\u0022)!;\n\nvar response = await client.OrganisationSecuritySettings.PutAdminOrganisationSecuritySettingsEncryptionAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationSecuritySettingsEncryption",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 67,
+      "Title": "Update Security Permissions",
+      "Slug": "update-security-permissions",
+      "Description": "Update role-based permission flags. Only the flags you send are changed. Changes also apply to existing workspaces, except for permission groups that are delegated to workspaces through \u0060workspace_overrides\u0060.\n\nSet \u0060workspace_overrides.\u003Cgroup\u003E\u0060 to \u0060true\u0060 to let workspaces manage that group, or \u0060false\u0060 to keep the organisation authoritative. Groups you omit are unchanged.\n\nRequires an organisation API key with the \u0060organisation_security.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationSecuritySettingsPermissionsRequest\u003E(\n    @\u0022{\n  \u0022\u0022membersViewApiKeys\u0022\u0022: true,\n  \u0022\u0022membersWriteApiKeys\u0022\u0022: false\n}\u0022)!;\n\nvar response = await client.OrganisationSecuritySettings.PutAdminOrganisationSecuritySettingsPermissionsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationSecuritySettingsPermissions",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 68,
+      "Title": "Update Organisation Settings",
+      "Slug": "update-organisation-settings",
+      "Description": "Update one or more organisation settings. Only the fields you send are changed, and at least one field is required.\n\nRequires an organisation API key with the \u0060organisation_settings.update\u0060 scope.",
+      "Language": "csharp",
+      "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.PutAdminOrganisationSettingsRequest\u003E(\n    @\u0022{\n  \u0022\u0022name\u0022\u0022: \u0022\u0022Acme Corp\u0022\u0022,\n  \u0022\u0022timezone_id\u0022\u0022: 1\n}\u0022)!;\n\nvar response = await client.OrganisationSettings.PutAdminOrganisationSettingsAsync(\n    request: request\n);",
+      "Format": "sdk",
+      "OperationId": "putAdminOrganisationSettings",
+      "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
+    },
+    {
+      "Order": 69,
       "Title": "Create a Provider",
       "Slug": "create-a-provider",
       "Description": "Generated from OpenAPI examples.",
@@ -584,7 +760,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 54,
+      "Order": 70,
       "Title": "Create Rate Limits Policy",
       "Slug": "createratelimitspolicy",
       "Description": "Create a new rate limits policy to control the rate of requests or tokens consumed per minute, hour, or day.",
@@ -595,7 +771,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 55,
+      "Order": 71,
       "Title": "Delete Rate Limits Policy",
       "Slug": "deleteratelimitspolicy",
       "Description": "Delete a rate limits policy.",
@@ -606,7 +782,7 @@
       "Setup": null
     },
     {
-      "Order": 56,
+      "Order": 72,
       "Title": "Update Rate Limits Policy",
       "Slug": "updateratelimitspolicy",
       "Description": "Update an existing rate limits policy.",
@@ -617,7 +793,7 @@
       "Setup": null
     },
     {
-      "Order": 57,
+      "Order": 73,
       "Title": "Create Usage Limits Policy",
       "Slug": "createusagelimitspolicy",
       "Description": "Create a new usage limits policy to control total usage (cost or tokens) over a period.",
@@ -628,7 +804,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 58,
+      "Order": 74,
       "Title": "Delete Usage Limits Policy",
       "Slug": "deleteusagelimitspolicy",
       "Description": "Archive (soft delete) a usage limits policy.",
@@ -639,7 +815,7 @@
       "Setup": null
     },
     {
-      "Order": 59,
+      "Order": 75,
       "Title": "Reset Usage Limits Policy Entity",
       "Slug": "resetusagelimitspolicyentity",
       "Description": "Reset the current usage for a specific entity in a usage limits policy.",
@@ -650,7 +826,7 @@
       "Setup": null
     },
     {
-      "Order": 60,
+      "Order": 76,
       "Title": "Update Usage Limits Policy",
       "Slug": "updateusagelimitspolicy",
       "Description": "Update an existing usage limits policy.",
@@ -661,7 +837,7 @@
       "Setup": null
     },
     {
-      "Order": 61,
+      "Order": 77,
       "Title": "Invite User",
       "Slug": "invites-create",
       "Description": "Send an invite to user for your organization",
@@ -672,7 +848,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 62,
+      "Order": 78,
       "Title": "Resend Invite",
       "Slug": "resend-invite",
       "Description": "Resend an invite to user for your organization",
@@ -683,7 +859,7 @@
       "Setup": null
     },
     {
-      "Order": 63,
+      "Order": 79,
       "Title": "Delete Invite By ID",
       "Slug": "delete-invite-by-id",
       "Description": "Generated from OpenAPI examples.",
@@ -694,7 +870,7 @@
       "Setup": null
     },
     {
-      "Order": 64,
+      "Order": 80,
       "Title": "Get All Invites",
       "Slug": "get-all-invites",
       "Description": "Generated from OpenAPI examples.",
@@ -705,7 +881,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 65,
+      "Order": 81,
       "Title": "Get Invite",
       "Slug": "get-invite",
       "Description": "Generated from OpenAPI examples.",
@@ -716,7 +892,7 @@
       "Setup": null
     },
     {
-      "Order": 66,
+      "Order": 82,
       "Title": "Remove a user",
       "Slug": "remove-a-user",
       "Description": "Generated from OpenAPI examples.",
@@ -727,7 +903,7 @@
       "Setup": null
     },
     {
-      "Order": 67,
+      "Order": 83,
       "Title": "Get users",
       "Slug": "get-users",
       "Description": "Generated from OpenAPI examples.",
@@ -738,7 +914,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 68,
+      "Order": 84,
       "Title": "Get user",
       "Slug": "get-user",
       "Description": "Generated from OpenAPI examples.",
@@ -749,7 +925,7 @@
       "Setup": null
     },
     {
-      "Order": 69,
+      "Order": 85,
       "Title": "Update user",
       "Slug": "update-user",
       "Description": "Generated from OpenAPI examples.",
@@ -760,7 +936,7 @@
       "Setup": null
     },
     {
-      "Order": 70,
+      "Order": 86,
       "Title": "Create a Virtual Key",
       "Slug": "create-a-virtual-key",
       "Description": "Generated from OpenAPI examples.",
@@ -771,7 +947,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 71,
+      "Order": 87,
       "Title": "Delete a Virtual Key",
       "Slug": "delete-a-virtual-key",
       "Description": "Generated from OpenAPI examples.",
@@ -782,7 +958,7 @@
       "Setup": null
     },
     {
-      "Order": 72,
+      "Order": 88,
       "Title": "List All Virtual Keys",
       "Slug": "list-all-virtual-keys",
       "Description": "Generated from OpenAPI examples.",
@@ -793,7 +969,7 @@
       "Setup": null
     },
     {
-      "Order": 73,
+      "Order": 89,
       "Title": "Get a Virtual Key",
       "Slug": "get-a-virtual-key",
       "Description": "Generated from OpenAPI examples.",
@@ -804,7 +980,7 @@
       "Setup": null
     },
     {
-      "Order": 74,
+      "Order": 90,
       "Title": "Update a Virtual Key",
       "Slug": "update-a-virtual-key",
       "Description": "Generated from OpenAPI examples.",
@@ -815,7 +991,7 @@
       "Setup": null
     },
     {
-      "Order": 75,
+      "Order": 91,
       "Title": "Create Workspace",
       "Slug": "create-workspace",
       "Description": "Generated from OpenAPI examples.",
@@ -826,7 +1002,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 76,
+      "Order": 92,
       "Title": "Create SCIM Group to Workspace Mapping",
       "Slug": "create-scim-group-to-workspace-mapping",
       "Description": "Create a mapping between a SCIM group and a workspace. \nYou can either reference an existing SCIM group by ID, or provide a group name \nto pre-create the SCIM group before the IdP provisions it.",
@@ -837,7 +1013,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 77,
+      "Order": 93,
       "Title": "Delete SCIM Group to Workspace Mapping",
       "Slug": "delete-scim-group-to-workspace-mapping",
       "Description": "Remove a SCIM group to workspace mapping. This archives the mapping but does not delete the SCIM group or workspace.",
@@ -848,7 +1024,7 @@
       "Setup": null
     },
     {
-      "Order": 78,
+      "Order": 94,
       "Title": "Get All Workspaces",
       "Slug": "get-all-workspaces",
       "Description": "Generated from OpenAPI examples.",
@@ -859,7 +1035,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 79,
+      "Order": 95,
       "Title": "List SCIM Group to Workspace Mappings",
       "Slug": "list-scim-group-to-workspace-mappings",
       "Description": "List all mappings between SCIM groups and workspaces for the organisation.\nOptionally filter by workspace, SCIM group, or role.",
@@ -870,7 +1046,7 @@
       "Setup": "This example assumes \u0060using Portkey;\u0060 is in scope and \u0060apiKey\u0060 contains the required credential."
     },
     {
-      "Order": 80,
+      "Order": 96,
       "Title": "Update Workspace",
       "Slug": "update-workspace",
       "Description": "Generated from OpenAPI examples.",
@@ -881,7 +1057,7 @@
       "Setup": null
     },
     {
-      "Order": 81,
+      "Order": 97,
       "Title": "Add workspace member",
       "Slug": "add-workspace-member",
       "Description": "Generated from OpenAPI examples.",
@@ -892,7 +1068,7 @@
       "Setup": null
     },
     {
-      "Order": 82,
+      "Order": 98,
       "Title": "Remove workspace member",
       "Slug": "remove-workspace-member",
       "Description": "Generated from OpenAPI examples.",
@@ -903,7 +1079,7 @@
       "Setup": null
     },
     {
-      "Order": 83,
+      "Order": 99,
       "Title": "Get workspace members",
       "Slug": "get-workspace-members",
       "Description": "Generated from OpenAPI examples.",
@@ -914,7 +1090,7 @@
       "Setup": null
     },
     {
-      "Order": 84,
+      "Order": 100,
       "Title": "Get member",
       "Slug": "get-member",
       "Description": "Generated from OpenAPI examples.",
@@ -925,7 +1101,7 @@
       "Setup": null
     },
     {
-      "Order": 85,
+      "Order": 101,
       "Title": "Update workspace member",
       "Slug": "update-workspace-member",
       "Description": "Generated from OpenAPI examples.",
