@@ -461,6 +461,66 @@ namespace Portkey
         };
 
         /// <summary>
+        /// Manage organisation sign-in and JWT settings.
+        /// </summary>
+        public OrganisationAuthSettingsClient OrganisationAuthSettings => new OrganisationAuthSettingsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Manage and verify organisation email domains.
+        /// </summary>
+        public OrganisationEmailDomainsClient OrganisationEmailDomains => new OrganisationEmailDomainsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Manage organisation-wide enforcements.
+        /// </summary>
+        public OrganisationEnforcementsClient OrganisationEnforcements => new OrganisationEnforcementsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Manage organisation SCIM settings and SCIM group mappings.
+        /// </summary>
+        public OrganisationScimClient OrganisationScim => new OrganisationScimClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Manage organisation permissions, data plane security and encryption settings.
+        /// </summary>
+        public OrganisationSecuritySettingsClient OrganisationSecuritySettings => new OrganisationSecuritySettingsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
+        /// Retrieve and update organisation settings.
+        /// </summary>
+        public OrganisationSettingsClient OrganisationSettings => new OrganisationSettingsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)
+        {
+            ReadResponseAsString = ReadResponseAsString,
+            JsonSerializerContextProvider = JsonSerializerContextProvider,
+            AutoSDKServerConfiguration = AutoSDKServerConfiguration,
+        };
+
+        /// <summary>
         /// Create, List, Retrieve, Update, and Delete prompt partials.
         /// </summary>
         public PromptPartialsClient PromptPartials => new PromptPartialsClient(HttpClient, baseUri: null, authorizations: Authorizations, options: Options)

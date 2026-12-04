@@ -110,6 +110,8 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ModelValueReference))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.Error))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ErrorResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AdminOrganisationError))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AdminOrganisationErrorData))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateInvite))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.WorkspaceInvite>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.WorkspaceInvite))]
@@ -525,8 +527,6 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ComputerToolCallOutputResource), TypeInfoPropertyName = "ComputerToolCallOutputResource2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ComputerToolCallOutputResourceVariant2))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.Content), TypeInfoPropertyName = "Content2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CostsResult))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CostsResultObject), TypeInfoPropertyName = "CostsResultObject2")]
     internal sealed partial class SourceGenerationContextChunk0 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -558,6 +558,8 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CostsResult))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CostsResultObject), TypeInfoPropertyName = "CostsResultObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CostsResultAmount))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.Reasoning))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ReasoningEffort), TypeInfoPropertyName = "ReasoningEffort2")]
@@ -1035,8 +1037,6 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.FileCitationType), TypeInfoPropertyName = "FileCitationType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.FilePathType), TypeInfoPropertyName = "FilePathType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DoneEventEvent), TypeInfoPropertyName = "DoneEventEvent2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DoneEventData), TypeInfoPropertyName = "DoneEventData2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.Batch))]
     internal sealed partial class SourceGenerationContextChunk1 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1068,6 +1068,8 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DoneEventData), TypeInfoPropertyName = "DoneEventData2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.Batch))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.BatchObject), TypeInfoPropertyName = "BatchObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.BatchErrors))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.BatchErrorsDataItem>))]
@@ -1545,8 +1547,6 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.UpdateDeploymentRequestAuthSettings))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentCreateResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentCreateResponseObject), TypeInfoPropertyName = "DeploymentCreateResponseObject2")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItem))]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItemType), TypeInfoPropertyName = "DeploymentListItemType2")]
     internal sealed partial class SourceGenerationContextChunk2 : global::System.Text.Json.Serialization.JsonSerializerContext
     {
     }
@@ -1578,6 +1578,8 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItem))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItemType), TypeInfoPropertyName = "DeploymentListItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItemStatus), TypeInfoPropertyName = "DeploymentListItemStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItemConnectionStatus), TypeInfoPropertyName = "DeploymentListItemConnectionStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeploymentListItemObject), TypeInfoPropertyName = "DeploymentListItemObject2")]
@@ -1668,6 +1670,33 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminWorkspacesRequestDefaults))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateScimWorkspacesRequest))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateScimWorkspacesRequestRole), TypeInfoPropertyName = "CreateScimWorkspacesRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSettingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsRequestSsoSettingsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole), TypeInfoPropertyName = "CreateAdminOrganisationAuthSettingsScimMappingsRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsScimMappingsRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsDomainsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsVerifyRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsRequestWorkspaceOverrides))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionRequestEncryptionSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<int?, string>), TypeInfoPropertyName = "OneOfInt32String2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequest))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsLogExportsRequestDeniedField2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.IList<global::Portkey.CustomLog>>), TypeInfoPropertyName = "OneOfCustomLogIListCustomLog2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.CustomLog>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutLogsExportsRequest))]
@@ -1691,6 +1720,7 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminWorkspacesUsersRole), TypeInfoPropertyName = "GetAdminWorkspacesUsersRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminWorkspacesStatus), TypeInfoPropertyName = "GetAdminWorkspacesStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetScimWorkspacesRole), TypeInfoPropertyName = "GetScimWorkspacesRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsScimMappingsRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpIntegrationsListType), TypeInfoPropertyName = "McpIntegrationsListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpIntegrationCapabilitiesListType), TypeInfoPropertyName = "McpIntegrationCapabilitiesListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpServerCapabilitiesListType), TypeInfoPropertyName = "McpServerCapabilitiesListType2")]
@@ -1779,6 +1809,87 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetScimWorkspacesResponseMapping))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetScimWorkspacesResponseMappingRole), TypeInfoPropertyName = "GetScimWorkspacesResponseMappingRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.DeleteScimWorkspacesResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSettingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSettingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject), TypeInfoPropertyName = "PutAdminOrganisationSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseSsoSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsJwtResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseJwks))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsJwtResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseJwks))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsScimResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseScimSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<int?, bool?>), TypeInfoPropertyName = "OneOfInt32Boolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsScimResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseScimSettings))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject), TypeInfoPropertyName = "CreateAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole), TypeInfoPropertyName = "CreateAdminOrganisationAuthSettingsScimMappingsResponseRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole), TypeInfoPropertyName = "PutAdminOrganisationAuthSettingsScimMappingsResponseRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationAuthSettingsDomainsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject), TypeInfoPropertyName = "CreateAdminOrganisationAuthSettingsDomainsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationSecuritySettingsPermissionsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseWorkspaceOverrides))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject), TypeInfoPropertyName = "PutAdminOrganisationSecuritySettingsPermissionsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseWorkspaceOverrides))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject), TypeInfoPropertyName = "GetAdminOrganisationSecuritySettingsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject), TypeInfoPropertyName = "PutAdminOrganisationSecuritySettingsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject), TypeInfoPropertyName = "GetAdminOrganisationSecuritySettingsEncryptionResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType), TypeInfoPropertyName = "GetAdminOrganisationSecuritySettingsEncryptionResponseType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider), TypeInfoPropertyName = "GetAdminOrganisationSecuritySettingsEncryptionResponseProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject), TypeInfoPropertyName = "PutAdminOrganisationSecuritySettingsEncryptionResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType), TypeInfoPropertyName = "PutAdminOrganisationSecuritySettingsEncryptionResponseType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider), TypeInfoPropertyName = "PutAdminOrganisationSecuritySettingsEncryptionResponseProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsMetadataSchemaResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsMetadataSchemaResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsUserApiKeyResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsUserApiKeyResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsLogExportsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField), TypeInfoPropertyName = "GetAdminOrganisationEnforcementsLogExportsResponseDeniedField2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponse))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsLogExportsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField), TypeInfoPropertyName = "PutAdminOrganisationEnforcementsLogExportsResponseDeniedField2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.McpIntegrationWorkspacesListResponse, global::Portkey.McpIntegrationWorkspacesLegacyResponse>), TypeInfoPropertyName = "OneOfMcpIntegrationWorkspacesListResponseMcpIntegrationWorkspacesLegacyResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateKeysResponse))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateKeysResponseObject), TypeInfoPropertyName = "CreateKeysResponseObject2")]
@@ -1946,6 +2057,37 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnthropicSystemContentVariant2ItemType?), TypeInfoPropertyName = "NullableAnthropicSystemContentVariant2ItemType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnthropicSystemContentVariant2ItemCacheControlType?), TypeInfoPropertyName = "NullableAnthropicSystemContentVariant2ItemCacheControlType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnthropicToolCacheControlType?), TypeInfoPropertyName = "NullableAnthropicToolCacheControlType2")]
+    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_8bdfb68d714d7b89")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_e3b878686b59ca1a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_0ffeca8e0fd10c1e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_fc9fff4902f1d3b1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_95e54e44510b0009")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_d5b932e79734fe15")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>), TypeInfoPropertyName = "CustomHostConfiguration_8eaf0277af18c94c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>), TypeInfoPropertyName = "BasicParameters_7d207863ae46619e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>?), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_2c63885c957eec9f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_88d857ee171edc8e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_4cfbf8c2a0aac51c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeObject, global::Portkey.RunStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDetailsToolCallsFunctionObject_13a1058b9149fee5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_e709669a9d6096a0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>?), TypeInfoPropertyName = "CustomHostConfiguration_772f8ae33ef6038c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>?), TypeInfoPropertyName = "BasicParameters_b9f37200e2abf3e9")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnthropicThinkingConfigType?), TypeInfoPropertyName = "NullableAnthropicThinkingConfigType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(int?))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(double?))]
@@ -2061,37 +2203,6 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateImageEditRequestResponseFormat?), TypeInfoPropertyName = "NullableCreateImageEditRequestResponseFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnyOf<string, global::Portkey.CreateImageVariationRequestModel?>?), TypeInfoPropertyName = "NullableAnyOfStringCreateImageVariationRequestModel2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateImageVariationRequestModel?), TypeInfoPropertyName = "NullableCreateImageVariationRequestModel2")]
-    internal sealed partial class SourceGenerationContextChunk3 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_8bdfb68d714d7b89")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_e3b878686b59ca1a")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_0ffeca8e0fd10c1e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_fc9fff4902f1d3b1")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_95e54e44510b0009")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_d5b932e79734fe15")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>), TypeInfoPropertyName = "CustomHostConfiguration_8eaf0277af18c94c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>), TypeInfoPropertyName = "BasicParameters_7d207863ae46619e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>?), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_2c63885c957eec9f")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_88d857ee171edc8e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_4cfbf8c2a0aac51c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeObject, global::Portkey.RunStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDetailsToolCallsFunctionObject_13a1058b9149fee5")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_e709669a9d6096a0")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>?), TypeInfoPropertyName = "CustomHostConfiguration_772f8ae33ef6038c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>?), TypeInfoPropertyName = "BasicParameters_b9f37200e2abf3e9")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateImageVariationRequestResponseFormat?), TypeInfoPropertyName = "NullableCreateImageVariationRequestResponseFormat2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateImageVariationRequestSize?), TypeInfoPropertyName = "NullableCreateImageVariationRequestSize2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateModelResponseProperties?), TypeInfoPropertyName = "NullableCreateModelResponseProperties2")]
@@ -2462,6 +2573,37 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.UpdateExportResponseObject?), TypeInfoPropertyName = "NullableUpdateExportResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ExportTaskResponseObject?), TypeInfoPropertyName = "NullableExportTaskResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.LogRequestMethod?), TypeInfoPropertyName = "NullableLogRequestMethod2")]
+    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
+    {
+    }
+
+    /// <summary>
+    ///
+    /// </summary>
+    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
+        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
+    )]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_8bdfb68d714d7b89")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_e3b878686b59ca1a")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_0ffeca8e0fd10c1e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_fc9fff4902f1d3b1")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_95e54e44510b0009")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_d5b932e79734fe15")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>), TypeInfoPropertyName = "CustomHostConfiguration_8eaf0277af18c94c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>), TypeInfoPropertyName = "BasicParameters_7d207863ae46619e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>?), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_2c63885c957eec9f")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_88d857ee171edc8e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_4cfbf8c2a0aac51c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeObject, global::Portkey.RunStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDetailsToolCallsFunctionObject_13a1058b9149fee5")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_e709669a9d6096a0")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>?), TypeInfoPropertyName = "CustomHostConfiguration_772f8ae33ef6038c")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>?), TypeInfoPropertyName = "BasicParameters_b9f37200e2abf3e9")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.LogExportsRequestedDataItem?), TypeInfoPropertyName = "NullableLogExportsRequestedDataItem2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AuditLogObjectListRecordMethod?), TypeInfoPropertyName = "NullableAuditLogObjectListRecordMethod2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AuditLogObjectListRecordUserType?), TypeInfoPropertyName = "NullableAuditLogObjectListRecordUserType2")]
@@ -2573,37 +2715,6 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AccessPolicyObject?), TypeInfoPropertyName = "NullableAccessPolicyObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AccessPolicyListItemEffect?), TypeInfoPropertyName = "NullableAccessPolicyListItemEffect2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AccessPolicyListItemStatus?), TypeInfoPropertyName = "NullableAccessPolicyListItemStatus2")]
-    internal sealed partial class SourceGenerationContextChunk4 : global::System.Text.Json.Serialization.JsonSerializerContext
-    {
-    }
-
-    /// <summary>
-    ///
-    /// </summary>
-    [global::System.Text.Json.Serialization.JsonSourceGenerationOptions(
-        DefaultIgnoreCondition = global::System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull
-    )]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_8bdfb68d714d7b89")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_e3b878686b59ca1a")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_0ffeca8e0fd10c1e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_fc9fff4902f1d3b1")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_95e54e44510b0009")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_d5b932e79734fe15")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>), TypeInfoPropertyName = "CustomHostConfiguration_8eaf0277af18c94c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.IList<string?>), TypeInfoPropertyName = "IListString_System_Collections_Generic_IList_string_3")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>), TypeInfoPropertyName = "BasicParameters_7d207863ae46619e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>?), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_2c63885c957eec9f")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_88d857ee171edc8e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy, global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy>?), TypeInfoPropertyName = "CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy_4cfbf8c2a0aac51c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeObject, global::Portkey.RunStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDetailsToolCallsFunctionObject_13a1058b9149fee5")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>?), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_e709669a9d6096a0")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.OpenAIConfiguration, global::Portkey.AnthropicConfiguration, global::Portkey.AzureOpenAIConfiguration, global::Portkey.BedrockConfiguration, global::Portkey.VertexAIConfiguration, global::Portkey.AzureAIConfiguration, global::Portkey.WorkersAIConfiguration, global::Portkey.SageMakerConfiguration?, global::Portkey.HuggingFaceConfiguration, global::Portkey.CortexConfiguration, global::Portkey.CustomHostConfiguration>?), TypeInfoPropertyName = "CustomHostConfiguration_772f8ae33ef6038c")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.JWTParameters, global::Portkey.ModelWhitelistParameters, global::Portkey.RegexMatchParameters, global::Portkey.SentenceCountParameters, global::Portkey.WordCountParameters, global::Portkey.CharacterCountParameters, global::Portkey.JSONSchemaParameters, global::Portkey.JSONKeysParameters, global::Portkey.ContainsParameters, global::Portkey.ValidUrlsParameters, global::Portkey.ContainsCodeParameters, global::Portkey.WebhookParameters, global::Portkey.EndsWithParameters, global::Portkey.UppercaseParameters, global::Portkey.RequiredMetadataKeysParameters, global::Portkey.AllowedRequestTypesParameters, global::Portkey.SydeGuardParameters, global::Portkey.AporiaParameters, global::Portkey.PillarScanParameters, global::Portkey.PatronusParameters, global::Portkey.PatronusCustomParameters, global::Portkey.PortkeyModerationParameters, global::Portkey.PortkeyLanguageParameters, global::Portkey.PortkeyPIIParameters, global::Portkey.MistralModerationParameters, global::Portkey.BedrockGuardParameters, global::Portkey.PromptfooParameters, global::Portkey.AcuvityScanParameters, global::Portkey.AzureContentSafetyParameters, global::Portkey.AzurePIIParameters, global::Portkey.PANWPrismaParameters, global::Portkey.BasicParameters>?), TypeInfoPropertyName = "BasicParameters_b9f37200e2abf3e9")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.ChatCompletionRequestSystemMessage, global::Portkey.ChatCompletionRequestUserMessage, global::Portkey.FineTuneChatCompletionRequestAssistantMessage, global::Portkey.FineTuneChatCompletionRequestFunctionMessage?>>), TypeInfoPropertyName = "FineTuneChatCompletionRequestFunctionMessage_12be480b1039da9e")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject, global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject>>), TypeInfoPropertyName = "RunStepDeltaStepDetailsToolCallsFunctionObject_5640d9ed7ecfcd45")]
-    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<string?>), TypeInfoPropertyName = "ListString_System_Collections_Generic_List_string_3")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AccessPolicyListItemObject?), TypeInfoPropertyName = "NullableAccessPolicyListItemObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnyOf<global::Portkey.OpenAIFinetuneJob, global::Portkey.BedrockFinetuneJob, global::Portkey.PortkeyFinetuneJob>?), TypeInfoPropertyName = "NullableAnyOfOpenAIFinetuneJobBedrockFinetuneJobPortkeyFinetuneJob2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.AnyOf<global::Portkey.OpenAIBatchJob, global::Portkey.BedrockBatchJob, global::Portkey.VertexBatchJob, global::Portkey.PortkeyBatchJob>?), TypeInfoPropertyName = "NullableAnyOfOpenAIBatchJobBedrockBatchJobVertexBatchJobPortkeyBatchJob2")]
@@ -2612,6 +2723,12 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminWorkspacesUsersRequestUserRole?), TypeInfoPropertyName = "NullableCreateAdminWorkspacesUsersRequestUserRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminWorkspacesUsersRequestRole?), TypeInfoPropertyName = "NullablePutAdminWorkspacesUsersRequestRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateScimWorkspacesRequestRole?), TypeInfoPropertyName = "NullableCreateScimWorkspacesRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsRequestSsoSettingsType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole?), TypeInfoPropertyName = "NullableCreateAdminOrganisationAuthSettingsScimMappingsRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsScimMappingsRequestRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<int?, string>?), TypeInfoPropertyName = "NullableOneOfInt32String2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsLogExportsRequestDeniedField2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.IList<global::Portkey.CustomLog>>?), TypeInfoPropertyName = "NullableOneOfCustomLogIListCustomLog2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ListModelsSort?), TypeInfoPropertyName = "NullableListModelsSort2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.ListModelsOrder?), TypeInfoPropertyName = "NullableListModelsOrder2")]
@@ -2632,6 +2749,7 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminWorkspacesUsersRole?), TypeInfoPropertyName = "NullableGetAdminWorkspacesUsersRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminWorkspacesStatus?), TypeInfoPropertyName = "NullableGetAdminWorkspacesStatus2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetScimWorkspacesRole?), TypeInfoPropertyName = "NullableGetScimWorkspacesRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsScimMappingsRole2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpIntegrationsListType?), TypeInfoPropertyName = "NullableMcpIntegrationsListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpIntegrationCapabilitiesListType?), TypeInfoPropertyName = "NullableMcpIntegrationCapabilitiesListType2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.McpServerCapabilitiesListType?), TypeInfoPropertyName = "NullableMcpServerCapabilitiesListType2")]
@@ -2664,6 +2782,45 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetProvidersResponseObject?), TypeInfoPropertyName = "NullableGetProvidersResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetVirtualKeysResponseObject?), TypeInfoPropertyName = "NullableGetVirtualKeysResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetScimWorkspacesResponseMappingRole?), TypeInfoPropertyName = "NullableGetScimWorkspacesResponseMappingRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsJwtResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsJwtResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsScimResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<int?, bool?>?), TypeInfoPropertyName = "NullableOneOfInt32Boolean2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsScimResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject?), TypeInfoPropertyName = "NullableCreateAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole?), TypeInfoPropertyName = "NullableCreateAdminOrganisationAuthSettingsScimMappingsResponseRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsScimMappingsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole?), TypeInfoPropertyName = "NullablePutAdminOrganisationAuthSettingsScimMappingsResponseRole2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationAuthSettingsDomainsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject?), TypeInfoPropertyName = "NullableCreateAdminOrganisationAuthSettingsDomainsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationSecuritySettingsPermissionsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationSecuritySettingsPermissionsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationSecuritySettingsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationSecuritySettingsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationSecuritySettingsEncryptionResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType?), TypeInfoPropertyName = "NullableGetAdminOrganisationSecuritySettingsEncryptionResponseType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider?), TypeInfoPropertyName = "NullableGetAdminOrganisationSecuritySettingsEncryptionResponseProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationSecuritySettingsEncryptionResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType?), TypeInfoPropertyName = "NullablePutAdminOrganisationSecuritySettingsEncryptionResponseType2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider?), TypeInfoPropertyName = "NullablePutAdminOrganisationSecuritySettingsEncryptionResponseProvider2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsDataPlaneResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsMetadataSchemaResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsMetadataSchemaResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsUserApiKeyResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsUserApiKeyResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsLogExportsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField?), TypeInfoPropertyName = "NullableGetAdminOrganisationEnforcementsLogExportsResponseDeniedField2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsLogExportsResponseObject2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField?), TypeInfoPropertyName = "NullablePutAdminOrganisationEnforcementsLogExportsResponseDeniedField2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.McpIntegrationWorkspacesListResponse, global::Portkey.McpIntegrationWorkspacesLegacyResponse>?), TypeInfoPropertyName = "NullableOneOfMcpIntegrationWorkspacesListResponseMcpIntegrationWorkspacesLegacyResponse2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateKeysResponseObject?), TypeInfoPropertyName = "NullableCreateKeysResponseObject2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.CreateAccessPolicyResponseObject?), TypeInfoPropertyName = "NullableCreateAccessPolicyResponseObject2")]
@@ -2862,6 +3019,8 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.CreateVirtualKeysRequestDeploymentConfigItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.PutVirtualKeysRequestDeploymentConfigItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.CreateAdminWorkspacesUsersRequestUser>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.List<global::Portkey.CustomLog>>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.CustomLog>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.CollectionWithDetails>))]
@@ -2876,6 +3035,12 @@ namespace Portkey
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.Providers>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.VirtualKeys>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetScimWorkspacesResponseMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField>))]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.AccessPolicyListItem>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint>))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCostResponseDataPoint>))]
@@ -3069,11 +3234,20 @@ namespace Portkey
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.CreateChatCompletionRequest, global::Portkey.CreateCompletionRequest>());
             options.Converters.Add(new global::Portkey.JsonConverters.AnyOfJsonConverter<global::Portkey.OpenAIFinetuneJob, global::Portkey.BedrockFinetuneJob, global::Portkey.PortkeyFinetuneJob>());
             options.Converters.Add(new global::Portkey.JsonConverters.AnyOfJsonConverter<global::Portkey.OpenAIBatchJob, global::Portkey.BedrockBatchJob, global::Portkey.VertexBatchJob, global::Portkey.PortkeyBatchJob>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, string>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.CustomLog, global::System.Collections.Generic.IList<global::Portkey.CustomLog>>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<string, global::System.Collections.Generic.Dictionary<string, string>>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.CreateChatCompletionResponse, global::Portkey.CreateCompletionResponse>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.CreateTranscriptionResponseJson, global::Portkey.CreateTranscriptionResponseVerboseJson>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.CreateTranslationResponseJson, global::Portkey.CreateTranslationResponseVerboseJson>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
+            options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<int?, bool?>());
             options.Converters.Add(new global::Portkey.JsonConverters.OneOfJsonConverter<global::Portkey.McpIntegrationWorkspacesListResponse, global::Portkey.McpIntegrationWorkspacesLegacyResponse>());
             options.Converters.Add(new global::Portkey.JsonConverters.UnixTimestampJsonConverter());
             options.Converters.Add(new LazyEnumJsonConverterFactory());
@@ -5137,6 +5311,26 @@ namespace Portkey
 
                     || typeToConvert == typeof(global::Portkey.CreateScimWorkspacesRequestRole?)
 
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType?)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField?)
+
                     || typeToConvert == typeof(global::Portkey.ListModelsSort)
 
                     || typeToConvert == typeof(global::Portkey.ListModelsSort?)
@@ -5212,6 +5406,10 @@ namespace Portkey
                     || typeToConvert == typeof(global::Portkey.GetScimWorkspacesRole)
 
                     || typeToConvert == typeof(global::Portkey.GetScimWorkspacesRole?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole?)
 
                     || typeToConvert == typeof(global::Portkey.McpIntegrationsListType)
 
@@ -5324,6 +5522,158 @@ namespace Portkey
                     || typeToConvert == typeof(global::Portkey.GetScimWorkspacesResponseMappingRole)
 
                     || typeToConvert == typeof(global::Portkey.GetScimWorkspacesResponseMappingRole?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole?)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField)
+
+                    || typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject?)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField)
+
+                    || typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField?)
 
                     || typeToConvert == typeof(global::Portkey.CreateKeysResponseObject)
 
@@ -10586,6 +10936,56 @@ namespace Portkey
                     return new global::Portkey.JsonConverters.CreateScimWorkspacesRequestRoleNullableJsonConverter();
                 }
 
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsRequestSsoSettingsTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsRequestSsoSettingsTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsRequestRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole?))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsRequestRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsRequestRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsRequestRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsRequestDeniedFieldJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsRequestDeniedFieldNullableJsonConverter();
+                }
+
                 if (typeToConvert == typeof(global::Portkey.ListModelsSort))
                 {
                     return new global::Portkey.JsonConverters.ListModelsSortJsonConverter();
@@ -10774,6 +11174,16 @@ namespace Portkey
                 if (typeToConvert == typeof(global::Portkey.GetScimWorkspacesRole?))
                 {
                     return new global::Portkey.JsonConverters.GetScimWorkspacesRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsRoleNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Portkey.McpIntegrationsListType))
@@ -11054,6 +11464,386 @@ namespace Portkey
                 if (typeToConvert == typeof(global::Portkey.GetScimWorkspacesResponseMappingRole?))
                 {
                     return new global::Portkey.JsonConverters.GetScimWorkspacesResponseMappingRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSettingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSettingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSettingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSettingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSettingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSettingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsJwtResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsJwtResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsJwtResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsJwtResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsResponseRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole?))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsScimMappingsResponseRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsResponseRoleJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationAuthSettingsScimMappingsResponseRoleNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsDomainsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationAuthSettingsDomainsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsDomainsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.CreateAdminOrganisationAuthSettingsDomainsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsPermissionsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsPermissionsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsPermissionsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsPermissionsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsDataPlaneResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsDataPlaneResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsDataPlaneResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsDataPlaneResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationSecuritySettingsEncryptionResponseProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseTypeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseTypeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseProviderJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationSecuritySettingsEncryptionResponseProviderNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsDataPlaneResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsDataPlaneResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsDataPlaneResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsDataPlaneResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsMetadataSchemaResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsMetadataSchemaResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsMetadataSchemaResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsMetadataSchemaResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsUserApiKeyResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsUserApiKeyResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScopeJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScopeNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsLogExportsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsLogExportsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsLogExportsResponseDeniedFieldJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField?))
+                {
+                    return new global::Portkey.JsonConverters.GetAdminOrganisationEnforcementsLogExportsResponseDeniedFieldNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsResponseObjectJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsResponseObjectNullableJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsResponseDeniedFieldJsonConverter();
+                }
+
+                if (typeToConvert == typeof(global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField?))
+                {
+                    return new global::Portkey.JsonConverters.PutAdminOrganisationEnforcementsLogExportsResponseDeniedFieldNullableJsonConverter();
                 }
 
                 if (typeToConvert == typeof(global::Portkey.CreateKeysResponseObject))

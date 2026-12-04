@@ -338,6803 +338,7247 @@ namespace Portkey
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateInvite? Type75 { get; set; }
+        public global::Portkey.AdminOrganisationError? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceInvite>? Type76 { get; set; }
+        public global::Portkey.AdminOrganisationErrorData? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceInvite? Type77 { get; set; }
+        public global::Portkey.CreateInvite? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InviteRole? Type78 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceInvite>? Type78 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateInviteWorkspaceApiKeyDetails? Type79 { get; set; }
+        public global::Portkey.WorkspaceInvite? Type79 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceInviteRole? Type80 { get; set; }
+        public global::Portkey.InviteRole? Type80 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceInviteType? Type81 { get; set; }
+        public global::Portkey.CreateInviteWorkspaceApiKeyDetails? Type81 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SuccessInvite? Type82 { get; set; }
+        public global::Portkey.WorkspaceInviteRole? Type82 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListModelsResponse? Type83 { get; set; }
+        public global::Portkey.WorkspaceInviteType? Type83 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListModelsResponseObject? Type84 { get; set; }
+        public global::Portkey.SuccessInvite? Type84 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Model>? Type85 { get; set; }
+        public global::Portkey.ListModelsResponse? Type85 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Model? Type86 { get; set; }
+        public global::Portkey.ListModelsResponseObject? Type86 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteModelResponse? Type87 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Model>? Type87 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionRequest? Type88 { get; set; }
+        public global::Portkey.Model? Type88 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateCompletionRequestModel?>? Type89 { get; set; }
+        public global::Portkey.DeleteModelResponse? Type89 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionRequestModel? Type90 { get; set; }
+        public global::Portkey.CreateCompletionRequest? Type90 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<int>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<int>>>? Type91 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateCompletionRequestModel?>? Type91 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<int>? Type92 { get; set; }
+        public global::Portkey.CreateCompletionRequestModel? Type92 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<int>>? Type93 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<string>, global::System.Collections.Generic.IList<int>, global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<int>>>? Type93 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, int>? Type94 { get; set; }
+        public global::System.Collections.Generic.IList<int>? Type94 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type95 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.IList<int>>? Type95 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<string>>? Type96 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, int>? Type96 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionStreamOptions? Type97 { get; set; }
+        public long? Type97 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionResponse? Type98 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<string>>? Type98 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateCompletionResponseChoice>? Type99 { get; set; }
+        public global::Portkey.ChatCompletionStreamOptions? Type99 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionResponseChoice? Type100 { get; set; }
+        public global::Portkey.CreateCompletionResponse? Type100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionResponseChoiceFinishReason? Type101 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateCompletionResponseChoice>? Type101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionResponseChoiceLogprobs? Type102 { get; set; }
+        public global::Portkey.CreateCompletionResponseChoice? Type102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<double>? Type103 { get; set; }
+        public global::Portkey.CreateCompletionResponseChoiceFinishReason? Type103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Collections.Generic.Dictionary<string, double>>? Type104 { get; set; }
+        public global::Portkey.CreateCompletionResponseChoiceLogprobs? Type104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTimeOffset? Type105 { get; set; }
+        public global::System.Collections.Generic.IList<double>? Type105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCompletionResponseObject? Type106 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Collections.Generic.Dictionary<string, double>>? Type106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompletionUsage? Type107 { get; set; }
+        public global::System.DateTimeOffset? Type107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPart? Type108 { get; set; }
+        public global::Portkey.CreateCompletionResponseObject? Type108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartText? Type109 { get; set; }
+        public global::Portkey.CompletionUsage? Type109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartImage? Type110 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPart? Type110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartImageType? Type111 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartText? Type111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartImageImageUrl? Type112 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartImage? Type112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartImageImageUrlDetail? Type113 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartImageType? Type113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessageContentPartTextType? Type114 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartImageImageUrl? Type114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageContentPartThinking? Type115 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartImageImageUrlDetail? Type115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageContentPartThinkingType? Type116 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessageContentPartTextType? Type116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageContentPartRedactedThinking? Type117 { get; set; }
+        public global::Portkey.ChatCompletionMessageContentPartThinking? Type117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageContentPartRedactedThinkingType? Type118 { get; set; }
+        public global::Portkey.ChatCompletionMessageContentPartThinkingType? Type118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestMessage? Type119 { get; set; }
+        public global::Portkey.ChatCompletionMessageContentPartRedactedThinking? Type119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestSystemMessage? Type120 { get; set; }
+        public global::Portkey.ChatCompletionMessageContentPartRedactedThinkingType? Type120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestDeveloperMessage? Type121 { get; set; }
+        public global::Portkey.ChatCompletionRequestMessage? Type121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestUserMessage? Type122 { get; set; }
+        public global::Portkey.ChatCompletionRequestSystemMessage? Type122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestAssistantMessage? Type123 { get; set; }
+        public global::Portkey.ChatCompletionRequestDeveloperMessage? Type123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestToolMessage? Type124 { get; set; }
+        public global::Portkey.ChatCompletionRequestUserMessage? Type124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestFunctionMessage? Type125 { get; set; }
+        public global::Portkey.ChatCompletionRequestAssistantMessage? Type125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestSystemMessageRole? Type126 { get; set; }
+        public global::Portkey.ChatCompletionRequestToolMessage? Type126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestDeveloperMessageRole? Type127 { get; set; }
+        public global::Portkey.ChatCompletionRequestFunctionMessage? Type127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessageContentPart>>? Type128 { get; set; }
+        public global::Portkey.ChatCompletionRequestSystemMessageRole? Type128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessageContentPart>? Type129 { get; set; }
+        public global::Portkey.ChatCompletionRequestDeveloperMessageRole? Type129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestUserMessageRole? Type130 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessageContentPart>>? Type130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestAssistantMessageRole? Type131 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessageContentPart>? Type131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageToolCall>? Type132 { get; set; }
+        public global::Portkey.ChatCompletionRequestUserMessageRole? Type132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestAssistantMessageFunctionCall? Type133 { get; set; }
+        public global::Portkey.ChatCompletionRequestAssistantMessageRole? Type133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchTool? Type134 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageToolCall>? Type134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolType? Type135 { get; set; }
+        public global::Portkey.ChatCompletionRequestAssistantMessageFunctionCall? Type135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.ComparisonFilter, global::Portkey.CompoundFilter>? Type136 { get; set; }
+        public global::Portkey.FileSearchTool? Type136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComparisonFilter? Type137 { get; set; }
+        public global::Portkey.FileSearchToolType? Type137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompoundFilter? Type138 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.ComparisonFilter, global::Portkey.CompoundFilter>? Type138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolRankingOptions? Type139 { get; set; }
+        public global::Portkey.ComparisonFilter? Type139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolRankingOptionsRanker? Type140 { get; set; }
+        public global::Portkey.CompoundFilter? Type140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolCall? Type141 { get; set; }
+        public global::Portkey.FileSearchToolRankingOptions? Type141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolCallType? Type142 { get; set; }
+        public global::Portkey.FileSearchToolRankingOptionsRanker? Type142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolCallStatus? Type143 { get; set; }
+        public global::Portkey.FileSearchToolCall? Type143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.FileSearchToolCallResult>? Type144 { get; set; }
+        public global::Portkey.FileSearchToolCallType? Type144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileSearchToolCallResult? Type145 { get; set; }
+        public global::Portkey.FileSearchToolCallStatus? Type145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileAttributes? Type146 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.FileSearchToolCallResult>? Type146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public float? Type147 { get; set; }
+        public global::Portkey.FileSearchToolCallResult? Type147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuneChatCompletionRequestAssistantMessage? Type148 { get; set; }
+        public global::Portkey.VectorStoreFileAttributes? Type148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuneChatCompletionRequestAssistantMessageRole? Type149 { get; set; }
+        public float? Type149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuneChatCompletionRequestAssistantMessageFunctionCall? Type150 { get; set; }
+        public global::Portkey.FineTuneChatCompletionRequestAssistantMessage? Type150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestToolMessageRole? Type151 { get; set; }
+        public global::Portkey.FineTuneChatCompletionRequestAssistantMessageRole? Type151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRequestFunctionMessageRole? Type152 { get; set; }
+        public global::Portkey.FineTuneChatCompletionRequestAssistantMessageFunctionCall? Type152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuneChatCompletionRequestFunctionMessage? Type153 { get; set; }
+        public global::Portkey.ChatCompletionRequestToolMessageRole? Type153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionParameters? Type154 { get; set; }
+        public global::Portkey.ChatCompletionRequestFunctionMessageRole? Type154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionFunctions? Type155 { get; set; }
+        public global::Portkey.FineTuneChatCompletionRequestFunctionMessage? Type155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionFunctionCallOption? Type156 { get; set; }
+        public global::Portkey.FunctionParameters? Type156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionTool? Type157 { get; set; }
+        public global::Portkey.ChatCompletionFunctions? Type157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionToolType? Type158 { get; set; }
+        public global::Portkey.ChatCompletionFunctionCallOption? Type158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionObject? Type159 { get; set; }
+        public global::Portkey.ChatCompletionTool? Type159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionToolChoiceOption? Type160 { get; set; }
+        public global::Portkey.ChatCompletionToolType? Type160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionToolChoiceOptionEnum? Type161 { get; set; }
+        public global::Portkey.FunctionObject? Type161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionNamedToolChoice? Type162 { get; set; }
+        public global::Portkey.ChatCompletionToolChoiceOption? Type162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionNamedToolChoiceType? Type163 { get; set; }
+        public global::Portkey.ChatCompletionToolChoiceOptionEnum? Type163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionNamedToolChoiceFunction? Type164 { get; set; }
+        public global::Portkey.ChatCompletionNamedToolChoice? Type164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputAudio? Type165 { get; set; }
+        public global::Portkey.ChatCompletionNamedToolChoiceType? Type165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputAudioType? Type166 { get; set; }
+        public global::Portkey.ChatCompletionNamedToolChoiceFunction? Type166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputContent? Type167 { get; set; }
+        public global::Portkey.OutputAudio? Type167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputText? Type168 { get; set; }
+        public global::Portkey.OutputAudioType? Type168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Refusal? Type169 { get; set; }
+        public global::Portkey.OutputContent? Type169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputItem? Type170 { get; set; }
+        public global::Portkey.OutputText? Type170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputMessage? Type171 { get; set; }
+        public global::Portkey.Refusal? Type171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCall? Type172 { get; set; }
+        public global::Portkey.OutputItem? Type172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolCall? Type173 { get; set; }
+        public global::Portkey.OutputMessage? Type173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCall? Type174 { get; set; }
+        public global::Portkey.FunctionToolCall? Type174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningItem? Type175 { get; set; }
+        public global::Portkey.WebSearchToolCall? Type175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputItemDiscriminator? Type176 { get; set; }
+        public global::Portkey.ComputerToolCall? Type176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputItemDiscriminatorType? Type177 { get; set; }
+        public global::Portkey.ReasoningItem? Type177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputMessageType? Type178 { get; set; }
+        public global::Portkey.OutputItemDiscriminator? Type178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputMessageRole? Type179 { get; set; }
+        public global::Portkey.OutputItemDiscriminatorType? Type179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OutputContent>? Type180 { get; set; }
+        public global::Portkey.OutputMessageType? Type180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputMessageStatus? Type181 { get; set; }
+        public global::Portkey.OutputMessageRole? Type181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OutputTextType? Type182 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OutputContent>? Type182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Annotation>? Type183 { get; set; }
+        public global::Portkey.OutputMessageStatus? Type183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Annotation? Type184 { get; set; }
+        public global::Portkey.OutputTextType? Type184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCall? Type185 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Annotation>? Type185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCallType? Type186 { get; set; }
+        public global::Portkey.Annotation? Type186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCallFunction? Type187 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCall? Type187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCallChunk? Type188 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCallType? Type188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCallChunkType? Type189 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCallFunction? Type189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageToolCallChunkFunction? Type190 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCallChunk? Type190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionRole? Type191 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCallChunkType? Type191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionMessageContentBlock? Type192 { get; set; }
+        public global::Portkey.ChatCompletionMessageToolCallChunkFunction? Type192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionResponseMessage? Type193 { get; set; }
+        public global::Portkey.ChatCompletionRole? Type193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionResponseMessageRole? Type194 { get; set; }
+        public global::Portkey.ChatCompletionMessageContentBlock? Type194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionResponseMessageFunctionCall? Type195 { get; set; }
+        public global::Portkey.ChatCompletionResponseMessage? Type195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageContentBlock>? Type196 { get; set; }
+        public global::Portkey.ChatCompletionResponseMessageRole? Type196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionStreamResponseDelta? Type197 { get; set; }
+        public global::Portkey.ChatCompletionResponseMessageFunctionCall? Type197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionStreamResponseDeltaFunctionCall? Type198 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageContentBlock>? Type198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageToolCallChunk>? Type199 { get; set; }
+        public global::Portkey.ChatCompletionStreamResponseDelta? Type199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionStreamResponseDeltaRole? Type200 { get; set; }
+        public global::Portkey.ChatCompletionStreamResponseDeltaFunctionCall? Type200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionRequest? Type201 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionMessageToolCallChunk>? Type201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessage>? Type202 { get; set; }
+        public global::Portkey.ChatCompletionStreamResponseDeltaRole? Type202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateChatCompletionRequestModel?>? Type203 { get; set; }
+        public global::Portkey.CreateChatCompletionRequest? Type203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionRequestModel? Type204 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionRequestMessage>? Type204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.ResponseFormatText, global::Portkey.ResponseFormatJsonSchema, global::Portkey.ResponseFormatJsonObject>? Type205 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateChatCompletionRequestModel?>? Type205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatText? Type206 { get; set; }
+        public global::Portkey.CreateChatCompletionRequestModel? Type206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonSchema? Type207 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.ResponseFormatText, global::Portkey.ResponseFormatJsonSchema, global::Portkey.ResponseFormatJsonObject>? Type207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonObject? Type208 { get; set; }
+        public global::Portkey.ResponseFormatText? Type208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionRequestThinking? Type209 { get; set; }
+        public global::Portkey.ResponseFormatJsonSchema? Type209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionRequestThinkingType? Type210 { get; set; }
+        public global::Portkey.ResponseFormatJsonObject? Type210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTool>? Type211 { get; set; }
+        public global::Portkey.CreateChatCompletionRequestThinking? Type211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionRequestFunctionCall?, global::Portkey.ChatCompletionFunctionCallOption>? Type212 { get; set; }
+        public global::Portkey.CreateChatCompletionRequestThinkingType? Type212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionRequestFunctionCall? Type213 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTool>? Type213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionFunctions>? Type214 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionRequestFunctionCall?, global::Portkey.ChatCompletionFunctionCallOption>? Type214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionResponse? Type215 { get; set; }
+        public global::Portkey.CreateChatCompletionRequestFunctionCall? Type215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionResponseChoice>? Type216 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionFunctions>? Type216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionResponseChoice? Type217 { get; set; }
+        public global::Portkey.CreateChatCompletionResponse? Type217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionResponseChoiceFinishReason? Type218 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionResponseChoice>? Type218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionResponseChoiceLogprobs? Type219 { get; set; }
+        public global::Portkey.CreateChatCompletionResponseChoice? Type219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTokenLogprob>? Type220 { get; set; }
+        public global::Portkey.CreateChatCompletionResponseChoiceFinishReason? Type220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionTokenLogprob? Type221 { get; set; }
+        public global::Portkey.CreateChatCompletionResponseChoiceLogprobs? Type221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionResponseObject? Type222 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTokenLogprob>? Type222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionFunctionResponse? Type223 { get; set; }
+        public global::Portkey.ChatCompletionTokenLogprob? Type223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionFunctionResponseChoice>? Type224 { get; set; }
+        public global::Portkey.CreateChatCompletionResponseObject? Type224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionFunctionResponseChoice? Type225 { get; set; }
+        public global::Portkey.CreateChatCompletionFunctionResponse? Type225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionFunctionResponseChoiceFinishReason? Type226 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionFunctionResponseChoice>? Type226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionFunctionResponseObject? Type227 { get; set; }
+        public global::Portkey.CreateChatCompletionFunctionResponseChoice? Type227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<long>? Type228 { get; set; }
+        public global::Portkey.CreateChatCompletionFunctionResponseChoiceFinishReason? Type228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTokenLogprobTopLogprob>? Type229 { get; set; }
+        public global::Portkey.CreateChatCompletionFunctionResponseObject? Type229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChatCompletionTokenLogprobTopLogprob? Type230 { get; set; }
+        public global::System.Collections.Generic.IList<long>? Type230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListPaginatedFineTuningJobsResponse? Type231 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChatCompletionTokenLogprobTopLogprob>? Type231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJob>? Type232 { get; set; }
+        public global::Portkey.ChatCompletionTokenLogprobTopLogprob? Type232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJob? Type233 { get; set; }
+        public global::Portkey.ListPaginatedFineTuningJobsResponse? Type233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListPaginatedFineTuningJobsResponseObject? Type234 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJob>? Type234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponse? Type235 { get; set; }
+        public global::Portkey.FineTuningJob? Type235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionStreamResponseChoice>? Type236 { get; set; }
+        public global::Portkey.ListPaginatedFineTuningJobsResponseObject? Type236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponseChoice? Type237 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponse? Type237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponseChoiceLogprobs? Type238 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateChatCompletionStreamResponseChoice>? Type238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponseChoiceFinishReason? Type239 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponseChoice? Type239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponseObject? Type240 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponseChoiceLogprobs? Type240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionStreamResponseUsage? Type241 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponseChoiceFinishReason? Type241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateChatCompletionImageResponse? Type242 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponseObject? Type242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequest? Type243 { get; set; }
+        public global::Portkey.CreateChatCompletionStreamResponseUsage? Type243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateImageRequestModel?>? Type244 { get; set; }
+        public global::Portkey.CreateChatCompletionImageResponse? Type244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequestModel? Type245 { get; set; }
+        public global::Portkey.CreateImageRequest? Type245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequestQuality? Type246 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateImageRequestModel?>? Type246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequestResponseFormat? Type247 { get; set; }
+        public global::Portkey.CreateImageRequestModel? Type247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequestSize? Type248 { get; set; }
+        public global::Portkey.CreateImageRequestQuality? Type248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageRequestStyle? Type249 { get; set; }
+        public global::Portkey.CreateImageRequestResponseFormat? Type249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ImagesResponse? Type250 { get; set; }
+        public global::Portkey.CreateImageRequestSize? Type250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Image>? Type251 { get; set; }
+        public global::Portkey.CreateImageRequestStyle? Type251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Image? Type252 { get; set; }
+        public global::Portkey.ImagesResponse? Type252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Includable? Type253 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Image>? Type253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionTool? Type254 { get; set; }
+        public global::Portkey.Image? Type254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolType? Type255 { get; set; }
+        public global::Portkey.Includable? Type255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallType? Type256 { get; set; }
+        public global::Portkey.FunctionTool? Type256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallStatus? Type257 { get; set; }
+        public global::Portkey.FunctionToolType? Type257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallOutput? Type258 { get; set; }
+        public global::Portkey.FunctionToolCallType? Type258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallOutputType? Type259 { get; set; }
+        public global::Portkey.FunctionToolCallStatus? Type259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallOutputStatus? Type260 { get; set; }
+        public global::Portkey.FunctionToolCallOutput? Type260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallOutputResource? Type261 { get; set; }
+        public global::Portkey.FunctionToolCallOutputType? Type261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallOutputResourceVariant2? Type262 { get; set; }
+        public global::Portkey.FunctionToolCallOutputStatus? Type262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallResource? Type263 { get; set; }
+        public global::Portkey.FunctionToolCallOutputResource? Type263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FunctionToolCallResourceVariant2? Type264 { get; set; }
+        public global::Portkey.FunctionToolCallOutputResourceVariant2? Type264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputAudio? Type265 { get; set; }
+        public global::Portkey.FunctionToolCallResource? Type265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputAudioType? Type266 { get; set; }
+        public global::Portkey.FunctionToolCallResourceVariant2? Type266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputAudioFormat? Type267 { get; set; }
+        public global::Portkey.InputAudio? Type267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputContent? Type268 { get; set; }
+        public global::Portkey.InputAudioType? Type268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputText? Type269 { get; set; }
+        public global::Portkey.InputAudioFormat? Type269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputImage? Type270 { get; set; }
+        public global::Portkey.InputContent? Type270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputFile? Type271 { get; set; }
+        public global::Portkey.InputText? Type271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputFileType? Type272 { get; set; }
+        public global::Portkey.InputImage? Type272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputImageType? Type273 { get; set; }
+        public global::Portkey.InputFile? Type273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputImageDetail? Type274 { get; set; }
+        public global::Portkey.InputFileType? Type274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputItem? Type275 { get; set; }
+        public global::Portkey.InputImageType? Type275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EasyInputMessage? Type276 { get; set; }
+        public global::Portkey.InputImageDetail? Type276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Item? Type277 { get; set; }
+        public global::Portkey.InputItem? Type277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemReference? Type278 { get; set; }
+        public global::Portkey.EasyInputMessage? Type278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputItemDiscriminator? Type279 { get; set; }
+        public global::Portkey.Item? Type279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputItemDiscriminatorType? Type280 { get; set; }
+        public global::Portkey.ItemReference? Type280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessage? Type281 { get; set; }
+        public global::Portkey.InputItemDiscriminator? Type281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessageType? Type282 { get; set; }
+        public global::Portkey.InputItemDiscriminatorType? Type282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessageRole? Type283 { get; set; }
+        public global::Portkey.InputMessage? Type283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessageStatus? Type284 { get; set; }
+        public global::Portkey.InputMessageType? Type284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.InputContent>? Type285 { get; set; }
+        public global::Portkey.InputMessageRole? Type285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessageResource? Type286 { get; set; }
+        public global::Portkey.InputMessageStatus? Type286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputMessageResourceVariant2? Type287 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.InputContent>? Type287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InputTextType? Type288 { get; set; }
+        public global::Portkey.InputMessageResource? Type288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageEditRequest? Type289 { get; set; }
+        public global::Portkey.InputMessageResourceVariant2? Type289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public byte[]? Type290 { get; set; }
+        public global::Portkey.InputTextType? Type290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateImageEditRequestModel?>? Type291 { get; set; }
+        public global::Portkey.CreateImageEditRequest? Type291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageEditRequestModel? Type292 { get; set; }
+        public byte[]? Type292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageEditRequestSize? Type293 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateImageEditRequestModel?>? Type293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageEditRequestResponseFormat? Type294 { get; set; }
+        public global::Portkey.CreateImageEditRequestModel? Type294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageVariationRequest? Type295 { get; set; }
+        public global::Portkey.CreateImageEditRequestSize? Type295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateImageVariationRequestModel?>? Type296 { get; set; }
+        public global::Portkey.CreateImageEditRequestResponseFormat? Type296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageVariationRequestModel? Type297 { get; set; }
+        public global::Portkey.CreateImageVariationRequest? Type297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageVariationRequestResponseFormat? Type298 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateImageVariationRequestModel?>? Type298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateImageVariationRequestSize? Type299 { get; set; }
+        public global::Portkey.CreateImageVariationRequestModel? Type299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModelResponseProperties? Type300 { get; set; }
+        public global::Portkey.CreateImageVariationRequestResponseFormat? Type300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelResponseProperties? Type301 { get; set; }
+        public global::Portkey.CreateImageVariationRequestSize? Type301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationRequest? Type302 { get; set; }
+        public global::Portkey.CreateModelResponseProperties? Type302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateModerationRequestModel?>? Type303 { get; set; }
+        public global::Portkey.ModelResponseProperties? Type303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationRequestModel? Type304 { get; set; }
+        public global::Portkey.CreateModerationRequest? Type304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationResponse? Type305 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateModerationRequestModel?>? Type305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateModerationResponseResult>? Type306 { get; set; }
+        public global::Portkey.CreateModerationRequestModel? Type306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationResponseResult? Type307 { get; set; }
+        public global::Portkey.CreateModerationResponse? Type307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationResponseResultCategories? Type308 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateModerationResponseResult>? Type308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateModerationResponseResultCategoryScores? Type309 { get; set; }
+        public global::Portkey.CreateModerationResponseResult? Type309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateResponse? Type310 { get; set; }
+        public global::Portkey.CreateModerationResponseResultCategories? Type310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseProperties? Type311 { get; set; }
+        public global::Portkey.CreateModerationResponseResultCategoryScores? Type311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateResponseVariant3? Type312 { get; set; }
+        public global::Portkey.CreateResponse? Type312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.InputItem>>? Type313 { get; set; }
+        public global::Portkey.ResponseProperties? Type313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.InputItem>? Type314 { get; set; }
+        public global::Portkey.CreateResponseVariant3? Type314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Includable>? Type315 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.InputItem>>? Type315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFilesResponse? Type316 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.InputItem>? Type316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OpenAIFile>? Type317 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Includable>? Type317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFile? Type318 { get; set; }
+        public global::Portkey.ListFilesResponse? Type318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFilesResponseObject? Type319 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OpenAIFile>? Type319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateFileRequest? Type320 { get; set; }
+        public global::Portkey.OpenAIFile? Type320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateFileRequestPurpose? Type321 { get; set; }
+        public global::Portkey.ListFilesResponseObject? Type321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteFileResponse? Type322 { get; set; }
+        public global::Portkey.CreateFileRequest? Type322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteFileResponseObject? Type323 { get; set; }
+        public global::Portkey.CreateFileRequestPurpose? Type323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockFinetuneJob? Type324 { get; set; }
+        public global::Portkey.DeleteFileResponse? Type324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJob? Type325 { get; set; }
+        public global::Portkey.DeleteFileResponseObject? Type325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethod? Type326 { get; set; }
+        public global::Portkey.BedrockFinetuneJob? Type326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethodType? Type327 { get; set; }
+        public global::Portkey.OpenAIFinetuneJob? Type327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethodSupervised? Type328 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethod? Type328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethodSupervisedHyperparameters? Type329 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethodType? Type329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethodDpo? Type330 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethodSupervised? Type330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFinetuneJobMethodDpoHyperparameters? Type331 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethodSupervisedHyperparameters? Type331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockParams? Type332 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethodDpo? Type332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyFinetuneJob? Type333 { get; set; }
+        public global::Portkey.OpenAIFinetuneJobMethodDpoHyperparameters? Type333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyOptions? Type334 { get; set; }
+        public global::Portkey.BedrockParams? Type334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VertexFinetuneJob? Type335 { get; set; }
+        public global::Portkey.PortkeyFinetuneJob? Type335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFineTuningJobEventsResponse? Type336 { get; set; }
+        public global::Portkey.PortkeyOptions? Type336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJobEvent>? Type337 { get; set; }
+        public global::Portkey.VertexFinetuneJob? Type337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobEvent? Type338 { get; set; }
+        public global::Portkey.ListFineTuningJobEventsResponse? Type338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFineTuningJobEventsResponseObject? Type339 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJobEvent>? Type339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFineTuningJobCheckpointsResponse? Type340 { get; set; }
+        public global::Portkey.FineTuningJobEvent? Type340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJobCheckpoint>? Type341 { get; set; }
+        public global::Portkey.ListFineTuningJobEventsResponseObject? Type341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobCheckpoint? Type342 { get; set; }
+        public global::Portkey.ListFineTuningJobCheckpointsResponse? Type342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFineTuningJobCheckpointsResponseObject? Type343 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.FineTuningJobCheckpoint>? Type343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingRequest? Type344 { get; set; }
+        public global::Portkey.FineTuningJobCheckpoint? Type344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateEmbeddingRequestModel?>? Type345 { get; set; }
+        public global::Portkey.ListFineTuningJobCheckpointsResponseObject? Type345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingRequestModel? Type346 { get; set; }
+        public global::Portkey.CreateEmbeddingRequest? Type346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingRequestEncodingFormat? Type347 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateEmbeddingRequestModel?>? Type347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingResponse? Type348 { get; set; }
+        public global::Portkey.CreateEmbeddingRequestModel? Type348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Embedding>? Type349 { get; set; }
+        public global::Portkey.CreateEmbeddingRequestEncodingFormat? Type349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Embedding? Type350 { get; set; }
+        public global::Portkey.CreateEmbeddingResponse? Type350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingResponseObject? Type351 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Embedding>? Type351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEmbeddingResponseUsage? Type352 { get; set; }
+        public global::Portkey.Embedding? Type352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RerankDocument? Type353 { get; set; }
+        public global::Portkey.CreateEmbeddingResponseObject? Type353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RerankDocumentObject? Type354 { get; set; }
+        public global::Portkey.CreateEmbeddingResponseUsage? Type354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRerankRequest? Type355 { get; set; }
+        public global::Portkey.RerankDocument? Type355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RerankDocument>? Type356 { get; set; }
+        public global::Portkey.RerankDocumentObject? Type356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RerankResult? Type357 { get; set; }
+        public global::Portkey.CreateRerankRequest? Type357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RerankResultDocument? Type358 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RerankDocument>? Type358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RerankUsage? Type359 { get; set; }
+        public global::Portkey.RerankResult? Type359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRerankResponse? Type360 { get; set; }
+        public global::Portkey.RerankResultDocument? Type360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRerankResponseObject? Type361 { get; set; }
+        public global::Portkey.RerankUsage? Type361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RerankResult>? Type362 { get; set; }
+        public global::Portkey.CreateRerankResponse? Type362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateOcrRequest? Type363 { get; set; }
+        public global::Portkey.CreateRerankResponseObject? Type363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateOcrRequestDocument? Type364 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RerankResult>? Type364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateOcrRequestDocumentType? Type365 { get; set; }
+        public global::Portkey.CreateOcrRequest? Type365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateOcrResponse? Type366 { get; set; }
+        public global::Portkey.CreateOcrRequestDocument? Type366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OcrPage>? Type367 { get; set; }
+        public global::Portkey.CreateOcrRequestDocumentType? Type367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OcrPage? Type368 { get; set; }
+        public global::Portkey.CreateOcrResponse? Type368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateOcrResponseUsageInfo? Type369 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OcrPage>? Type369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OcrPageImage>? Type370 { get; set; }
+        public global::Portkey.OcrPage? Type370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OcrPageImage? Type371 { get; set; }
+        public global::Portkey.CreateOcrResponseUsageInfo? Type371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionRequest? Type372 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OcrPageImage>? Type372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateTranscriptionRequestModel?>? Type373 { get; set; }
+        public global::Portkey.OcrPageImage? Type373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionRequestModel? Type374 { get; set; }
+        public global::Portkey.CreateTranscriptionRequest? Type374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionRequestResponseFormat? Type375 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateTranscriptionRequestModel?>? Type375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateTranscriptionRequestTimestampGranularitie>? Type376 { get; set; }
+        public global::Portkey.CreateTranscriptionRequestModel? Type376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionRequestTimestampGranularitie? Type377 { get; set; }
+        public global::Portkey.CreateTranscriptionRequestResponseFormat? Type377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionResponseJson? Type378 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateTranscriptionRequestTimestampGranularitie>? Type378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TranscriptionSegment? Type379 { get; set; }
+        public global::Portkey.CreateTranscriptionRequestTimestampGranularitie? Type379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TranscriptionWord? Type380 { get; set; }
+        public global::Portkey.CreateTranscriptionResponseJson? Type380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranscriptionResponseVerboseJson? Type381 { get; set; }
+        public global::Portkey.TranscriptionSegment? Type381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.TranscriptionWord>? Type382 { get; set; }
+        public global::Portkey.TranscriptionWord? Type382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.TranscriptionSegment>? Type383 { get; set; }
+        public global::Portkey.CreateTranscriptionResponseVerboseJson? Type383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranslationRequest? Type384 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.TranscriptionWord>? Type384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateTranslationRequestModel?>? Type385 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.TranscriptionSegment>? Type385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranslationRequestModel? Type386 { get; set; }
+        public global::Portkey.CreateTranslationRequest? Type386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranslationResponseJson? Type387 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateTranslationRequestModel?>? Type387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateTranslationResponseVerboseJson? Type388 { get; set; }
+        public global::Portkey.CreateTranslationRequestModel? Type388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSpeechRequest? Type389 { get; set; }
+        public global::Portkey.CreateTranslationResponseJson? Type389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateSpeechRequestModel?>? Type390 { get; set; }
+        public global::Portkey.CreateTranslationResponseVerboseJson? Type390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSpeechRequestModel? Type391 { get; set; }
+        public global::Portkey.CreateSpeechRequest? Type391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSpeechRequestVoice? Type392 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateSpeechRequestModel?>? Type392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSpeechRequestResponseFormat? Type393 { get; set; }
+        public global::Portkey.CreateSpeechRequestModel? Type393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelObject? Type394 { get; set; }
+        public global::Portkey.CreateSpeechRequestVoice? Type394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Move? Type395 { get; set; }
+        public global::Portkey.CreateSpeechRequestResponseFormat? Type395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MoveType? Type396 { get; set; }
+        public global::Portkey.ModelObject? Type396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFileObject? Type397 { get; set; }
+        public global::Portkey.Move? Type397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFilePurpose? Type398 { get; set; }
+        public global::Portkey.MoveType? Type398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIFileStatus? Type399 { get; set; }
+        public global::Portkey.OpenAIFileObject? Type399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DoubleClick? Type400 { get; set; }
+        public global::Portkey.OpenAIFilePurpose? Type400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DoubleClickType? Type401 { get; set; }
+        public global::Portkey.OpenAIFileStatus? Type401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Drag? Type402 { get; set; }
+        public global::Portkey.DoubleClick? Type402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DragType? Type403 { get; set; }
+        public global::Portkey.DoubleClickType? Type403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Coordinate>? Type404 { get; set; }
+        public global::Portkey.Drag? Type404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Coordinate? Type405 { get; set; }
+        public global::Portkey.DragType? Type405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EasyInputMessageRole? Type406 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Coordinate>? Type406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.InputContent>>? Type407 { get; set; }
+        public global::Portkey.Coordinate? Type407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EasyInputMessageType? Type408 { get; set; }
+        public global::Portkey.EasyInputMessageRole? Type408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EmbeddingObject? Type409 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.InputContent>>? Type409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobError? Type410 { get; set; }
+        public global::Portkey.EasyInputMessageType? Type410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobHyperparameters? Type411 { get; set; }
+        public global::Portkey.EmbeddingObject? Type411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.FineTuningJobHyperparametersNEpochs?, int?>? Type412 { get; set; }
+        public global::Portkey.FineTuningJobError? Type412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobHyperparametersNEpochs? Type413 { get; set; }
+        public global::Portkey.FineTuningJobHyperparameters? Type413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobObject? Type414 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.FineTuningJobHyperparametersNEpochs?, int?>? Type414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobStatus? Type415 { get; set; }
+        public global::Portkey.FineTuningJobHyperparametersNEpochs? Type415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.FineTuningIntegration>? Type416 { get; set; }
+        public global::Portkey.FineTuningJobObject? Type416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningIntegration? Type417 { get; set; }
+        public global::Portkey.FineTuningJobStatus? Type417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningIntegrationType? Type418 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.FineTuningIntegration>? Type418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningIntegrationWandb? Type419 { get; set; }
+        public global::Portkey.FineTuningIntegration? Type419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobEventLevel? Type420 { get; set; }
+        public global::Portkey.FineTuningIntegrationType? Type420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobEventObject? Type421 { get; set; }
+        public global::Portkey.FineTuningIntegrationWandb? Type421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobCheckpointMetrics? Type422 { get; set; }
+        public global::Portkey.FineTuningJobEventLevel? Type422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FineTuningJobCheckpointObject? Type423 { get; set; }
+        public global::Portkey.FineTuningJobEventObject? Type423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FinetuneChatRequestInput? Type424 { get; set; }
+        public global::Portkey.FineTuningJobCheckpointMetrics? Type424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FinetuneCompletionRequestInput? Type425 { get; set; }
+        public global::Portkey.FineTuningJobCheckpointObject? Type425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Click? Type426 { get; set; }
+        public global::Portkey.FinetuneChatRequestInput? Type426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ClickType? Type427 { get; set; }
+        public global::Portkey.FinetuneCompletionRequestInput? Type427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ClickButton? Type428 { get; set; }
+        public global::Portkey.Click? Type428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterFileOutput? Type429 { get; set; }
+        public global::Portkey.ClickType? Type429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterFileOutputType? Type430 { get; set; }
+        public global::Portkey.ClickButton? Type430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CodeInterpreterFileOutputFile>? Type431 { get; set; }
+        public global::Portkey.CodeInterpreterFileOutput? Type431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterFileOutputFile? Type432 { get; set; }
+        public global::Portkey.CodeInterpreterFileOutputType? Type432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterTextOutput? Type433 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CodeInterpreterFileOutputFile>? Type433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterTextOutputType? Type434 { get; set; }
+        public global::Portkey.CodeInterpreterFileOutputFile? Type434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterTool? Type435 { get; set; }
+        public global::Portkey.CodeInterpreterTextOutput? Type435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterToolType? Type436 { get; set; }
+        public global::Portkey.CodeInterpreterTextOutputType? Type436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterToolCall? Type437 { get; set; }
+        public global::Portkey.CodeInterpreterTool? Type437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterToolCallType? Type438 { get; set; }
+        public global::Portkey.CodeInterpreterToolType? Type438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterToolCallStatus? Type439 { get; set; }
+        public global::Portkey.CodeInterpreterToolCall? Type439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CodeInterpreterToolOutput>? Type440 { get; set; }
+        public global::Portkey.CodeInterpreterToolCallType? Type440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CodeInterpreterToolOutput? Type441 { get; set; }
+        public global::Portkey.CodeInterpreterToolCallStatus? Type441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComparisonFilterType? Type442 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CodeInterpreterToolOutput>? Type442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, double?, bool?>? Type443 { get; set; }
+        public global::Portkey.CodeInterpreterToolOutput? Type443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompleteUploadRequest? Type444 { get; set; }
+        public global::Portkey.ComparisonFilterType? Type444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompletionUsageCompletionTokensDetails? Type445 { get; set; }
+        public global::Portkey.OneOf<string, double?, bool?>? Type445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompletionUsagePromptTokensDetails? Type446 { get; set; }
+        public global::Portkey.CompleteUploadRequest? Type446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CompoundFilterType? Type447 { get; set; }
+        public global::Portkey.CompletionUsageCompletionTokensDetails? Type447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ComparisonFilter, object>>? Type448 { get; set; }
+        public global::Portkey.CompletionUsagePromptTokensDetails? Type448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.ComparisonFilter, object>? Type449 { get; set; }
+        public global::Portkey.CompoundFilterType? Type449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerAction? Type450 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.ComparisonFilter, object>>? Type450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.KeyPress? Type451 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.ComparisonFilter, object>? Type451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Screenshot? Type452 { get; set; }
+        public global::Portkey.ComputerAction? Type452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Scroll? Type453 { get; set; }
+        public global::Portkey.KeyPress? Type453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Type? Type454 { get; set; }
+        public global::Portkey.Screenshot? Type454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Wait? Type455 { get; set; }
+        public global::Portkey.Scroll? Type455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerScreenshotImage? Type456 { get; set; }
+        public global::Portkey.Type? Type456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerScreenshotImageType? Type457 { get; set; }
+        public global::Portkey.Wait? Type457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerTool? Type458 { get; set; }
+        public global::Portkey.ComputerScreenshotImage? Type458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolType? Type459 { get; set; }
+        public global::Portkey.ComputerScreenshotImageType? Type459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolEnvironment? Type460 { get; set; }
+        public global::Portkey.ComputerTool? Type460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallType? Type461 { get; set; }
+        public global::Portkey.ComputerToolType? Type461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ComputerToolCallSafetyCheck>? Type462 { get; set; }
+        public global::Portkey.ComputerToolEnvironment? Type462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallSafetyCheck? Type463 { get; set; }
+        public global::Portkey.ComputerToolCallType? Type463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallStatus? Type464 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ComputerToolCallSafetyCheck>? Type464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallOutput? Type465 { get; set; }
+        public global::Portkey.ComputerToolCallSafetyCheck? Type465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallOutputType? Type466 { get; set; }
+        public global::Portkey.ComputerToolCallStatus? Type466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallOutputStatus? Type467 { get; set; }
+        public global::Portkey.ComputerToolCallOutput? Type467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallOutputResource? Type468 { get; set; }
+        public global::Portkey.ComputerToolCallOutputType? Type468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ComputerToolCallOutputResourceVariant2? Type469 { get; set; }
+        public global::Portkey.ComputerToolCallOutputStatus? Type469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Content? Type470 { get; set; }
+        public global::Portkey.ComputerToolCallOutputResource? Type470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CostsResult? Type471 { get; set; }
+        public global::Portkey.ComputerToolCallOutputResourceVariant2? Type471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CostsResultObject? Type472 { get; set; }
+        public global::Portkey.Content? Type472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CostsResultAmount? Type473 { get; set; }
+        public global::Portkey.CostsResult? Type473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Reasoning? Type474 { get; set; }
+        public global::Portkey.CostsResultObject? Type474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningEffort? Type475 { get; set; }
+        public global::Portkey.CostsResultAmount? Type475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningGenerateSummary? Type476 { get; set; }
+        public global::Portkey.Reasoning? Type476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningItemType? Type477 { get; set; }
+        public global::Portkey.ReasoningEffort? Type477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ReasoningItemSummaryItem>? Type478 { get; set; }
+        public global::Portkey.ReasoningGenerateSummary? Type478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningItemSummaryItem? Type479 { get; set; }
+        public global::Portkey.ReasoningItemType? Type479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningItemSummaryItemType? Type480 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ReasoningItemSummaryItem>? Type480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ReasoningItemStatus? Type481 { get; set; }
+        public global::Portkey.ReasoningItemSummaryItem? Type481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RefusalType? Type482 { get; set; }
+        public global::Portkey.ReasoningItemSummaryItemType? Type482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Response? Type483 { get; set; }
+        public global::Portkey.ReasoningItemStatus? Type483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseVariant3? Type484 { get; set; }
+        public global::Portkey.RefusalType? Type484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseVariant3Object? Type485 { get; set; }
+        public global::Portkey.Response? Type485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseVariant3Status? Type486 { get; set; }
+        public global::Portkey.ResponseVariant3? Type486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseError? Type487 { get; set; }
+        public global::Portkey.ResponseVariant3Object? Type487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseVariant3IncompleteDetails? Type488 { get; set; }
+        public global::Portkey.ResponseVariant3Status? Type488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseVariant3IncompleteDetailsReason? Type489 { get; set; }
+        public global::Portkey.ResponseError? Type489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OutputItem>? Type490 { get; set; }
+        public global::Portkey.ResponseVariant3IncompleteDetails? Type490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseUsage? Type491 { get; set; }
+        public global::Portkey.ResponseVariant3IncompleteDetailsReason? Type491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioDeltaEvent? Type492 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OutputItem>? Type492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioDeltaEventType? Type493 { get; set; }
+        public global::Portkey.ResponseUsage? Type493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioDoneEvent? Type494 { get; set; }
+        public global::Portkey.ResponseAudioDeltaEvent? Type494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioDoneEventType? Type495 { get; set; }
+        public global::Portkey.ResponseAudioDeltaEventType? Type495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioTranscriptDeltaEvent? Type496 { get; set; }
+        public global::Portkey.ResponseAudioDoneEvent? Type496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioTranscriptDeltaEventType? Type497 { get; set; }
+        public global::Portkey.ResponseAudioDoneEventType? Type497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioTranscriptDoneEvent? Type498 { get; set; }
+        public global::Portkey.ResponseAudioTranscriptDeltaEvent? Type498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseAudioTranscriptDoneEventType? Type499 { get; set; }
+        public global::Portkey.ResponseAudioTranscriptDeltaEventType? Type499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCodeDeltaEvent? Type500 { get; set; }
+        public global::Portkey.ResponseAudioTranscriptDoneEvent? Type500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCodeDeltaEventType? Type501 { get; set; }
+        public global::Portkey.ResponseAudioTranscriptDoneEventType? Type501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCodeDoneEvent? Type502 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCodeDeltaEvent? Type502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCodeDoneEventType? Type503 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCodeDeltaEventType? Type503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCompletedEvent? Type504 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCodeDoneEvent? Type504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallCompletedEventType? Type505 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCodeDoneEventType? Type505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallInProgressEvent? Type506 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCompletedEvent? Type506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallInProgressEventType? Type507 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallCompletedEventType? Type507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallInterpretingEvent? Type508 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallInProgressEvent? Type508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCodeInterpreterCallInterpretingEventType? Type509 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallInProgressEventType? Type509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCompletedEvent? Type510 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallInterpretingEvent? Type510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCompletedEventType? Type511 { get; set; }
+        public global::Portkey.ResponseCodeInterpreterCallInterpretingEventType? Type511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseContentPartAddedEvent? Type512 { get; set; }
+        public global::Portkey.ResponseCompletedEvent? Type512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseContentPartAddedEventType? Type513 { get; set; }
+        public global::Portkey.ResponseCompletedEventType? Type513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseContentPartDoneEvent? Type514 { get; set; }
+        public global::Portkey.ResponseContentPartAddedEvent? Type514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseContentPartDoneEventType? Type515 { get; set; }
+        public global::Portkey.ResponseContentPartAddedEventType? Type515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCreatedEvent? Type516 { get; set; }
+        public global::Portkey.ResponseContentPartDoneEvent? Type516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseCreatedEventType? Type517 { get; set; }
+        public global::Portkey.ResponseContentPartDoneEventType? Type517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseErrorCode? Type518 { get; set; }
+        public global::Portkey.ResponseCreatedEvent? Type518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseErrorEvent? Type519 { get; set; }
+        public global::Portkey.ResponseCreatedEventType? Type519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseErrorEventType? Type520 { get; set; }
+        public global::Portkey.ResponseErrorCode? Type520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFailedEvent? Type521 { get; set; }
+        public global::Portkey.ResponseErrorEvent? Type521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFailedEventType? Type522 { get; set; }
+        public global::Portkey.ResponseErrorEventType? Type522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallCompletedEvent? Type523 { get; set; }
+        public global::Portkey.ResponseFailedEvent? Type523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallCompletedEventType? Type524 { get; set; }
+        public global::Portkey.ResponseFailedEventType? Type524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallInProgressEvent? Type525 { get; set; }
+        public global::Portkey.ResponseFileSearchCallCompletedEvent? Type525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallInProgressEventType? Type526 { get; set; }
+        public global::Portkey.ResponseFileSearchCallCompletedEventType? Type526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallSearchingEvent? Type527 { get; set; }
+        public global::Portkey.ResponseFileSearchCallInProgressEvent? Type527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFileSearchCallSearchingEventType? Type528 { get; set; }
+        public global::Portkey.ResponseFileSearchCallInProgressEventType? Type528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonObjectType? Type529 { get; set; }
+        public global::Portkey.ResponseFileSearchCallSearchingEvent? Type529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonSchemaType? Type530 { get; set; }
+        public global::Portkey.ResponseFileSearchCallSearchingEventType? Type530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonSchemaJsonSchema? Type531 { get; set; }
+        public global::Portkey.ResponseFormatJsonObjectType? Type531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatJsonSchemaSchema? Type532 { get; set; }
+        public global::Portkey.ResponseFormatJsonSchemaType? Type532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFormatTextType? Type533 { get; set; }
+        public global::Portkey.ResponseFormatJsonSchemaJsonSchema? Type533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFunctionCallArgumentsDeltaEvent? Type534 { get; set; }
+        public global::Portkey.ResponseFormatJsonSchemaSchema? Type534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFunctionCallArgumentsDeltaEventType? Type535 { get; set; }
+        public global::Portkey.ResponseFormatTextType? Type535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFunctionCallArgumentsDoneEvent? Type536 { get; set; }
+        public global::Portkey.ResponseFunctionCallArgumentsDeltaEvent? Type536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseFunctionCallArgumentsDoneEventType? Type537 { get; set; }
+        public global::Portkey.ResponseFunctionCallArgumentsDeltaEventType? Type537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseInProgressEvent? Type538 { get; set; }
+        public global::Portkey.ResponseFunctionCallArgumentsDoneEvent? Type538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseInProgressEventType? Type539 { get; set; }
+        public global::Portkey.ResponseFunctionCallArgumentsDoneEventType? Type539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseIncompleteEvent? Type540 { get; set; }
+        public global::Portkey.ResponseInProgressEvent? Type540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseIncompleteEventType? Type541 { get; set; }
+        public global::Portkey.ResponseInProgressEventType? Type541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseItemList? Type542 { get; set; }
+        public global::Portkey.ResponseIncompleteEvent? Type542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseItemListObject? Type543 { get; set; }
+        public global::Portkey.ResponseIncompleteEventType? Type543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ItemResource>? Type544 { get; set; }
+        public global::Portkey.ResponseItemList? Type544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemResource? Type545 { get; set; }
+        public global::Portkey.ResponseItemListObject? Type545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ResponseModalitie>? Type546 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ItemResource>? Type546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseModalitie? Type547 { get; set; }
+        public global::Portkey.ItemResource? Type547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ResponseModalitiesTextOnlyItem>? Type548 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ResponseModalitie>? Type548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseModalitiesTextOnlyItem? Type549 { get; set; }
+        public global::Portkey.ResponseModalitie? Type549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseOutputItemAddedEvent? Type550 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ResponseModalitiesTextOnlyItem>? Type550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseOutputItemAddedEventType? Type551 { get; set; }
+        public global::Portkey.ResponseModalitiesTextOnlyItem? Type551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseOutputItemDoneEvent? Type552 { get; set; }
+        public global::Portkey.ResponseOutputItemAddedEvent? Type552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseOutputItemDoneEventType? Type553 { get; set; }
+        public global::Portkey.ResponseOutputItemAddedEventType? Type553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponsePropertiesText? Type554 { get; set; }
+        public global::Portkey.ResponseOutputItemDoneEvent? Type554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TextResponseFormatConfiguration? Type555 { get; set; }
+        public global::Portkey.ResponseOutputItemDoneEventType? Type555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Tool>? Type556 { get; set; }
+        public global::Portkey.ResponsePropertiesText? Type556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Tool? Type557 { get; set; }
+        public global::Portkey.TextResponseFormatConfiguration? Type557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.ToolChoiceOptions?, global::Portkey.ToolChoiceTypes, global::Portkey.ToolChoiceFunction>? Type558 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Tool>? Type558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ToolChoiceOptions? Type559 { get; set; }
+        public global::Portkey.Tool? Type559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ToolChoiceTypes? Type560 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.ToolChoiceOptions?, global::Portkey.ToolChoiceTypes, global::Portkey.ToolChoiceFunction>? Type560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ToolChoiceFunction? Type561 { get; set; }
+        public global::Portkey.ToolChoiceOptions? Type561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponsePropertiesTruncation? Type562 { get; set; }
+        public global::Portkey.ToolChoiceTypes? Type562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseRefusalDeltaEvent? Type563 { get; set; }
+        public global::Portkey.ToolChoiceFunction? Type563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseRefusalDeltaEventType? Type564 { get; set; }
+        public global::Portkey.ResponsePropertiesTruncation? Type564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseRefusalDoneEvent? Type565 { get; set; }
+        public global::Portkey.ResponseRefusalDeltaEvent? Type565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseRefusalDoneEventType? Type566 { get; set; }
+        public global::Portkey.ResponseRefusalDeltaEventType? Type566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseStreamEvent? Type567 { get; set; }
+        public global::Portkey.ResponseRefusalDoneEvent? Type567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextAnnotationDeltaEvent? Type568 { get; set; }
+        public global::Portkey.ResponseRefusalDoneEventType? Type568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextDeltaEvent? Type569 { get; set; }
+        public global::Portkey.ResponseStreamEvent? Type569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextDoneEvent? Type570 { get; set; }
+        public global::Portkey.ResponseTextAnnotationDeltaEvent? Type570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallCompletedEvent? Type571 { get; set; }
+        public global::Portkey.ResponseTextDeltaEvent? Type571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallInProgressEvent? Type572 { get; set; }
+        public global::Portkey.ResponseTextDoneEvent? Type572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallSearchingEvent? Type573 { get; set; }
+        public global::Portkey.ResponseWebSearchCallCompletedEvent? Type573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseStreamEventDiscriminator? Type574 { get; set; }
+        public global::Portkey.ResponseWebSearchCallInProgressEvent? Type574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseStreamEventDiscriminatorType? Type575 { get; set; }
+        public global::Portkey.ResponseWebSearchCallSearchingEvent? Type575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextAnnotationDeltaEventType? Type576 { get; set; }
+        public global::Portkey.ResponseStreamEventDiscriminator? Type576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextDeltaEventType? Type577 { get; set; }
+        public global::Portkey.ResponseStreamEventDiscriminatorType? Type577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseTextDoneEventType? Type578 { get; set; }
+        public global::Portkey.ResponseTextAnnotationDeltaEventType? Type578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseUsageInputTokensDetails? Type579 { get; set; }
+        public global::Portkey.ResponseTextDeltaEventType? Type579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseUsageOutputTokensDetails? Type580 { get; set; }
+        public global::Portkey.ResponseTextDoneEventType? Type580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallCompletedEventType? Type581 { get; set; }
+        public global::Portkey.ResponseUsageInputTokensDetails? Type581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallInProgressEventType? Type582 { get; set; }
+        public global::Portkey.ResponseUsageOutputTokensDetails? Type582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ResponseWebSearchCallSearchingEventType? Type583 { get; set; }
+        public global::Portkey.ResponseWebSearchCallCompletedEventType? Type583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunCompletionUsage? Type584 { get; set; }
+        public global::Portkey.ResponseWebSearchCallInProgressEventType? Type584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepCompletionUsage? Type585 { get; set; }
+        public global::Portkey.ResponseWebSearchCallSearchingEventType? Type585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiResponseFormatOption? Type586 { get; set; }
+        public global::Portkey.RunCompletionUsage? Type586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiResponseFormatOptionEnum? Type587 { get; set; }
+        public global::Portkey.RunStepCompletionUsage? Type587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiResponseFormat? Type588 { get; set; }
+        public global::Portkey.AssistantsApiResponseFormatOption? Type588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiResponseFormatType? Type589 { get; set; }
+        public global::Portkey.AssistantsApiResponseFormatOptionEnum? Type589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileCitation? Type590 { get; set; }
+        public global::Portkey.AssistantsApiResponseFormat? Type590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UrlCitation? Type591 { get; set; }
+        public global::Portkey.AssistantsApiResponseFormatType? Type591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FilePath? Type592 { get; set; }
+        public global::Portkey.FileCitation? Type592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantObject? Type593 { get; set; }
+        public global::Portkey.UrlCitation? Type593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantObjectObject? Type594 { get; set; }
+        public global::Portkey.FilePath? Type594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearch, global::Portkey.AssistantToolsFunction>>? Type595 { get; set; }
+        public global::Portkey.AssistantObject? Type595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearch, global::Portkey.AssistantToolsFunction>? Type596 { get; set; }
+        public global::Portkey.AssistantObjectObject? Type596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsCode? Type597 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearch, global::Portkey.AssistantToolsFunction>>? Type597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFileSearch? Type598 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearch, global::Portkey.AssistantToolsFunction>? Type598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFunction? Type599 { get; set; }
+        public global::Portkey.AssistantToolsCode? Type599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantObjectToolResources? Type600 { get; set; }
+        public global::Portkey.AssistantToolsFileSearch? Type600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantObjectToolResourcesCodeInterpreter? Type601 { get; set; }
+        public global::Portkey.AssistantToolsFunction? Type601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantObjectToolResourcesFileSearch? Type602 { get; set; }
+        public global::Portkey.AssistantObjectToolResources? Type602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequest? Type603 { get; set; }
+        public global::Portkey.AssistantObjectToolResourcesCodeInterpreter? Type603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateAssistantRequestModel?>? Type604 { get; set; }
+        public global::Portkey.AssistantObjectToolResourcesFileSearch? Type604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestModel? Type605 { get; set; }
+        public global::Portkey.CreateAssistantRequest? Type605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResources? Type606 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateAssistantRequestModel?>? Type606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesCodeInterpreter? Type607 { get; set; }
+        public global::Portkey.CreateAssistantRequestModel? Type607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearch? Type608 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResources? Type608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStore>? Type609 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesCodeInterpreter? Type609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStore? Type610 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearch? Type610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy? Type611 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStore>? Type611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategyType? Type612 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStore? Type612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy? Type613 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy? Type613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyType? Type614 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategyType? Type614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyStatic? Type615 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy? Type615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type616 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyType? Type616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelIdsResponses? Type617 { get; set; }
+        public global::Portkey.CreateAssistantRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyStatic? Type617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelIdsResponsesEnum? Type618 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyAssistantRequest? Type619 { get; set; }
+        public global::Portkey.ModelIdsResponses? Type619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyAssistantRequestToolResources? Type620 { get; set; }
+        public global::Portkey.ModelIdsResponsesEnum? Type620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyAssistantRequestToolResourcesCodeInterpreter? Type621 { get; set; }
+        public global::Portkey.ModifyAssistantRequest? Type621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyAssistantRequestToolResourcesFileSearch? Type622 { get; set; }
+        public global::Portkey.ModifyAssistantRequestToolResources? Type622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteAssistantResponse? Type623 { get; set; }
+        public global::Portkey.ModifyAssistantRequestToolResourcesCodeInterpreter? Type623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteAssistantResponseObject? Type624 { get; set; }
+        public global::Portkey.ModifyAssistantRequestToolResourcesFileSearch? Type624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemDiscriminator? Type625 { get; set; }
+        public global::Portkey.DeleteAssistantResponse? Type625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemDiscriminatorType? Type626 { get; set; }
+        public global::Portkey.DeleteAssistantResponseObject? Type626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemReferenceType? Type627 { get; set; }
+        public global::Portkey.ItemDiscriminator? Type627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemResourceDiscriminator? Type628 { get; set; }
+        public global::Portkey.ItemDiscriminatorType? Type628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ItemResourceDiscriminatorType? Type629 { get; set; }
+        public global::Portkey.ItemReferenceType? Type629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.KeyPressType? Type630 { get; set; }
+        public global::Portkey.ItemResourceDiscriminator? Type630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListAssistantsResponse? Type631 { get; set; }
+        public global::Portkey.ItemResourceDiscriminatorType? Type631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AssistantObject>? Type632 { get; set; }
+        public global::Portkey.KeyPressType? Type632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsCodeType? Type633 { get; set; }
+        public global::Portkey.ListAssistantsResponse? Type633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFileSearchType? Type634 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AssistantObject>? Type634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFileSearchFileSearch? Type635 { get; set; }
+        public global::Portkey.AssistantToolsCodeType? Type635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFileSearchTypeOnly? Type636 { get; set; }
+        public global::Portkey.AssistantToolsFileSearchType? Type636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFileSearchTypeOnlyType? Type637 { get; set; }
+        public global::Portkey.AssistantToolsFileSearchFileSearch? Type637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantToolsFunctionType? Type638 { get; set; }
+        public global::Portkey.AssistantToolsFileSearchTypeOnly? Type638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TruncationObject? Type639 { get; set; }
+        public global::Portkey.AssistantToolsFileSearchTypeOnlyType? Type639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TruncationObjectType? Type640 { get; set; }
+        public global::Portkey.AssistantToolsFunctionType? Type640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiToolChoiceOption? Type641 { get; set; }
+        public global::Portkey.TruncationObject? Type641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsApiToolChoiceOptionEnum? Type642 { get; set; }
+        public global::Portkey.TruncationObjectType? Type642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsNamedToolChoice? Type643 { get; set; }
+        public global::Portkey.AssistantsApiToolChoiceOption? Type643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsNamedToolChoiceType? Type644 { get; set; }
+        public global::Portkey.AssistantsApiToolChoiceOptionEnum? Type644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantsNamedToolChoiceFunction? Type645 { get; set; }
+        public global::Portkey.AssistantsNamedToolChoice? Type645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObject? Type646 { get; set; }
+        public global::Portkey.AssistantsNamedToolChoiceType? Type646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectObject? Type647 { get; set; }
+        public global::Portkey.AssistantsNamedToolChoiceFunction? Type647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectStatus? Type648 { get; set; }
+        public global::Portkey.RunObject? Type648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectRequiredAction? Type649 { get; set; }
+        public global::Portkey.RunObjectObject? Type649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectRequiredActionType? Type650 { get; set; }
+        public global::Portkey.RunObjectStatus? Type650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectRequiredActionSubmitToolOutputs? Type651 { get; set; }
+        public global::Portkey.RunObjectRequiredAction? Type651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RunToolCallObject>? Type652 { get; set; }
+        public global::Portkey.RunObjectRequiredActionType? Type652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunToolCallObject? Type653 { get; set; }
+        public global::Portkey.RunObjectRequiredActionSubmitToolOutputs? Type653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectLastError? Type654 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RunToolCallObject>? Type654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectLastErrorCode? Type655 { get; set; }
+        public global::Portkey.RunToolCallObject? Type655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectIncompleteDetails? Type656 { get; set; }
+        public global::Portkey.RunObjectLastError? Type656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunObjectIncompleteDetailsReason? Type657 { get; set; }
+        public global::Portkey.RunObjectLastErrorCode? Type657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRunRequest? Type658 { get; set; }
+        public global::Portkey.RunObjectIncompleteDetails? Type658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateRunRequestModel?>? Type659 { get; set; }
+        public global::Portkey.RunObjectIncompleteDetailsReason? Type659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRunRequestModel? Type660 { get; set; }
+        public global::Portkey.CreateRunRequest? Type660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateMessageRequest>? Type661 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateRunRequestModel?>? Type661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMessageRequest? Type662 { get; set; }
+        public global::Portkey.CreateRunRequestModel? Type662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRunsResponse? Type663 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateMessageRequest>? Type663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RunObject>? Type664 { get; set; }
+        public global::Portkey.CreateMessageRequest? Type664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyRunRequest? Type665 { get; set; }
+        public global::Portkey.ListRunsResponse? Type665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SubmitToolOutputsRunRequest? Type666 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RunObject>? Type666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.SubmitToolOutputsRunRequestToolOutput>? Type667 { get; set; }
+        public global::Portkey.ModifyRunRequest? Type667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SubmitToolOutputsRunRequestToolOutput? Type668 { get; set; }
+        public global::Portkey.SubmitToolOutputsRunRequest? Type668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TextResponseFormatJsonSchema? Type669 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.SubmitToolOutputsRunRequestToolOutput>? Type669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TextResponseFormatJsonSchemaType? Type670 { get; set; }
+        public global::Portkey.SubmitToolOutputsRunRequestToolOutput? Type670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunToolCallObjectType? Type671 { get; set; }
+        public global::Portkey.TextResponseFormatJsonSchema? Type671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunToolCallObjectFunction? Type672 { get; set; }
+        public global::Portkey.TextResponseFormatJsonSchemaType? Type672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ScreenshotType? Type673 { get; set; }
+        public global::Portkey.RunToolCallObjectType? Type673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ScrollType? Type674 { get; set; }
+        public global::Portkey.RunToolCallObjectFunction? Type674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadAndRunRequest? Type675 { get; set; }
+        public global::Portkey.ScreenshotType? Type675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequest? Type676 { get; set; }
+        public global::Portkey.ScrollType? Type676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<string, global::Portkey.CreateThreadAndRunRequestModel?>? Type677 { get; set; }
+        public global::Portkey.CreateThreadAndRunRequest? Type677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadAndRunRequestModel? Type678 { get; set; }
+        public global::Portkey.CreateThreadRequest? Type678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadAndRunRequestToolResources? Type679 { get; set; }
+        public global::Portkey.AnyOf<string, global::Portkey.CreateThreadAndRunRequestModel?>? Type679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadAndRunRequestToolResourcesCodeInterpreter? Type680 { get; set; }
+        public global::Portkey.CreateThreadAndRunRequestModel? Type680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadAndRunRequestToolResourcesFileSearch? Type681 { get; set; }
+        public global::Portkey.CreateThreadAndRunRequestToolResources? Type681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadObject? Type682 { get; set; }
+        public global::Portkey.CreateThreadAndRunRequestToolResourcesCodeInterpreter? Type682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadObjectObject? Type683 { get; set; }
+        public global::Portkey.CreateThreadAndRunRequestToolResourcesFileSearch? Type683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadObjectToolResources? Type684 { get; set; }
+        public global::Portkey.ThreadObject? Type684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadObjectToolResourcesCodeInterpreter? Type685 { get; set; }
+        public global::Portkey.ThreadObjectObject? Type685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadObjectToolResourcesFileSearch? Type686 { get; set; }
+        public global::Portkey.ThreadObjectToolResources? Type686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResources? Type687 { get; set; }
+        public global::Portkey.ThreadObjectToolResourcesCodeInterpreter? Type687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesCodeInterpreter? Type688 { get; set; }
+        public global::Portkey.ThreadObjectToolResourcesFileSearch? Type688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearch? Type689 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResources? Type689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStore>? Type690 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesCodeInterpreter? Type690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStore? Type691 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearch? Type691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy? Type692 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStore>? Type692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategyType? Type693 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStore? Type693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy? Type694 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategy? Type694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyType? Type695 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyAutoChunkingStrategyType? Type695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyStatic? Type696 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategy? Type696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyThreadRequest? Type697 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyType? Type697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyThreadRequestToolResources? Type698 { get; set; }
+        public global::Portkey.CreateThreadRequestToolResourcesFileSearchVectorStoreChunkingStrategyStaticChunkingStrategyStatic? Type698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyThreadRequestToolResourcesCodeInterpreter? Type699 { get; set; }
+        public global::Portkey.ModifyThreadRequest? Type699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyThreadRequestToolResourcesFileSearch? Type700 { get; set; }
+        public global::Portkey.ModifyThreadRequestToolResources? Type700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteThreadResponse? Type701 { get; set; }
+        public global::Portkey.ModifyThreadRequestToolResourcesCodeInterpreter? Type701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteThreadResponseObject? Type702 { get; set; }
+        public global::Portkey.ModifyThreadRequestToolResourcesFileSearch? Type702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListThreadsResponse? Type703 { get; set; }
+        public global::Portkey.DeleteThreadResponse? Type703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ThreadObject>? Type704 { get; set; }
+        public global::Portkey.DeleteThreadResponseObject? Type704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObject? Type705 { get; set; }
+        public global::Portkey.ListThreadsResponse? Type705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectObject? Type706 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ThreadObject>? Type706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectStatus? Type707 { get; set; }
+        public global::Portkey.MessageObject? Type707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectIncompleteDetails? Type708 { get; set; }
+        public global::Portkey.MessageObjectObject? Type708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectIncompleteDetailsReason? Type709 { get; set; }
+        public global::Portkey.MessageObjectStatus? Type709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectRole? Type710 { get; set; }
+        public global::Portkey.MessageObjectIncompleteDetails? Type710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageContentTextObject>>? Type711 { get; set; }
+        public global::Portkey.MessageObjectIncompleteDetailsReason? Type711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageContentTextObject>? Type712 { get; set; }
+        public global::Portkey.MessageObjectRole? Type712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageFileObject? Type713 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageContentTextObject>>? Type713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageUrlObject? Type714 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageContentTextObject>? Type714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextObject? Type715 { get; set; }
+        public global::Portkey.MessageContentImageFileObject? Type715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.MessageObjectAttachment>? Type716 { get; set; }
+        public global::Portkey.MessageContentImageUrlObject? Type716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageObjectAttachment? Type717 { get; set; }
+        public global::Portkey.MessageContentTextObject? Type717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearchTypeOnly>>? Type718 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.MessageObjectAttachment>? Type718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearchTypeOnly>? Type719 { get; set; }
+        public global::Portkey.MessageObjectAttachment? Type719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaObject? Type720 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearchTypeOnly>>? Type720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaObjectObject? Type721 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.AssistantToolsCode, global::Portkey.AssistantToolsFileSearchTypeOnly>? Type721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaObjectDelta? Type722 { get; set; }
+        public global::Portkey.MessageDeltaObject? Type722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaObjectDeltaRole? Type723 { get; set; }
+        public global::Portkey.MessageDeltaObjectObject? Type723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageDeltaContentImageFileObject, global::Portkey.MessageDeltaContentTextObject, global::Portkey.MessageDeltaContentImageUrlObject>>? Type724 { get; set; }
+        public global::Portkey.MessageDeltaObjectDelta? Type724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.MessageDeltaContentImageFileObject, global::Portkey.MessageDeltaContentTextObject, global::Portkey.MessageDeltaContentImageUrlObject>? Type725 { get; set; }
+        public global::Portkey.MessageDeltaObjectDeltaRole? Type725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageFileObject? Type726 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageDeltaContentImageFileObject, global::Portkey.MessageDeltaContentTextObject, global::Portkey.MessageDeltaContentImageUrlObject>>? Type726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextObject? Type727 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.MessageDeltaContentImageFileObject, global::Portkey.MessageDeltaContentTextObject, global::Portkey.MessageDeltaContentImageUrlObject>? Type727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageUrlObject? Type728 { get; set; }
+        public global::Portkey.MessageDeltaContentImageFileObject? Type728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMessageRequestRole? Type729 { get; set; }
+        public global::Portkey.MessageDeltaContentTextObject? Type729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>>>? Type730 { get; set; }
+        public global::Portkey.MessageDeltaContentImageUrlObject? Type730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>>? Type731 { get; set; }
+        public global::Portkey.CreateMessageRequestRole? Type731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>? Type732 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>>>? Type732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageRequestContentTextObject? Type733 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>>? Type733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateMessageRequestAttachment>? Type734 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.MessageContentImageFileObject, global::Portkey.MessageContentImageUrlObject, global::Portkey.MessageRequestContentTextObject>? Type734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMessageRequestAttachment? Type735 { get; set; }
+        public global::Portkey.MessageRequestContentTextObject? Type735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModifyMessageRequest? Type736 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateMessageRequestAttachment>? Type736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteMessageResponse? Type737 { get; set; }
+        public global::Portkey.CreateMessageRequestAttachment? Type737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteMessageResponseObject? Type738 { get; set; }
+        public global::Portkey.ModifyMessageRequest? Type738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListMessagesResponse? Type739 { get; set; }
+        public global::Portkey.DeleteMessageResponse? Type739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.MessageObject>? Type740 { get; set; }
+        public global::Portkey.DeleteMessageResponseObject? Type740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageFileObjectType? Type741 { get; set; }
+        public global::Portkey.ListMessagesResponse? Type741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageFileObjectImageFile? Type742 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.MessageObject>? Type742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageFileObjectImageFileDetail? Type743 { get; set; }
+        public global::Portkey.MessageContentImageFileObjectType? Type743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageFileObjectType? Type744 { get; set; }
+        public global::Portkey.MessageContentImageFileObjectImageFile? Type744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageFileObjectImageFile? Type745 { get; set; }
+        public global::Portkey.MessageContentImageFileObjectImageFileDetail? Type745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageFileObjectImageFileDetail? Type746 { get; set; }
+        public global::Portkey.MessageDeltaContentImageFileObjectType? Type746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageUrlObjectType? Type747 { get; set; }
+        public global::Portkey.MessageDeltaContentImageFileObjectImageFile? Type747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageUrlObjectImageUrl? Type748 { get; set; }
+        public global::Portkey.MessageDeltaContentImageFileObjectImageFileDetail? Type748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentImageUrlObjectImageUrlDetail? Type749 { get; set; }
+        public global::Portkey.MessageContentImageUrlObjectType? Type749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageUrlObjectType? Type750 { get; set; }
+        public global::Portkey.MessageContentImageUrlObjectImageUrl? Type750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageUrlObjectImageUrl? Type751 { get; set; }
+        public global::Portkey.MessageContentImageUrlObjectImageUrlDetail? Type751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentImageUrlObjectImageUrlDetail? Type752 { get; set; }
+        public global::Portkey.MessageDeltaContentImageUrlObjectType? Type752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextObjectType? Type753 { get; set; }
+        public global::Portkey.MessageDeltaContentImageUrlObjectImageUrl? Type753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextObjectText? Type754 { get; set; }
+        public global::Portkey.MessageDeltaContentImageUrlObjectImageUrlDetail? Type754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentTextAnnotationsFileCitationObject, global::Portkey.MessageContentTextAnnotationsFilePathObject>>? Type755 { get; set; }
+        public global::Portkey.MessageContentTextObjectType? Type755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.MessageContentTextAnnotationsFileCitationObject, global::Portkey.MessageContentTextAnnotationsFilePathObject>? Type756 { get; set; }
+        public global::Portkey.MessageContentTextObjectText? Type756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFileCitationObject? Type757 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageContentTextAnnotationsFileCitationObject, global::Portkey.MessageContentTextAnnotationsFilePathObject>>? Type757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFilePathObject? Type758 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.MessageContentTextAnnotationsFileCitationObject, global::Portkey.MessageContentTextAnnotationsFilePathObject>? Type758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageRequestContentTextObjectType? Type759 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFileCitationObject? Type759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFileCitationObjectType? Type760 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFilePathObject? Type760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFileCitationObjectFileCitation? Type761 { get; set; }
+        public global::Portkey.MessageRequestContentTextObjectType? Type761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFilePathObjectType? Type762 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFileCitationObjectType? Type762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageContentTextAnnotationsFilePathObjectFilePath? Type763 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFileCitationObjectFileCitation? Type763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextObjectType? Type764 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFilePathObjectType? Type764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextObjectText? Type765 { get; set; }
+        public global::Portkey.MessageContentTextAnnotationsFilePathObjectFilePath? Type765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject, global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject>>? Type766 { get; set; }
+        public global::Portkey.MessageDeltaContentTextObjectType? Type766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject, global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject>? Type767 { get; set; }
+        public global::Portkey.MessageDeltaContentTextObjectText? Type767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject? Type768 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject, global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject>>? Type768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject? Type769 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject, global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject>? Type769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObjectType? Type770 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObject? Type770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObjectFileCitation? Type771 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObject? Type771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObjectType? Type772 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObjectType? Type772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObjectFilePath? Type773 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFileCitationObjectFileCitation? Type773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObject? Type774 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObjectType? Type774 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObjectObject? Type775 { get; set; }
+        public global::Portkey.MessageDeltaContentTextAnnotationsFilePathObjectFilePath? Type775 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObjectType? Type776 { get; set; }
+        public global::Portkey.RunStepObject? Type776 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObjectStatus? Type777 { get; set; }
+        public global::Portkey.RunStepObjectObject? Type777 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.RunStepDetailsMessageCreationObject, global::Portkey.RunStepDetailsToolCallsObject>? Type778 { get; set; }
+        public global::Portkey.RunStepObjectType? Type778 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsMessageCreationObject? Type779 { get; set; }
+        public global::Portkey.RunStepObjectStatus? Type779 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsObject? Type780 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.RunStepDetailsMessageCreationObject, global::Portkey.RunStepDetailsToolCallsObject>? Type780 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObjectLastError? Type781 { get; set; }
+        public global::Portkey.RunStepDetailsMessageCreationObject? Type781 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepObjectLastErrorCode? Type782 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsObject? Type782 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaObject? Type783 { get; set; }
+        public global::Portkey.RunStepObjectLastError? Type783 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaObjectObject? Type784 { get; set; }
+        public global::Portkey.RunStepObjectLastErrorCode? Type784 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaObjectDelta? Type785 { get; set; }
+        public global::Portkey.RunStepDeltaObject? Type785 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsMessageCreationObject, global::Portkey.RunStepDeltaStepDetailsToolCallsObject>? Type786 { get; set; }
+        public global::Portkey.RunStepDeltaObjectObject? Type786 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObject? Type787 { get; set; }
+        public global::Portkey.RunStepDeltaObjectDelta? Type787 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsObject? Type788 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsMessageCreationObject, global::Portkey.RunStepDeltaStepDetailsToolCallsObject>? Type788 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRunStepsResponse? Type789 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObject? Type789 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RunStepObject>? Type790 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsObject? Type790 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsMessageCreationObjectType? Type791 { get; set; }
+        public global::Portkey.ListRunStepsResponse? Type791 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsMessageCreationObjectMessageCreation? Type792 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RunStepObject>? Type792 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObjectType? Type793 { get; set; }
+        public global::Portkey.RunStepDetailsMessageCreationObjectType? Type793 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObjectMessageCreation? Type794 { get; set; }
+        public global::Portkey.RunStepDetailsMessageCreationObjectMessageCreation? Type794 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsObjectType? Type795 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObjectType? Type795 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeObject? Type796 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsMessageCreationObjectMessageCreation? Type796 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsFileSearchObject? Type797 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsObjectType? Type797 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsFunctionObject? Type798 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeObject? Type798 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsObjectType? Type799 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsFileSearchObject? Type799 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject? Type800 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsFunctionObject? Type800 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject? Type801 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsObjectType? Type801 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject? Type802 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObject? Type802 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeObjectType? Type803 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObject? Type803 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeObjectCodeInterpreter? Type804 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObject? Type804 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject>>? Type805 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeObjectType? Type805 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject>? Type806 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeObjectCodeInterpreter? Type806 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject? Type807 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject>>? Type807 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject? Type808 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject>? Type808 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObjectType? Type809 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObject? Type809 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObjectCodeInterpreter? Type810 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObject? Type810 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObject>? Type811 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObjectType? Type811 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObject? Type812 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeObjectCodeInterpreter? Type812 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObject? Type813 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObject, global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObject>? Type813 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObjectType? Type814 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObject? Type814 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObjectType? Type815 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObject? Type815 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObjectType? Type816 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeOutputLogsObjectType? Type816 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObjectImage? Type817 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputLogsObjectType? Type817 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObjectType? Type818 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObjectType? Type818 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObjectImage? Type819 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsCodeOutputImageObjectImage? Type819 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsFileSearchObjectType? Type820 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObjectType? Type820 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObjectType? Type821 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsCodeOutputImageObjectImage? Type821 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsFunctionObjectType? Type822 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsFileSearchObjectType? Type822 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDetailsToolCallsFunctionObjectFunction? Type823 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsFileSearchObjectType? Type823 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObjectType? Type824 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsFunctionObjectType? Type824 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObjectFunction? Type825 { get; set; }
+        public global::Portkey.RunStepDetailsToolCallsFunctionObjectFunction? Type825 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreExpirationAfter? Type826 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObjectType? Type826 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreExpirationAfterAnchor? Type827 { get; set; }
+        public global::Portkey.RunStepDeltaStepDetailsToolCallsFunctionObjectFunction? Type827 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreObject? Type828 { get; set; }
+        public global::Portkey.VectorStoreExpirationAfter? Type828 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreObjectObject? Type829 { get; set; }
+        public global::Portkey.VectorStoreExpirationAfterAnchor? Type829 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreObjectFileCounts? Type830 { get; set; }
+        public global::Portkey.VectorStoreObject? Type830 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreObjectStatus? Type831 { get; set; }
+        public global::Portkey.VectorStoreObjectObject? Type831 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchRequest? Type832 { get; set; }
+        public global::Portkey.VectorStoreObjectFileCounts? Type832 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchRequestRankingOptions? Type833 { get; set; }
+        public global::Portkey.VectorStoreObjectStatus? Type833 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchRequestRankingOptionsRanker? Type834 { get; set; }
+        public global::Portkey.VectorStoreSearchRequest? Type834 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchResultContentObject? Type835 { get; set; }
+        public global::Portkey.VectorStoreSearchRequestRankingOptions? Type835 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchResultContentObjectType? Type836 { get; set; }
+        public global::Portkey.VectorStoreSearchRequestRankingOptionsRanker? Type836 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchResultItem? Type837 { get; set; }
+        public global::Portkey.VectorStoreSearchResultContentObject? Type837 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreSearchResultContentObject>? Type838 { get; set; }
+        public global::Portkey.VectorStoreSearchResultContentObjectType? Type838 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchResultsPage? Type839 { get; set; }
+        public global::Portkey.VectorStoreSearchResultItem? Type839 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreSearchResultsPageObject? Type840 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreSearchResultContentObject>? Type840 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreSearchResultItem>? Type841 { get; set; }
+        public global::Portkey.VectorStoreSearchResultsPage? Type841 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VoiceIdsShared? Type842 { get; set; }
+        public global::Portkey.VectorStoreSearchResultsPageObject? Type842 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VoiceIdsSharedEnum? Type843 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreSearchResultItem>? Type843 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WaitType? Type844 { get; set; }
+        public global::Portkey.VoiceIdsShared? Type844 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchContextSize? Type845 { get; set; }
+        public global::Portkey.VoiceIdsSharedEnum? Type845 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchLocation? Type846 { get; set; }
+        public global::Portkey.WaitType? Type846 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchTool? Type847 { get; set; }
+        public global::Portkey.WebSearchContextSize? Type847 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolType? Type848 { get; set; }
+        public global::Portkey.WebSearchLocation? Type848 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllOf<global::Portkey.WebSearchLocation, global::Portkey.WebSearchToolUserLocation>? Type849 { get; set; }
+        public global::Portkey.WebSearchTool? Type849 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolUserLocation? Type850 { get; set; }
+        public global::Portkey.WebSearchToolType? Type850 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolUserLocationType? Type851 { get; set; }
+        public global::Portkey.AllOf<global::Portkey.WebSearchLocation, global::Portkey.WebSearchToolUserLocation>? Type851 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolCallType? Type852 { get; set; }
+        public global::Portkey.WebSearchToolUserLocation? Type852 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebSearchToolCallStatus? Type853 { get; set; }
+        public global::Portkey.WebSearchToolUserLocationType? Type853 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVectorStoreRequest? Type854 { get; set; }
+        public global::Portkey.WebSearchToolCallType? Type854 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.AutoChunkingStrategyRequestParam, global::Portkey.StaticChunkingStrategyRequestParam>? Type855 { get; set; }
+        public global::Portkey.WebSearchToolCallStatus? Type855 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AutoChunkingStrategyRequestParam? Type856 { get; set; }
+        public global::Portkey.CreateVectorStoreRequest? Type856 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.StaticChunkingStrategyRequestParam? Type857 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.AutoChunkingStrategyRequestParam, global::Portkey.StaticChunkingStrategyRequestParam>? Type857 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TypeType1? Type858 { get; set; }
+        public global::Portkey.AutoChunkingStrategyRequestParam? Type858 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateVectorStoreRequest? Type859 { get; set; }
+        public global::Portkey.StaticChunkingStrategyRequestParam? Type859 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UrlCitationType? Type860 { get; set; }
+        public global::Portkey.TypeType1? Type860 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListVectorStoresResponse? Type861 { get; set; }
+        public global::Portkey.UpdateVectorStoreRequest? Type861 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreObject>? Type862 { get; set; }
+        public global::Portkey.UrlCitationType? Type862 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVectorStoreResponse? Type863 { get; set; }
+        public global::Portkey.ListVectorStoresResponse? Type863 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVectorStoreResponseObject? Type864 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreObject>? Type864 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileObject? Type865 { get; set; }
+        public global::Portkey.DeleteVectorStoreResponse? Type865 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileObjectObject? Type866 { get; set; }
+        public global::Portkey.DeleteVectorStoreResponseObject? Type866 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileObjectStatus? Type867 { get; set; }
+        public global::Portkey.VectorStoreFileObject? Type867 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileObjectLastError? Type868 { get; set; }
+        public global::Portkey.VectorStoreFileObjectObject? Type868 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileObjectLastErrorCode? Type869 { get; set; }
+        public global::Portkey.VectorStoreFileObjectStatus? Type869 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.StaticChunkingStrategyResponseParam, global::Portkey.OtherChunkingStrategyResponseParam>? Type870 { get; set; }
+        public global::Portkey.VectorStoreFileObjectLastError? Type870 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.StaticChunkingStrategyResponseParam? Type871 { get; set; }
+        public global::Portkey.VectorStoreFileObjectLastErrorCode? Type871 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OtherChunkingStrategyResponseParam? Type872 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.StaticChunkingStrategyResponseParam, global::Portkey.OtherChunkingStrategyResponseParam>? Type872 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OtherChunkingStrategyResponseParamType? Type873 { get; set; }
+        public global::Portkey.StaticChunkingStrategyResponseParam? Type873 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.StaticChunkingStrategyResponseParamType? Type874 { get; set; }
+        public global::Portkey.OtherChunkingStrategyResponseParam? Type874 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.StaticChunkingStrategy? Type875 { get; set; }
+        public global::Portkey.OtherChunkingStrategyResponseParamType? Type875 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AutoChunkingStrategyRequestParamType? Type876 { get; set; }
+        public global::Portkey.StaticChunkingStrategyResponseParamType? Type876 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.StaticChunkingStrategyRequestParamType? Type877 { get; set; }
+        public global::Portkey.StaticChunkingStrategy? Type877 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChunkingStrategyRequestParam? Type878 { get; set; }
+        public global::Portkey.AutoChunkingStrategyRequestParamType? Type878 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVectorStoreFileRequest? Type879 { get; set; }
+        public global::Portkey.StaticChunkingStrategyRequestParamType? Type879 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListVectorStoreFilesResponse? Type880 { get; set; }
+        public global::Portkey.ChunkingStrategyRequestParam? Type880 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreFileObject>? Type881 { get; set; }
+        public global::Portkey.CreateVectorStoreFileRequest? Type881 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVectorStoreFileResponse? Type882 { get; set; }
+        public global::Portkey.ListVectorStoreFilesResponse? Type882 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVectorStoreFileResponseObject? Type883 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.VectorStoreFileObject>? Type883 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileBatchObject? Type884 { get; set; }
+        public global::Portkey.DeleteVectorStoreFileResponse? Type884 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileBatchObjectObject? Type885 { get; set; }
+        public global::Portkey.DeleteVectorStoreFileResponseObject? Type885 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileBatchObjectStatus? Type886 { get; set; }
+        public global::Portkey.VectorStoreFileBatchObject? Type886 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VectorStoreFileBatchObjectFileCounts? Type887 { get; set; }
+        public global::Portkey.VectorStoreFileBatchObjectObject? Type887 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVectorStoreFileBatchRequest? Type888 { get; set; }
+        public global::Portkey.VectorStoreFileBatchObjectStatus? Type888 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AssistantStreamEvent? Type889 { get; set; }
+        public global::Portkey.VectorStoreFileBatchObjectFileCounts? Type889 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadStreamEvent? Type890 { get; set; }
+        public global::Portkey.CreateVectorStoreFileBatchRequest? Type890 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEvent? Type891 { get; set; }
+        public global::Portkey.AssistantStreamEvent? Type891 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEvent? Type892 { get; set; }
+        public global::Portkey.ThreadStreamEvent? Type892 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEvent? Type893 { get; set; }
+        public global::Portkey.RunStreamEvent? Type893 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ErrorEvent? Type894 { get; set; }
+        public global::Portkey.RunStepStreamEvent? Type894 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DoneEvent? Type895 { get; set; }
+        public global::Portkey.MessageStreamEvent? Type895 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadStreamEventVariant1? Type896 { get; set; }
+        public global::Portkey.ErrorEvent? Type896 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ThreadStreamEventVariant1Event? Type897 { get; set; }
+        public global::Portkey.DoneEvent? Type897 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ToolChoiceFunctionType? Type898 { get; set; }
+        public global::Portkey.ThreadStreamEventVariant1? Type898 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ToolChoiceTypesType? Type899 { get; set; }
+        public global::Portkey.ThreadStreamEventVariant1Event? Type899 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant1? Type900 { get; set; }
+        public global::Portkey.ToolChoiceFunctionType? Type900 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant1Event? Type901 { get; set; }
+        public global::Portkey.ToolChoiceTypesType? Type901 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant2? Type902 { get; set; }
+        public global::Portkey.RunStreamEventVariant1? Type902 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant2Event? Type903 { get; set; }
+        public global::Portkey.RunStreamEventVariant1Event? Type903 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant3? Type904 { get; set; }
+        public global::Portkey.RunStreamEventVariant2? Type904 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant3Event? Type905 { get; set; }
+        public global::Portkey.RunStreamEventVariant2Event? Type905 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant4? Type906 { get; set; }
+        public global::Portkey.RunStreamEventVariant3? Type906 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant4Event? Type907 { get; set; }
+        public global::Portkey.RunStreamEventVariant3Event? Type907 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant5? Type908 { get; set; }
+        public global::Portkey.RunStreamEventVariant4? Type908 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant5Event? Type909 { get; set; }
+        public global::Portkey.RunStreamEventVariant4Event? Type909 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant6? Type910 { get; set; }
+        public global::Portkey.RunStreamEventVariant5? Type910 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant6Event? Type911 { get; set; }
+        public global::Portkey.RunStreamEventVariant5Event? Type911 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant7? Type912 { get; set; }
+        public global::Portkey.RunStreamEventVariant6? Type912 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant7Event? Type913 { get; set; }
+        public global::Portkey.RunStreamEventVariant6Event? Type913 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant8? Type914 { get; set; }
+        public global::Portkey.RunStreamEventVariant7? Type914 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant8Event? Type915 { get; set; }
+        public global::Portkey.RunStreamEventVariant7Event? Type915 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant9? Type916 { get; set; }
+        public global::Portkey.RunStreamEventVariant8? Type916 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant9Event? Type917 { get; set; }
+        public global::Portkey.RunStreamEventVariant8Event? Type917 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant10? Type918 { get; set; }
+        public global::Portkey.RunStreamEventVariant9? Type918 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStreamEventVariant10Event? Type919 { get; set; }
+        public global::Portkey.RunStreamEventVariant9Event? Type919 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant1? Type920 { get; set; }
+        public global::Portkey.RunStreamEventVariant10? Type920 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant1Event? Type921 { get; set; }
+        public global::Portkey.RunStreamEventVariant10Event? Type921 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant2? Type922 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant1? Type922 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant2Event? Type923 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant1Event? Type923 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant3? Type924 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant2? Type924 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant3Event? Type925 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant2Event? Type925 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant4? Type926 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant3? Type926 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant4Event? Type927 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant3Event? Type927 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant5? Type928 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant4? Type928 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant5Event? Type929 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant4Event? Type929 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant6? Type930 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant5? Type930 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant6Event? Type931 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant5Event? Type931 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant7? Type932 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant6? Type932 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RunStepStreamEventVariant7Event? Type933 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant6Event? Type933 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant1? Type934 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant7? Type934 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant1Event? Type935 { get; set; }
+        public global::Portkey.RunStepStreamEventVariant7Event? Type935 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant2? Type936 { get; set; }
+        public global::Portkey.MessageStreamEventVariant1? Type936 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant2Event? Type937 { get; set; }
+        public global::Portkey.MessageStreamEventVariant1Event? Type937 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant3? Type938 { get; set; }
+        public global::Portkey.MessageStreamEventVariant2? Type938 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant3Event? Type939 { get; set; }
+        public global::Portkey.MessageStreamEventVariant2Event? Type939 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant4? Type940 { get; set; }
+        public global::Portkey.MessageStreamEventVariant3? Type940 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant4Event? Type941 { get; set; }
+        public global::Portkey.MessageStreamEventVariant3Event? Type941 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant5? Type942 { get; set; }
+        public global::Portkey.MessageStreamEventVariant4? Type942 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MessageStreamEventVariant5Event? Type943 { get; set; }
+        public global::Portkey.MessageStreamEventVariant4Event? Type943 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ErrorEventEvent? Type944 { get; set; }
+        public global::Portkey.MessageStreamEventVariant5? Type944 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FileCitationType? Type945 { get; set; }
+        public global::Portkey.MessageStreamEventVariant5Event? Type945 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FilePathType? Type946 { get; set; }
+        public global::Portkey.ErrorEventEvent? Type946 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DoneEventEvent? Type947 { get; set; }
+        public global::Portkey.FileCitationType? Type947 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DoneEventData? Type948 { get; set; }
+        public global::Portkey.FilePathType? Type948 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Batch? Type949 { get; set; }
+        public global::Portkey.DoneEventEvent? Type949 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchObject? Type950 { get; set; }
+        public global::Portkey.DoneEventData? Type950 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchErrors? Type951 { get; set; }
+        public global::Portkey.Batch? Type951 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BatchErrorsDataItem>? Type952 { get; set; }
+        public global::Portkey.BatchObject? Type952 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchErrorsDataItem? Type953 { get; set; }
+        public global::Portkey.BatchErrors? Type953 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchStatus? Type954 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BatchErrorsDataItem>? Type954 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestCounts? Type955 { get; set; }
+        public global::Portkey.BatchErrorsDataItem? Type955 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestInput? Type956 { get; set; }
+        public global::Portkey.BatchStatus? Type956 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestInputMethod? Type957 { get; set; }
+        public global::Portkey.BatchRequestCounts? Type957 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestOutput? Type958 { get; set; }
+        public global::Portkey.BatchRequestInput? Type958 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestOutputResponse? Type959 { get; set; }
+        public global::Portkey.BatchRequestInputMethod? Type959 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BatchRequestOutputError? Type960 { get; set; }
+        public global::Portkey.BatchRequestOutput? Type960 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListBatchesResponse? Type961 { get; set; }
+        public global::Portkey.BatchRequestOutputResponse? Type961 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Batch>? Type962 { get; set; }
+        public global::Portkey.BatchRequestOutputError? Type962 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListBatchesResponseObject? Type963 { get; set; }
+        public global::Portkey.ListBatchesResponse? Type963 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FeedbackRequest? Type964 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Batch>? Type964 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FeedbackResponse? Type965 { get; set; }
+        public global::Portkey.ListBatchesResponseObject? Type965 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.FeedbackUpdateRequest? Type966 { get; set; }
+        public global::Portkey.FeedbackRequest? Type966 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimits? Type967 { get; set; }
+        public global::Portkey.FeedbackResponse? Type967 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsType? Type968 { get; set; }
+        public global::Portkey.FeedbackUpdateRequest? Type968 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsUnit? Type969 { get; set; }
+        public global::Portkey.RateLimits? Type969 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimits? Type970 { get; set; }
+        public global::Portkey.RateLimitsType? Type970 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsType? Type971 { get; set; }
+        public global::Portkey.RateLimitsUnit? Type971 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPeriodicReset? Type972 { get; set; }
+        public global::Portkey.UsageLimits? Type972 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.DateTime? Type973 { get; set; }
+        public global::Portkey.UsageLimitsType? Type973 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateIntegrationRequest? Type974 { get; set; }
+        public global::Portkey.UsageLimitsPeriodicReset? Type974 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIConfiguration? Type975 { get; set; }
+        public global::System.DateTime? Type975 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnthropicConfiguration? Type976 { get; set; }
+        public global::Portkey.CreateIntegrationRequest? Type976 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureOpenAIConfiguration? Type977 { get; set; }
+        public global::Portkey.OpenAIConfiguration? Type977 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockConfiguration? Type978 { get; set; }
+        public global::Portkey.AnthropicConfiguration? Type978 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VertexAIConfiguration? Type979 { get; set; }
+        public global::Portkey.AzureOpenAIConfiguration? Type979 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureAIConfiguration? Type980 { get; set; }
+        public global::Portkey.BedrockConfiguration? Type980 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkersAIConfiguration? Type981 { get; set; }
+        public global::Portkey.VertexAIConfiguration? Type981 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SageMakerConfiguration? Type982 { get; set; }
+        public global::Portkey.AzureAIConfiguration? Type982 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HuggingFaceConfiguration? Type983 { get; set; }
+        public global::Portkey.WorkersAIConfiguration? Type983 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CortexConfiguration? Type984 { get; set; }
+        public global::Portkey.SageMakerConfiguration? Type984 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CustomHostConfiguration? Type985 { get; set; }
+        public global::Portkey.HuggingFaceConfiguration? Type985 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.SecretMapping>? Type986 { get; set; }
+        public global::Portkey.CortexConfiguration? Type986 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretMapping? Type987 { get; set; }
+        public global::Portkey.CustomHostConfiguration? Type987 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PricingAdjustments? Type988 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.SecretMapping>? Type988 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateIntegrationRequest? Type989 { get; set; }
+        public global::Portkey.SecretMapping? Type989 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationDetailResponse? Type990 { get; set; }
+        public global::Portkey.PricingAdjustments? Type990 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationList? Type991 { get; set; }
+        public global::Portkey.UpdateIntegrationRequest? Type991 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationDetailResponseVariant2? Type992 { get; set; }
+        public global::Portkey.IntegrationDetailResponse? Type992 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GlobalWorkspaceAccess? Type993 { get; set; }
+        public global::Portkey.IntegrationList? Type993 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PricingMultiplier? Type994 { get; set; }
+        public global::Portkey.IntegrationDetailResponseVariant2? Type994 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PricingMultiplierImage? Type995 { get; set; }
+        public global::Portkey.GlobalWorkspaceAccess? Type995 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.UsageLimits>? Type996 { get; set; }
+        public global::Portkey.PricingMultiplier? Type996 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RateLimits>? Type997 { get; set; }
+        public global::Portkey.PricingMultiplierImage? Type997 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIConfigurationProviderAuthType? Type998 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.UsageLimits>? Type998 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIConfigurationWifIdentitySource? Type999 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RateLimits>? Type999 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnthropicConfigurationProviderAuthType? Type1000 { get; set; }
+        public global::Portkey.OpenAIConfigurationProviderAuthType? Type1000 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnthropicConfigurationWifIdentitySource? Type1001 { get; set; }
+        public global::Portkey.OpenAIConfigurationWifIdentitySource? Type1001 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureOpenAIConfigurationAzureAuthMode? Type1002 { get; set; }
+        public global::Portkey.AnthropicConfigurationProviderAuthType? Type1002 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AzureDeploymentConfig>? Type1003 { get; set; }
+        public global::Portkey.AnthropicConfigurationWifIdentitySource? Type1003 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureDeploymentConfig? Type1004 { get; set; }
+        public global::Portkey.AzureOpenAIConfigurationAzureAuthMode? Type1004 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockConfigurationAwsAuthType? Type1005 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AzureDeploymentConfig>? Type1005 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SageMakerConfigurationVariant2? Type1006 { get; set; }
+        public global::Portkey.AzureDeploymentConfig? Type1006 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VertexAIConfigurationVertexAuthType? Type1007 { get; set; }
+        public global::Portkey.BedrockConfigurationAwsAuthType? Type1007 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureAIConfigurationAzureAuthMode? Type1008 { get; set; }
+        public global::Portkey.SageMakerConfigurationVariant2? Type1008 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretMappingValueFormat? Type1009 { get; set; }
+        public global::Portkey.VertexAIConfigurationVertexAuthType? Type1009 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceRequest? Type1010 { get; set; }
+        public global::Portkey.AzureAIConfigurationAzureAuthMode? Type1010 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Guid? Type1011 { get; set; }
+        public global::Portkey.SecretMappingValueFormat? Type1011 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceRequestManagerType? Type1012 { get; set; }
+        public global::Portkey.CreateSecretReferenceRequest? Type1012 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuthConfig? Type1013 { get; set; }
+        public global::System.Guid? Type1013 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsAccessKeyAuthConfig? Type1014 { get; set; }
+        public global::Portkey.CreateSecretReferenceRequestManagerType? Type1014 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsAssumedRoleAuthConfig? Type1015 { get; set; }
+        public global::Portkey.AuthConfig? Type1015 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsServiceRoleAuthConfig? Type1016 { get; set; }
+        public global::Portkey.AwsAccessKeyAuthConfig? Type1016 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureEntraAuthConfig? Type1017 { get; set; }
+        public global::Portkey.AwsAssumedRoleAuthConfig? Type1017 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureManagedAuthConfig? Type1018 { get; set; }
+        public global::Portkey.AwsServiceRoleAuthConfig? Type1018 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureDefaultAuthConfig? Type1019 { get; set; }
+        public global::Portkey.AzureEntraAuthConfig? Type1019 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpTokenAuthConfig? Type1020 { get; set; }
+        public global::Portkey.AzureManagedAuthConfig? Type1020 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpAppRoleAuthConfig? Type1021 { get; set; }
+        public global::Portkey.AzureDefaultAuthConfig? Type1021 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpKubernetesAuthConfig? Type1022 { get; set; }
+        public global::Portkey.HashicorpTokenAuthConfig? Type1022 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceRequestAuthConfigDiscriminator? Type1023 { get; set; }
+        public global::Portkey.HashicorpAppRoleAuthConfig? Type1023 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceRequestAuthConfigDiscriminatorAwsAuthType? Type1024 { get; set; }
+        public global::Portkey.HashicorpKubernetesAuthConfig? Type1024 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateSecretReferenceRequest? Type1025 { get; set; }
+        public global::Portkey.CreateSecretReferenceRequestAuthConfigDiscriminator? Type1025 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceListItem? Type1026 { get; set; }
+        public global::Portkey.CreateSecretReferenceRequestAuthConfigDiscriminatorAwsAuthType? Type1026 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceListItemManagerType? Type1027 { get; set; }
+        public global::Portkey.UpdateSecretReferenceRequest? Type1027 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceListItemStatus? Type1028 { get; set; }
+        public global::Portkey.SecretReferenceListItem? Type1028 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceListItemObject? Type1029 { get; set; }
+        public global::Portkey.SecretReferenceListItemManagerType? Type1029 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceDetailResponse? Type1030 { get; set; }
+        public global::Portkey.SecretReferenceListItemStatus? Type1030 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceDetailResponseManagerType? Type1031 { get; set; }
+        public global::Portkey.SecretReferenceListItemObject? Type1031 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceDetailResponseStatus? Type1032 { get; set; }
+        public global::Portkey.SecretReferenceDetailResponse? Type1032 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SecretReferenceDetailResponseObject? Type1033 { get; set; }
+        public global::Portkey.SecretReferenceDetailResponseManagerType? Type1033 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsAccessKeyAuthConfigAwsAuthType? Type1034 { get; set; }
+        public global::Portkey.SecretReferenceDetailResponseStatus? Type1034 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsAssumedRoleAuthConfigAwsAuthType? Type1035 { get; set; }
+        public global::Portkey.SecretReferenceDetailResponseObject? Type1035 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AwsServiceRoleAuthConfigAwsAuthType? Type1036 { get; set; }
+        public global::Portkey.AwsAccessKeyAuthConfigAwsAuthType? Type1036 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureEntraAuthConfigAzureAuthMode? Type1037 { get; set; }
+        public global::Portkey.AwsAssumedRoleAuthConfigAwsAuthType? Type1037 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureManagedAuthConfigAzureAuthMode? Type1038 { get; set; }
+        public global::Portkey.AwsServiceRoleAuthConfigAwsAuthType? Type1038 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureDefaultAuthConfigAzureAuthMode? Type1039 { get; set; }
+        public global::Portkey.AzureEntraAuthConfigAzureAuthMode? Type1039 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpTokenAuthConfigVaultAuthType? Type1040 { get; set; }
+        public global::Portkey.AzureManagedAuthConfigAzureAuthMode? Type1040 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpAppRoleAuthConfigVaultAuthType? Type1041 { get; set; }
+        public global::Portkey.AzureDefaultAuthConfigAzureAuthMode? Type1041 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.HashicorpKubernetesAuthConfigVaultAuthType? Type1042 { get; set; }
+        public global::Portkey.HashicorpTokenAuthConfigVaultAuthType? Type1042 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationListStatus? Type1043 { get; set; }
+        public global::Portkey.HashicorpAppRoleAuthConfigVaultAuthType? Type1043 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationListObject? Type1044 { get; set; }
+        public global::Portkey.HashicorpKubernetesAuthConfigVaultAuthType? Type1044 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationModelsResponse? Type1045 { get; set; }
+        public global::Portkey.IntegrationListStatus? Type1045 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.IntegrationModel>? Type1046 { get; set; }
+        public global::Portkey.IntegrationListObject? Type1046 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationModel? Type1047 { get; set; }
+        public global::Portkey.IntegrationModelsResponse? Type1047 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PricingConfig? Type1048 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.IntegrationModel>? Type1048 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PricingConfigType? Type1049 { get; set; }
+        public global::Portkey.IntegrationModel? Type1049 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PayAsYouGoPricing? Type1050 { get; set; }
+        public global::Portkey.PricingConfig? Type1050 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.TokenPricing? Type1051 { get; set; }
+        public global::Portkey.PricingConfigType? Type1051 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelConfigurations? Type1052 { get; set; }
+        public global::Portkey.PayAsYouGoPricing? Type1052 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelConfigurationsCustomHeaders? Type1053 { get; set; }
+        public global::Portkey.TokenPricing? Type1053 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateModelsRequest? Type1054 { get; set; }
+        public global::Portkey.ModelConfigurations? Type1054 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ModelUpdateRequest>? Type1055 { get; set; }
+        public global::Portkey.ModelConfigurationsCustomHeaders? Type1055 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelUpdateRequest? Type1056 { get; set; }
+        public global::Portkey.BulkUpdateModelsRequest? Type1056 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationWorkspacesResponse? Type1057 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ModelUpdateRequest>? Type1057 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.IntegrationWorkspace>? Type1058 { get; set; }
+        public global::Portkey.ModelUpdateRequest? Type1058 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.IntegrationWorkspace? Type1059 { get; set; }
+        public global::Portkey.IntegrationWorkspacesResponse? Type1059 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateWorkspacesRequest? Type1060 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.IntegrationWorkspace>? Type1060 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceUpdateRequest>? Type1061 { get; set; }
+        public global::Portkey.IntegrationWorkspace? Type1061 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceUpdateRequest? Type1062 { get; set; }
+        public global::Portkey.BulkUpdateWorkspacesRequest? Type1062 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Providers? Type1063 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceUpdateRequest>? Type1063 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ProvidersStatus? Type1064 { get; set; }
+        public global::Portkey.WorkspaceUpdateRequest? Type1064 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ProvidersObject? Type1065 { get; set; }
+        public global::Portkey.Providers? Type1065 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VirtualKeys? Type1066 { get; set; }
+        public global::Portkey.ProvidersStatus? Type1066 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VirtualKeysStatus? Type1067 { get; set; }
+        public global::Portkey.ProvidersObject? Type1067 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VirtualKeysObject? Type1068 { get; set; }
+        public global::Portkey.VirtualKeys? Type1068 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Invite? Type1069 { get; set; }
+        public global::Portkey.VirtualKeysStatus? Type1069 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InviteStatus? Type1070 { get; set; }
+        public global::Portkey.VirtualKeysObject? Type1070 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InviteList? Type1071 { get; set; }
+        public global::Portkey.Invite? Type1071 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.InviteListObject? Type1072 { get; set; }
+        public global::Portkey.InviteStatus? Type1072 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Invite>? Type1073 { get; set; }
+        public global::Portkey.InviteList? Type1073 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.User? Type1074 { get; set; }
+        public global::Portkey.InviteListObject? Type1074 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UserObject? Type1075 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Invite>? Type1075 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UserRole? Type1076 { get; set; }
+        public global::Portkey.User? Type1076 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UserList? Type1077 { get; set; }
+        public global::Portkey.UserObject? Type1077 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UserListObject? Type1078 { get; set; }
+        public global::Portkey.UserRole? Type1078 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.User>? Type1079 { get; set; }
+        public global::Portkey.UserList? Type1079 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMember? Type1080 { get; set; }
+        public global::Portkey.UserListObject? Type1080 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberObject? Type1081 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.User>? Type1081 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberOrgRole? Type1082 { get; set; }
+        public global::Portkey.WorkspaceMember? Type1082 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberRole? Type1083 { get; set; }
+        public global::Portkey.WorkspaceMemberObject? Type1083 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberStatus? Type1084 { get; set; }
+        public global::Portkey.WorkspaceMemberOrgRole? Type1084 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberList? Type1085 { get; set; }
+        public global::Portkey.WorkspaceMemberRole? Type1085 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceMemberListObject? Type1086 { get; set; }
+        public global::Portkey.WorkspaceMemberStatus? Type1086 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceMember>? Type1087 { get; set; }
+        public global::Portkey.WorkspaceMemberList? Type1087 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Workspace? Type1088 { get; set; }
+        public global::Portkey.WorkspaceMemberListObject? Type1088 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceDefaults? Type1089 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.WorkspaceMember>? Type1089 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceDefaultsObject? Type1090 { get; set; }
+        public global::Portkey.Workspace? Type1090 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceList? Type1091 { get; set; }
+        public global::Portkey.WorkspaceDefaults? Type1091 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceListObject? Type1092 { get; set; }
+        public global::Portkey.WorkspaceDefaultsObject? Type1092 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Workspace>? Type1093 { get; set; }
+        public global::Portkey.WorkspaceList? Type1093 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceWithUsers? Type1094 { get; set; }
+        public global::Portkey.WorkspaceListObject? Type1094 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceWithUsersDefaults? Type1095 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Workspace>? Type1095 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WorkspaceWithUsersDefaultsObject? Type1096 { get; set; }
+        public global::Portkey.WorkspaceWithUsers? Type1096 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ScimWorkspaceMapping? Type1097 { get; set; }
+        public global::Portkey.WorkspaceWithUsersDefaults? Type1097 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ScimWorkspaceMappingRole? Type1098 { get; set; }
+        public global::Portkey.WorkspaceWithUsersDefaultsObject? Type1098 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Collection? Type1099 { get; set; }
+        public global::Portkey.ScimWorkspaceMapping? Type1099 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionStatus? Type1100 { get; set; }
+        public global::Portkey.ScimWorkspaceMappingRole? Type1100 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionDetails? Type1101 { get; set; }
+        public global::Portkey.Collection? Type1101 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionWithDetails? Type1102 { get; set; }
+        public global::Portkey.CollectionStatus? Type1102 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionWithDetailsVariant2? Type1103 { get; set; }
+        public global::Portkey.CollectionDetails? Type1103 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ChildCollection? Type1104 { get; set; }
+        public global::Portkey.CollectionWithDetails? Type1104 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionWithChildCollections? Type1105 { get; set; }
+        public global::Portkey.CollectionWithDetailsVariant2? Type1105 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CollectionWithChildCollectionsVariant2? Type1106 { get; set; }
+        public global::Portkey.ChildCollection? Type1106 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ChildCollection>? Type1107 { get; set; }
+        public global::Portkey.CollectionWithChildCollections? Type1107 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Label? Type1108 { get; set; }
+        public global::Portkey.CollectionWithChildCollectionsVariant2? Type1108 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateLabelRequest? Type1109 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ChildCollection>? Type1109 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateLabelRequest? Type1110 { get; set; }
+        public global::Portkey.Label? Type1110 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateLabelResponse? Type1111 { get; set; }
+        public global::Portkey.CreateLabelRequest? Type1111 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListLabelsResponse? Type1112 { get; set; }
+        public global::Portkey.UpdateLabelRequest? Type1112 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Label>? Type1113 { get; set; }
+        public global::Portkey.CreateLabelResponse? Type1113 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptSummary? Type1114 { get; set; }
+        public global::Portkey.ListLabelsResponse? Type1114 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptSummaryObject? Type1115 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Label>? Type1115 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Prompt? Type1116 { get; set; }
+        public global::Portkey.PromptSummary? Type1116 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPromptVersionStatus? Type1117 { get; set; }
+        public global::Portkey.PromptSummaryObject? Type1117 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<object>? Type1118 { get; set; }
+        public global::Portkey.Prompt? Type1118 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptVersionSummary? Type1119 { get; set; }
+        public global::Portkey.PromptPromptVersionStatus? Type1119 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptVersionSummaryStatus? Type1120 { get; set; }
+        public global::System.Collections.Generic.IList<object>? Type1120 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptVersionSummaryObject? Type1121 { get; set; }
+        public global::Portkey.PromptVersionSummary? Type1121 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialSummary? Type1122 { get; set; }
+        public global::Portkey.PromptVersionSummaryStatus? Type1122 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialSummaryStatus? Type1123 { get; set; }
+        public global::Portkey.PromptVersionSummaryObject? Type1123 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialSummaryObject? Type1124 { get; set; }
+        public global::Portkey.PromptPartialSummary? Type1124 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartial? Type1125 { get; set; }
+        public global::Portkey.PromptPartialSummaryStatus? Type1125 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialStatus? Type1126 { get; set; }
+        public global::Portkey.PromptPartialSummaryObject? Type1126 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialVersion? Type1127 { get; set; }
+        public global::Portkey.PromptPartial? Type1127 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialVersionPromptVersionStatus? Type1128 { get; set; }
+        public global::Portkey.PromptPartialStatus? Type1128 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptPartialVersionObject? Type1129 { get; set; }
+        public global::Portkey.PromptPartialVersion? Type1129 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CustomLog? Type1130 { get; set; }
+        public global::Portkey.PromptPartialVersionPromptVersionStatus? Type1130 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CustomLogRequest? Type1131 { get; set; }
+        public global::Portkey.PromptPartialVersionObject? Type1131 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CustomLogResponse? Type1132 { get; set; }
+        public global::Portkey.CustomLog? Type1132 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CustomLogMetadata? Type1133 { get; set; }
+        public global::Portkey.CustomLogRequest? Type1133 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportListResponse? Type1134 { get; set; }
+        public global::Portkey.CustomLogResponse? Type1134 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportListResponseObject? Type1135 { get; set; }
+        public global::Portkey.CustomLogMetadata? Type1135 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ExportItem>? Type1136 { get; set; }
+        public global::Portkey.ExportListResponse? Type1136 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportItem? Type1137 { get; set; }
+        public global::Portkey.ExportListResponseObject? Type1137 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GenerationsFilterSchema? Type1138 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ExportItem>? Type1138 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.LogExportsRequestedDataItem>? Type1139 { get; set; }
+        public global::Portkey.ExportItem? Type1139 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportItemStatus? Type1140 { get; set; }
+        public global::Portkey.GenerationsFilterSchema? Type1140 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportItemObject? Type1141 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.LogExportsRequestedDataItem>? Type1141 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateExportResponse? Type1142 { get; set; }
+        public global::Portkey.ExportItemStatus? Type1142 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateExportResponseObject? Type1143 { get; set; }
+        public global::Portkey.ExportItemObject? Type1143 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportTaskResponse? Type1144 { get; set; }
+        public global::Portkey.UpdateExportResponse? Type1144 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ExportTaskResponseObject? Type1145 { get; set; }
+        public global::Portkey.UpdateExportResponseObject? Type1145 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DownloadLogsResponse? Type1146 { get; set; }
+        public global::Portkey.ExportTaskResponse? Type1146 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.LogObject? Type1147 { get; set; }
+        public global::Portkey.ExportTaskResponseObject? Type1147 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.LogRequest? Type1148 { get; set; }
+        public global::Portkey.DownloadLogsResponse? Type1148 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.LogResponse? Type1149 { get; set; }
+        public global::Portkey.LogObject? Type1149 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnalyticsMetrics? Type1150 { get; set; }
+        public global::Portkey.LogRequest? Type1150 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RequestResponseObject? Type1151 { get; set; }
+        public global::Portkey.LogResponse? Type1151 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.LogRequestMethod? Type1152 { get; set; }
+        public global::Portkey.AnalyticsMetrics? Type1152 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.LogExportsRequestedDataItem? Type1153 { get; set; }
+        public global::Portkey.RequestResponseObject? Type1153 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuditLogObjectList? Type1154 { get; set; }
+        public global::Portkey.LogRequestMethod? Type1154 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AuditLogObjectListRecord>? Type1155 { get; set; }
+        public global::Portkey.LogExportsRequestedDataItem? Type1155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuditLogObjectListRecord? Type1156 { get; set; }
+        public global::Portkey.AuditLogObjectList? Type1156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuditLogObjectListRecordMethod? Type1157 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AuditLogObjectListRecord>? Type1157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuditLogObjectListRecordUserType? Type1158 { get; set; }
+        public global::Portkey.AuditLogObjectListRecord? Type1158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AuditLogObjectListObject? Type1159 { get; set; }
+        public global::Portkey.AuditLogObjectListRecordMethod? Type1159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObject? Type1160 { get; set; }
+        public global::Portkey.AuditLogObjectListRecordUserType? Type1160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectType? Type1161 { get; set; }
+        public global::Portkey.AuditLogObjectListObject? Type1161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectStatus? Type1162 { get; set; }
+        public global::Portkey.ApiKeyObject? Type1162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectCreationMode? Type1163 { get; set; }
+        public global::Portkey.ApiKeyObjectType? Type1163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ApiKeyObjectRateLimit>? Type1164 { get; set; }
+        public global::Portkey.ApiKeyObjectStatus? Type1164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectRateLimit? Type1165 { get; set; }
+        public global::Portkey.ApiKeyObjectCreationMode? Type1165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectDefaults? Type1166 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ApiKeyObjectRateLimit>? Type1166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectObject? Type1167 { get; set; }
+        public global::Portkey.ApiKeyObjectRateLimit? Type1167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectList? Type1168 { get; set; }
+        public global::Portkey.ApiKeyObjectDefaults? Type1168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ApiKeyObjectListObject? Type1169 { get; set; }
+        public global::Portkey.ApiKeyObjectObject? Type1169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ApiKeyObject>? Type1170 { get; set; }
+        public global::Portkey.ApiKeyObjectList? Type1170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObject? Type1171 { get; set; }
+        public global::Portkey.ApiKeyObjectListObject? Type1171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateApiKeyObjectRateLimit>? Type1172 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ApiKeyObject>? Type1172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectRateLimit? Type1173 { get; set; }
+        public global::Portkey.CreateApiKeyObject? Type1173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectRateLimitType? Type1174 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateApiKeyObjectRateLimit>? Type1174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectRateLimitUnit? Type1175 { get; set; }
+        public global::Portkey.CreateApiKeyObjectRateLimit? Type1175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectDefaults? Type1176 { get; set; }
+        public global::Portkey.CreateApiKeyObjectRateLimitType? Type1176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectRotationPolicy? Type1177 { get; set; }
+        public global::Portkey.CreateApiKeyObjectRateLimitUnit? Type1177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateApiKeyObjectRotationPolicyRotationPeriod? Type1178 { get; set; }
+        public global::Portkey.CreateApiKeyObjectDefaults? Type1178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObject? Type1179 { get; set; }
+        public global::Portkey.CreateApiKeyObjectRotationPolicy? Type1179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.UpdateApiKeyObjectRateLimit>? Type1180 { get; set; }
+        public global::Portkey.CreateApiKeyObjectRotationPolicyRotationPeriod? Type1180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectRateLimit? Type1181 { get; set; }
+        public global::Portkey.UpdateApiKeyObject? Type1181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectRateLimitType? Type1182 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.UpdateApiKeyObjectRateLimit>? Type1182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectRateLimitUnit? Type1183 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectRateLimit? Type1183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectDefaults? Type1184 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectRateLimitType? Type1184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectRotationPolicy? Type1185 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectRateLimitUnit? Type1185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateApiKeyObjectRotationPolicyRotationPeriod? Type1186 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectDefaults? Type1186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RotateApiKeyRequest? Type1187 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectRotationPolicy? Type1187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RotateApiKeyResponse? Type1188 { get; set; }
+        public global::Portkey.UpdateApiKeyObjectRotationPolicyRotationPeriod? Type1188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptRenderResponse? Type1189 { get; set; }
+        public global::Portkey.RotateApiKeyRequest? Type1189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionRequest, global::Portkey.CreateCompletionRequest>? Type1190 { get; set; }
+        public global::Portkey.RotateApiKeyResponse? Type1190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateGuardrailRequest? Type1191 { get; set; }
+        public global::Portkey.PromptRenderResponse? Type1191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateGuardrailRequestTarget? Type1192 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionRequest, global::Portkey.CreateCompletionRequest>? Type1192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GuardrailCheck>? Type1193 { get; set; }
+        public global::Portkey.CreateGuardrailRequest? Type1193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailCheck? Type1194 { get; set; }
+        public global::Portkey.CreateGuardrailRequestTarget? Type1194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailActions? Type1195 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GuardrailCheck>? Type1195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateGuardrailRequest? Type1196 { get; set; }
+        public global::Portkey.GuardrailCheck? Type1196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailActionsOnSuccess? Type1197 { get; set; }
+        public global::Portkey.GuardrailActions? Type1197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailActionsOnSuccessFeedback? Type1198 { get; set; }
+        public global::Portkey.UpdateGuardrailRequest? Type1198 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailActionsOnFail? Type1199 { get; set; }
+        public global::Portkey.GuardrailActionsOnSuccess? Type1199 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailActionsOnFailFeedback? Type1200 { get; set; }
+        public global::Portkey.GuardrailActionsOnSuccessFeedback? Type1200 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailCheckId? Type1201 { get; set; }
+        public global::Portkey.GuardrailActionsOnFail? Type1201 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.JWTParameters? Type1202 { get; set; }
+        public global::Portkey.GuardrailActionsOnFailFeedback? Type1202 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ModelWhitelistParameters? Type1203 { get; set; }
+        public global::Portkey.GuardrailCheckId? Type1203 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RegexMatchParameters? Type1204 { get; set; }
+        public global::Portkey.JWTParameters? Type1204 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SentenceCountParameters? Type1205 { get; set; }
+        public global::Portkey.ModelWhitelistParameters? Type1205 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WordCountParameters? Type1206 { get; set; }
+        public global::Portkey.RegexMatchParameters? Type1206 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CharacterCountParameters? Type1207 { get; set; }
+        public global::Portkey.SentenceCountParameters? Type1207 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.JSONSchemaParameters? Type1208 { get; set; }
+        public global::Portkey.WordCountParameters? Type1208 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.JSONKeysParameters? Type1209 { get; set; }
+        public global::Portkey.CharacterCountParameters? Type1209 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ContainsParameters? Type1210 { get; set; }
+        public global::Portkey.JSONSchemaParameters? Type1210 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ValidUrlsParameters? Type1211 { get; set; }
+        public global::Portkey.JSONKeysParameters? Type1211 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ContainsCodeParameters? Type1212 { get; set; }
+        public global::Portkey.ContainsParameters? Type1212 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.WebhookParameters? Type1213 { get; set; }
+        public global::Portkey.ValidUrlsParameters? Type1213 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EndsWithParameters? Type1214 { get; set; }
+        public global::Portkey.ContainsCodeParameters? Type1214 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UppercaseParameters? Type1215 { get; set; }
+        public global::Portkey.WebhookParameters? Type1215 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RequiredMetadataKeysParameters? Type1216 { get; set; }
+        public global::Portkey.EndsWithParameters? Type1216 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllowedRequestTypesParameters? Type1217 { get; set; }
+        public global::Portkey.UppercaseParameters? Type1217 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.SydeGuardParameters? Type1218 { get; set; }
+        public global::Portkey.RequiredMetadataKeysParameters? Type1218 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AporiaParameters? Type1219 { get; set; }
+        public global::Portkey.AllowedRequestTypesParameters? Type1219 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PillarScanParameters? Type1220 { get; set; }
+        public global::Portkey.SydeGuardParameters? Type1220 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PatronusParameters? Type1221 { get; set; }
+        public global::Portkey.AporiaParameters? Type1221 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PatronusCustomParameters? Type1222 { get; set; }
+        public global::Portkey.PillarScanParameters? Type1222 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyModerationParameters? Type1223 { get; set; }
+        public global::Portkey.PatronusParameters? Type1223 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyLanguageParameters? Type1224 { get; set; }
+        public global::Portkey.PatronusCustomParameters? Type1224 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyPIIParameters? Type1225 { get; set; }
+        public global::Portkey.PortkeyModerationParameters? Type1225 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MistralModerationParameters? Type1226 { get; set; }
+        public global::Portkey.PortkeyLanguageParameters? Type1226 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockGuardParameters? Type1227 { get; set; }
+        public global::Portkey.PortkeyPIIParameters? Type1227 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PromptfooParameters? Type1228 { get; set; }
+        public global::Portkey.MistralModerationParameters? Type1228 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AcuvityScanParameters? Type1229 { get; set; }
+        public global::Portkey.BedrockGuardParameters? Type1229 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureContentSafetyParameters? Type1230 { get; set; }
+        public global::Portkey.PromptfooParameters? Type1230 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzurePIIParameters? Type1231 { get; set; }
+        public global::Portkey.AcuvityScanParameters? Type1231 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PANWPrismaParameters? Type1232 { get; set; }
+        public global::Portkey.AzureContentSafetyParameters? Type1232 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BasicParameters? Type1233 { get; set; }
+        public global::Portkey.AzurePIIParameters? Type1233 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateGuardrailResponse? Type1234 { get; set; }
+        public global::Portkey.PANWPrismaParameters? Type1234 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateGuardrailResponse? Type1235 { get; set; }
+        public global::Portkey.BasicParameters? Type1235 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListGuardrailsResponse? Type1236 { get; set; }
+        public global::Portkey.CreateGuardrailResponse? Type1236 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GuardrailSummary>? Type1237 { get; set; }
+        public global::Portkey.UpdateGuardrailResponse? Type1237 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailSummary? Type1238 { get; set; }
+        public global::Portkey.ListGuardrailsResponse? Type1238 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailSummaryTarget? Type1239 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GuardrailSummary>? Type1239 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailSummaryStatus? Type1240 { get; set; }
+        public global::Portkey.GuardrailSummary? Type1240 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailDetails? Type1241 { get; set; }
+        public global::Portkey.GuardrailSummaryTarget? Type1241 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GuardrailDetailsVariant2? Type1242 { get; set; }
+        public global::Portkey.GuardrailSummaryStatus? Type1242 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerMapping>? Type1243 { get; set; }
+        public global::Portkey.GuardrailDetails? Type1243 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerMapping? Type1244 { get; set; }
+        public global::Portkey.GuardrailDetailsVariant2? Type1244 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerMappingRunOnItem>? Type1245 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerMapping>? Type1245 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerMappingRunOnItem? Type1246 { get; set; }
+        public global::Portkey.McpServerMapping? Type1246 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::System.Guid>? Type1247 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerMappingRunOnItem>? Type1247 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkSyncMcpServerMappingsRequest? Type1248 { get; set; }
+        public global::Portkey.McpServerMappingRunOnItem? Type1248 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Portkey.BulkSyncMcpServerMappingsRequestMcpServers2>? Type1249 { get; set; }
+        public global::System.Collections.Generic.IList<global::System.Guid>? Type1249 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkSyncMcpServerMappingsRequestMcpServers2? Type1250 { get; set; }
+        public global::Portkey.BulkSyncMcpServerMappingsRequest? Type1250 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BulkSyncMcpServerMappingsRequestMcpServersRunOnItem>? Type1251 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Portkey.BulkSyncMcpServerMappingsRequestMcpServers2>? Type1251 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkSyncMcpServerMappingsRequestMcpServersRunOnItem? Type1252 { get; set; }
+        public global::Portkey.BulkSyncMcpServerMappingsRequestMcpServers2? Type1252 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkSyncMcpServerMappingsResponse? Type1253 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BulkSyncMcpServerMappingsRequestMcpServersRunOnItem>? Type1253 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpsertMcpServerMappingRequest? Type1254 { get; set; }
+        public global::Portkey.BulkSyncMcpServerMappingsRequestMcpServersRunOnItem? Type1254 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.UpsertMcpServerMappingRequestRunOnItem>? Type1255 { get; set; }
+        public global::Portkey.BulkSyncMcpServerMappingsResponse? Type1255 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpsertMcpServerMappingRequestRunOnItem? Type1256 { get; set; }
+        public global::Portkey.UpsertMcpServerMappingRequest? Type1256 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpsertMcpServerMappingResponse? Type1257 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.UpsertMcpServerMappingRequestRunOnItem>? Type1257 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.JSONKeysParametersOperator? Type1258 { get; set; }
+        public global::Portkey.UpsertMcpServerMappingRequestRunOnItem? Type1258 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ContainsParametersOperator? Type1259 { get; set; }
+        public global::Portkey.UpsertMcpServerMappingResponse? Type1259 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ContainsCodeParametersFormat? Type1260 { get; set; }
+        public global::Portkey.JSONKeysParametersOperator? Type1260 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RequiredMetadataKeysParametersOperator? Type1261 { get; set; }
+        public global::Portkey.ContainsParametersOperator? Type1261 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AllowedRequestTypesParametersAllowedType>? Type1262 { get; set; }
+        public global::Portkey.ContainsCodeParametersFormat? Type1262 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllowedRequestTypesParametersAllowedType? Type1263 { get; set; }
+        public global::Portkey.RequiredMetadataKeysParametersOperator? Type1263 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AllowedRequestTypesParametersBlockedType>? Type1264 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AllowedRequestTypesParametersAllowedType>? Type1264 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllowedRequestTypesParametersBlockedType? Type1265 { get; set; }
+        public global::Portkey.AllowedRequestTypesParametersAllowedType? Type1265 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PillarScanParametersScanner>? Type1266 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AllowedRequestTypesParametersBlockedType>? Type1266 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PillarScanParametersScanner? Type1267 { get; set; }
+        public global::Portkey.AllowedRequestTypesParametersBlockedType? Type1267 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PortkeyModerationParametersCategorie>? Type1268 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PillarScanParametersScanner>? Type1268 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyModerationParametersCategorie? Type1269 { get; set; }
+        public global::Portkey.PillarScanParametersScanner? Type1269 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyLanguageParametersLanguage? Type1270 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PortkeyModerationParametersCategorie>? Type1270 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PortkeyPIIParametersCategorie>? Type1271 { get; set; }
+        public global::Portkey.PortkeyModerationParametersCategorie? Type1271 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyPIIParametersCategorie? Type1272 { get; set; }
+        public global::Portkey.PortkeyLanguageParametersLanguage? Type1272 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.MistralModerationParametersCategorie>? Type1273 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PortkeyPIIParametersCategorie>? Type1273 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.MistralModerationParametersCategorie? Type1274 { get; set; }
+        public global::Portkey.PortkeyPIIParametersCategorie? Type1274 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AcuvityScanParametersLanguageValues? Type1275 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.MistralModerationParametersCategorie>? Type1275 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AcuvityScanParametersPiiCategorie>? Type1276 { get; set; }
+        public global::Portkey.MistralModerationParametersCategorie? Type1276 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AcuvityScanParametersPiiCategorie? Type1277 { get; set; }
+        public global::Portkey.AcuvityScanParametersLanguageValues? Type1277 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AcuvityScanParametersSecretsCategorie>? Type1278 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AcuvityScanParametersPiiCategorie>? Type1278 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AcuvityScanParametersSecretsCategorie? Type1279 { get; set; }
+        public global::Portkey.AcuvityScanParametersPiiCategorie? Type1279 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AzureContentSafetyParametersCategorie>? Type1280 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AcuvityScanParametersSecretsCategorie>? Type1280 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzureContentSafetyParametersCategorie? Type1281 { get; set; }
+        public global::Portkey.AcuvityScanParametersSecretsCategorie? Type1281 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AzurePIIParametersDomain? Type1282 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AzureContentSafetyParametersCategorie>? Type1282 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockBatchJob? Type1283 { get; set; }
+        public global::Portkey.AzureContentSafetyParametersCategorie? Type1283 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIBatchJob? Type1284 { get; set; }
+        public global::Portkey.AzurePIIParametersDomain? Type1284 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BedrockBatchParams? Type1285 { get; set; }
+        public global::Portkey.BedrockBatchJob? Type1285 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CommonBatchParams? Type1286 { get; set; }
+        public global::Portkey.OpenAIBatchJob? Type1286 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIBatchJobCompletionWindow? Type1287 { get; set; }
+        public global::Portkey.BedrockBatchParams? Type1287 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OpenAIBatchJobEndpoint? Type1288 { get; set; }
+        public global::Portkey.CommonBatchParams? Type1288 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyBatchJob? Type1289 { get; set; }
+        public global::Portkey.OpenAIBatchJobCompletionWindow? Type1289 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyBatchOptions? Type1290 { get; set; }
+        public global::Portkey.OpenAIBatchJobEndpoint? Type1290 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<global::Portkey.PortkeyBatchJobProviderOptionsBedrockOptions, global::Portkey.PortkeyBatchJobProviderOptionsVertexOptions>? Type1291 { get; set; }
+        public global::Portkey.PortkeyBatchJob? Type1291 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyBatchJobProviderOptionsBedrockOptions? Type1292 { get; set; }
+        public global::Portkey.PortkeyBatchOptions? Type1292 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PortkeyBatchJobProviderOptionsVertexOptions? Type1293 { get; set; }
+        public global::Portkey.AnyOf<global::Portkey.PortkeyBatchJobProviderOptionsBedrockOptions, global::Portkey.PortkeyBatchJobProviderOptionsVertexOptions>? Type1293 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VertexBatchJob? Type1294 { get; set; }
+        public global::Portkey.PortkeyBatchJobProviderOptionsBedrockOptions? Type1294 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.VertexBatchParams? Type1295 { get; set; }
+        public global::Portkey.PortkeyBatchJobProviderOptionsVertexOptions? Type1295 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.Condition? Type1296 { get; set; }
+        public global::Portkey.VertexBatchJob? Type1296 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GroupBy? Type1297 { get; set; }
+        public global::Portkey.VertexBatchParams? Type1297 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateUsageLimitsPolicyRequest? Type1298 { get; set; }
+        public global::Portkey.Condition? Type1298 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Condition>? Type1299 { get; set; }
+        public global::Portkey.GroupBy? Type1299 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GroupBy>? Type1300 { get; set; }
+        public global::Portkey.CreateUsageLimitsPolicyRequest? Type1300 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateUsageLimitsPolicyRequestType? Type1301 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Condition>? Type1301 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateUsageLimitsPolicyRequestPeriodicReset? Type1302 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GroupBy>? Type1302 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateUsageLimitsPolicyRequest? Type1303 { get; set; }
+        public global::Portkey.CreateUsageLimitsPolicyRequestType? Type1303 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateUsageLimitsPolicyRequestPeriodicReset? Type1304 { get; set; }
+        public global::Portkey.CreateUsageLimitsPolicyRequestPeriodicReset? Type1304 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRateLimitsPolicyRequest? Type1305 { get; set; }
+        public global::Portkey.UpdateUsageLimitsPolicyRequest? Type1305 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRateLimitsPolicyRequestType? Type1306 { get; set; }
+        public global::Portkey.UpdateUsageLimitsPolicyRequestPeriodicReset? Type1306 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRateLimitsPolicyRequestUnit? Type1307 { get; set; }
+        public global::Portkey.CreateRateLimitsPolicyRequest? Type1307 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateRateLimitsPolicyRequestTarget? Type1308 { get; set; }
+        public global::Portkey.CreateRateLimitsPolicyRequestType? Type1308 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateRateLimitsPolicyRequest? Type1309 { get; set; }
+        public global::Portkey.CreateRateLimitsPolicyRequestUnit? Type1309 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateRateLimitsPolicyRequestUnit? Type1310 { get; set; }
+        public global::Portkey.CreateRateLimitsPolicyRequestTarget? Type1310 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicy? Type1311 { get; set; }
+        public global::Portkey.UpdateRateLimitsPolicyRequest? Type1311 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyType? Type1312 { get; set; }
+        public global::Portkey.UpdateRateLimitsPolicyRequestUnit? Type1312 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyPeriodicReset? Type1313 { get; set; }
+        public global::Portkey.UsageLimitsPolicy? Type1313 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyStatus? Type1314 { get; set; }
+        public global::Portkey.UsageLimitsPolicyType? Type1314 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, global::Portkey.ValueKeyUsage>? Type1315 { get; set; }
+        public global::Portkey.UsageLimitsPolicyPeriodicReset? Type1315 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ValueKeyUsage? Type1316 { get; set; }
+        public global::Portkey.UsageLimitsPolicyStatus? Type1316 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ValueKeyUsageStatus? Type1317 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, global::Portkey.ValueKeyUsage>? Type1317 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicy? Type1318 { get; set; }
+        public global::Portkey.ValueKeyUsage? Type1318 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyType? Type1319 { get; set; }
+        public global::Portkey.ValueKeyUsageStatus? Type1319 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyUnit? Type1320 { get; set; }
+        public global::Portkey.RateLimitsPolicy? Type1320 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyStatus? Type1321 { get; set; }
+        public global::Portkey.RateLimitsPolicyType? Type1321 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyTarget? Type1322 { get; set; }
+        public global::Portkey.RateLimitsPolicyUnit? Type1322 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePolicyResponse? Type1323 { get; set; }
+        public global::Portkey.RateLimitsPolicyStatus? Type1323 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyListResponse? Type1324 { get; set; }
+        public global::Portkey.RateLimitsPolicyTarget? Type1324 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.UsageLimitsPolicy>? Type1325 { get; set; }
+        public global::Portkey.CreatePolicyResponse? Type1325 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyResponse? Type1326 { get; set; }
+        public global::Portkey.UsageLimitsPolicyListResponse? Type1326 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyResponseVariant2? Type1327 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.UsageLimitsPolicy>? Type1327 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyEntity? Type1328 { get; set; }
+        public global::Portkey.UsageLimitsPolicyResponse? Type1328 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UsageLimitsPolicyEntityListResponse? Type1329 { get; set; }
+        public global::Portkey.UsageLimitsPolicyResponseVariant2? Type1329 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.UsageLimitsPolicyEntity>? Type1330 { get; set; }
+        public global::Portkey.UsageLimitsPolicyEntity? Type1330 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyListResponse? Type1331 { get; set; }
+        public global::Portkey.UsageLimitsPolicyEntityListResponse? Type1331 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.RateLimitsPolicy>? Type1332 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.UsageLimitsPolicyEntity>? Type1332 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyResponse? Type1333 { get; set; }
+        public global::Portkey.RateLimitsPolicyListResponse? Type1333 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.RateLimitsPolicyResponseVariant2? Type1334 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.RateLimitsPolicy>? Type1334 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMcpIntegration? Type1335 { get; set; }
+        public global::Portkey.RateLimitsPolicyResponse? Type1335 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMcpIntegrationConfigurations? Type1336 { get; set; }
+        public global::Portkey.RateLimitsPolicyResponseVariant2? Type1336 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMcpIntegrationAuthType? Type1337 { get; set; }
+        public global::Portkey.CreateMcpIntegration? Type1337 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMcpIntegrationTransport? Type1338 { get; set; }
+        public global::Portkey.CreateMcpIntegrationConfigurations? Type1338 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCreateResponse? Type1339 { get; set; }
+        public global::Portkey.CreateMcpIntegrationAuthType? Type1339 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegration? Type1340 { get; set; }
+        public global::Portkey.CreateMcpIntegrationTransport? Type1340 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationAuthType? Type1341 { get; set; }
+        public global::Portkey.McpIntegrationCreateResponse? Type1341 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationTransport? Type1342 { get; set; }
+        public global::Portkey.McpIntegration? Type1342 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationType? Type1343 { get; set; }
+        public global::Portkey.McpIntegrationAuthType? Type1343 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationListItem? Type1344 { get; set; }
+        public global::Portkey.McpIntegrationTransport? Type1344 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationListItemType? Type1345 { get; set; }
+        public global::Portkey.McpIntegrationType? Type1345 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationListItemAuthType? Type1346 { get; set; }
+        public global::Portkey.McpIntegrationListItem? Type1346 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationListItemTransport? Type1347 { get; set; }
+        public global::Portkey.McpIntegrationListItemType? Type1347 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationListResponse? Type1348 { get; set; }
+        public global::Portkey.McpIntegrationListItemAuthType? Type1348 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationListItem>? Type1349 { get; set; }
+        public global::Portkey.McpIntegrationListItemTransport? Type1349 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateMcpIntegration? Type1350 { get; set; }
+        public global::Portkey.McpIntegrationListResponse? Type1350 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateMcpIntegrationConfigurations? Type1351 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationListItem>? Type1351 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateMcpIntegrationAuthType? Type1352 { get; set; }
+        public global::Portkey.UpdateMcpIntegration? Type1352 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateMcpIntegrationTransport? Type1353 { get; set; }
+        public global::Portkey.UpdateMcpIntegrationConfigurations? Type1353 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationWorkspaceItem? Type1354 { get; set; }
+        public global::Portkey.UpdateMcpIntegrationAuthType? Type1354 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationWorkspacesListResponse? Type1355 { get; set; }
+        public global::Portkey.UpdateMcpIntegrationTransport? Type1355 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationWorkspaceItem>? Type1356 { get; set; }
+        public global::Portkey.McpIntegrationWorkspaceItem? Type1356 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationWorkspacesLegacyResponse? Type1357 { get; set; }
+        public global::Portkey.McpIntegrationWorkspacesListResponse? Type1357 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationWorkspaces? Type1358 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationWorkspaceItem>? Type1358 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpIntegrationWorkspacesWorkspace>? Type1359 { get; set; }
+        public global::Portkey.McpIntegrationWorkspacesLegacyResponse? Type1359 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationWorkspacesWorkspace? Type1360 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationWorkspaces? Type1360 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationWorkspacesGlobalWorkspaceAccess? Type1361 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpIntegrationWorkspacesWorkspace>? Type1361 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilityItem? Type1362 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationWorkspacesWorkspace? Type1362 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilityItemType? Type1363 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationWorkspacesGlobalWorkspaceAccess? Type1363 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesCounts? Type1364 { get; set; }
+        public global::Portkey.McpIntegrationCapabilityItem? Type1364 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesCountsTools? Type1365 { get; set; }
+        public global::Portkey.McpIntegrationCapabilityItemType? Type1365 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesCountsPrompts? Type1366 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesCounts? Type1366 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesCountsResources? Type1367 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesCountsTools? Type1367 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesCountsResourceTemplates? Type1368 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesCountsPrompts? Type1368 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesListResponse? Type1369 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesCountsResources? Type1369 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationCapabilityItem>? Type1370 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesCountsResourceTemplates? Type1370 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationCapabilities? Type1371 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesListResponse? Type1371 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitie>? Type1372 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpIntegrationCapabilityItem>? Type1372 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitie? Type1373 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationCapabilities? Type1373 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitieType? Type1374 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitie>? Type1374 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesBulkUpdateResponse? Type1375 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitie? Type1375 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationMetadata? Type1376 { get; set; }
+        public global::Portkey.BulkUpdateMcpIntegrationCapabilitiesCapabilitieType? Type1376 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateMcpServer? Type1377 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesBulkUpdateResponse? Type1377 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCreateResponse? Type1378 { get; set; }
+        public global::Portkey.McpIntegrationMetadata? Type1378 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServer? Type1379 { get; set; }
+        public global::Portkey.CreateMcpServer? Type1379 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerMcpIntegrationDetails? Type1380 { get; set; }
+        public global::Portkey.McpServerCreateResponse? Type1380 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerListItem? Type1381 { get; set; }
+        public global::Portkey.McpServer? Type1381 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerListResponse? Type1382 { get; set; }
+        public global::Portkey.McpServerMcpIntegrationDetails? Type1382 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerListItem>? Type1383 { get; set; }
+        public global::Portkey.McpServerListItem? Type1383 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateMcpServer? Type1384 { get; set; }
+        public global::Portkey.McpServerListResponse? Type1384 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerTestResponse? Type1385 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerListItem>? Type1385 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilityItem? Type1386 { get; set; }
+        public global::Portkey.UpdateMcpServer? Type1386 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilityItemType? Type1387 { get; set; }
+        public global::Portkey.McpServerTestResponse? Type1387 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesCounts? Type1388 { get; set; }
+        public global::Portkey.McpServerCapabilityItem? Type1388 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesCountsTools? Type1389 { get; set; }
+        public global::Portkey.McpServerCapabilityItemType? Type1389 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesCountsPrompts? Type1390 { get; set; }
+        public global::Portkey.McpServerCapabilitiesCounts? Type1390 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesCountsResources? Type1391 { get; set; }
+        public global::Portkey.McpServerCapabilitiesCountsTools? Type1391 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesCountsResourceTemplates? Type1392 { get; set; }
+        public global::Portkey.McpServerCapabilitiesCountsPrompts? Type1392 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesListResponse? Type1393 { get; set; }
+        public global::Portkey.McpServerCapabilitiesCountsResources? Type1393 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerCapabilityItem>? Type1394 { get; set; }
+        public global::Portkey.McpServerCapabilitiesCountsResourceTemplates? Type1394 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerCapabilities? Type1395 { get; set; }
+        public global::Portkey.McpServerCapabilitiesListResponse? Type1395 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitie>? Type1396 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerCapabilityItem>? Type1396 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitie? Type1397 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerCapabilities? Type1397 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitieType? Type1398 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitie>? Type1398 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesBulkUpdateResponse? Type1399 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitie? Type1399 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerUserAccessItem? Type1400 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerCapabilitiesCapabilitieType? Type1400 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerUserAccessItemConnectionStatus? Type1401 { get; set; }
+        public global::Portkey.McpServerCapabilitiesBulkUpdateResponse? Type1401 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerUserAccessListResponse? Type1402 { get; set; }
+        public global::Portkey.McpServerUserAccessItem? Type1402 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerUserAccessItem>? Type1403 { get; set; }
+        public global::Portkey.McpServerUserAccessItemConnectionStatus? Type1403 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerUserAccessListResponseDefaultUserAccess? Type1404 { get; set; }
+        public global::Portkey.McpServerUserAccessListResponse? Type1404 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerUserAccess? Type1405 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerUserAccessItem>? Type1405 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpServerUserAccessUserAcces>? Type1406 { get; set; }
+        public global::Portkey.McpServerUserAccessListResponseDefaultUserAccess? Type1406 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerUserAccessUserAcces? Type1407 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerUserAccess? Type1407 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.BulkUpdateMcpServerUserAccessDefaultUserAccess? Type1408 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.BulkUpdateMcpServerUserAccessUserAcces>? Type1408 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerUserAccessBulkUpdateResponse? Type1409 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerUserAccessUserAcces? Type1409 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerConnectionItem? Type1410 { get; set; }
+        public global::Portkey.BulkUpdateMcpServerUserAccessDefaultUserAccess? Type1410 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerConnectionsListResponse? Type1411 { get; set; }
+        public global::Portkey.McpServerUserAccessBulkUpdateResponse? Type1411 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.McpServerConnectionItem>? Type1412 { get; set; }
+        public global::Portkey.McpServerConnectionItem? Type1412 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerConnectionDeleteResponse? Type1413 { get; set; }
+        public global::Portkey.McpServerConnectionsListResponse? Type1413 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentAuthSettings? Type1414 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.McpServerConnectionItem>? Type1414 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentAuthSettingsInput? Type1415 { get; set; }
+        public global::Portkey.McpServerConnectionDeleteResponse? Type1415 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentCredentials? Type1416 { get; set; }
+        public global::Portkey.DeploymentAuthSettings? Type1416 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateDeploymentRequest? Type1417 { get; set; }
+        public global::Portkey.DeploymentAuthSettingsInput? Type1417 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateDeploymentRequestType? Type1418 { get; set; }
+        public global::Portkey.DeploymentCredentials? Type1418 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateDeploymentRequest? Type1419 { get; set; }
+        public global::Portkey.CreateDeploymentRequest? Type1419 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateDeploymentRequestType? Type1420 { get; set; }
+        public global::Portkey.CreateDeploymentRequestType? Type1420 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateDeploymentRequestStatus? Type1421 { get; set; }
+        public global::Portkey.UpdateDeploymentRequest? Type1421 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllOf<global::Portkey.DeploymentAuthSettingsInput, global::Portkey.UpdateDeploymentRequestAuthSettings>? Type1422 { get; set; }
+        public global::Portkey.UpdateDeploymentRequestType? Type1422 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateDeploymentRequestAuthSettings? Type1423 { get; set; }
+        public global::Portkey.UpdateDeploymentRequestStatus? Type1423 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentCreateResponse? Type1424 { get; set; }
+        public global::Portkey.AllOf<global::Portkey.DeploymentAuthSettingsInput, global::Portkey.UpdateDeploymentRequestAuthSettings>? Type1424 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentCreateResponseObject? Type1425 { get; set; }
+        public global::Portkey.UpdateDeploymentRequestAuthSettings? Type1425 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentListItem? Type1426 { get; set; }
+        public global::Portkey.DeploymentCreateResponse? Type1426 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentListItemType? Type1427 { get; set; }
+        public global::Portkey.DeploymentCreateResponseObject? Type1427 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentListItemStatus? Type1428 { get; set; }
+        public global::Portkey.DeploymentListItem? Type1428 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentListItemConnectionStatus? Type1429 { get; set; }
+        public global::Portkey.DeploymentListItemType? Type1429 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentListItemObject? Type1430 { get; set; }
+        public global::Portkey.DeploymentListItemStatus? Type1430 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentDetailResponse? Type1431 { get; set; }
+        public global::Portkey.DeploymentListItemConnectionStatus? Type1431 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentDetailResponseVariant2? Type1432 { get; set; }
+        public global::Portkey.DeploymentListItemObject? Type1432 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AllOf<global::Portkey.DeploymentAuthSettings, global::Portkey.DeploymentDetailResponseVariant2AuthSettings>? Type1433 { get; set; }
+        public global::Portkey.DeploymentDetailResponse? Type1433 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentDetailResponseVariant2AuthSettings? Type1434 { get; set; }
+        public global::Portkey.DeploymentDetailResponseVariant2? Type1434 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.DeploymentDetailResponseVariant2Workspace>? Type1435 { get; set; }
+        public global::Portkey.AllOf<global::Portkey.DeploymentAuthSettings, global::Portkey.DeploymentDetailResponseVariant2AuthSettings>? Type1435 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentDetailResponseVariant2Workspace? Type1436 { get; set; }
+        public global::Portkey.DeploymentDetailResponseVariant2AuthSettings? Type1436 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponse? Type1437 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.DeploymentDetailResponseVariant2Workspace>? Type1437 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseStatus? Type1438 { get; set; }
+        public global::Portkey.DeploymentDetailResponseVariant2Workspace? Type1438 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseOutbound? Type1439 { get; set; }
+        public global::Portkey.DeploymentPingResponse? Type1439 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseOutboundStatus? Type1440 { get; set; }
+        public global::Portkey.DeploymentPingResponseStatus? Type1440 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseInbound? Type1441 { get; set; }
+        public global::Portkey.DeploymentPingResponseOutbound? Type1441 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseInboundStatus? Type1442 { get; set; }
+        public global::Portkey.DeploymentPingResponseOutboundStatus? Type1442 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeploymentPingResponseObject? Type1443 { get; set; }
+        public global::Portkey.DeploymentPingResponseInbound? Type1443 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEgressAllowlistRequest? Type1444 { get; set; }
+        public global::Portkey.DeploymentPingResponseInboundStatus? Type1444 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateEgressAllowlistRequest? Type1445 { get; set; }
+        public global::Portkey.DeploymentPingResponseObject? Type1445 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EgressAllowlistEntry? Type1446 { get; set; }
+        public global::Portkey.CreateEgressAllowlistRequest? Type1446 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EgressAllowlistEntryStatus? Type1447 { get; set; }
+        public global::Portkey.UpdateEgressAllowlistRequest? Type1447 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.EgressAllowlistEntryObject? Type1448 { get; set; }
+        public global::Portkey.EgressAllowlistEntry? Type1448 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicySubject? Type1449 { get; set; }
+        public global::Portkey.EgressAllowlistEntryStatus? Type1449 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicySubjectType? Type1450 { get; set; }
+        public global::Portkey.EgressAllowlistEntryObject? Type1450 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicySubjectDetails? Type1451 { get; set; }
+        public global::Portkey.AccessPolicySubject? Type1451 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicySubjectDetailsType? Type1452 { get; set; }
+        public global::Portkey.AccessPolicySubjectType? Type1452 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyTarget? Type1453 { get; set; }
+        public global::Portkey.AccessPolicySubjectDetails? Type1453 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyMcpServerTarget? Type1454 { get; set; }
+        public global::Portkey.AccessPolicySubjectDetailsType? Type1454 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyProviderTarget? Type1455 { get; set; }
+        public global::Portkey.AccessPolicyTarget? Type1455 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyTargetDiscriminator? Type1456 { get; set; }
+        public global::Portkey.AccessPolicyMcpServerTarget? Type1456 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyTargetDiscriminatorType? Type1457 { get; set; }
+        public global::Portkey.AccessPolicyProviderTarget? Type1457 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyMcpServerTargetType? Type1458 { get; set; }
+        public global::Portkey.AccessPolicyTargetDiscriminator? Type1458 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.AccessPolicyMcpServerTargetTools?, global::System.Collections.Generic.IList<string>>? Type1459 { get; set; }
+        public global::Portkey.AccessPolicyTargetDiscriminatorType? Type1459 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyMcpServerTargetTools? Type1460 { get; set; }
+        public global::Portkey.AccessPolicyMcpServerTargetType? Type1460 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyProviderTargetType? Type1461 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.AccessPolicyMcpServerTargetTools?, global::System.Collections.Generic.IList<string>>? Type1461 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.AccessPolicyProviderTargetModels?, global::System.Collections.Generic.IList<string>>? Type1462 { get; set; }
+        public global::Portkey.AccessPolicyMcpServerTargetTools? Type1462 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyProviderTargetModels? Type1463 { get; set; }
+        public global::Portkey.AccessPolicyProviderTargetType? Type1463 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAccessPolicyRequest? Type1464 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.AccessPolicyProviderTargetModels?, global::System.Collections.Generic.IList<string>>? Type1464 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAccessPolicyRequestEffect? Type1465 { get; set; }
+        public global::Portkey.AccessPolicyProviderTargetModels? Type1465 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicySubject>? Type1466 { get; set; }
+        public global::Portkey.CreateAccessPolicyRequest? Type1466 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicyTarget>? Type1467 { get; set; }
+        public global::Portkey.CreateAccessPolicyRequestEffect? Type1467 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateAccessPolicyRequest? Type1468 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicySubject>? Type1468 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateAccessPolicyRequestEffect? Type1469 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicyTarget>? Type1469 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicy? Type1470 { get; set; }
+        public global::Portkey.UpdateAccessPolicyRequest? Type1470 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyEffect? Type1471 { get; set; }
+        public global::Portkey.UpdateAccessPolicyRequestEffect? Type1471 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicySubjectDetails>? Type1472 { get; set; }
+        public global::Portkey.AccessPolicy? Type1472 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyStatus? Type1473 { get; set; }
+        public global::Portkey.AccessPolicyEffect? Type1473 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyObject? Type1474 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicySubjectDetails>? Type1474 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyListItem? Type1475 { get; set; }
+        public global::Portkey.AccessPolicyStatus? Type1475 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyListItemEffect? Type1476 { get; set; }
+        public global::Portkey.AccessPolicyObject? Type1476 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyListItemStatus? Type1477 { get; set; }
+        public global::Portkey.AccessPolicyListItem? Type1477 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AccessPolicyListItemObject? Type1478 { get; set; }
+        public global::Portkey.AccessPolicyListItemEffect? Type1478 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCollectionsRequest? Type1479 { get; set; }
+        public global::Portkey.AccessPolicyListItemStatus? Type1479 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutCollectionsRequest? Type1480 { get; set; }
+        public global::Portkey.AccessPolicyListItemObject? Type1480 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptRequest? Type1481 { get; set; }
+        public global::Portkey.CreateCollectionsRequest? Type1481 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptRequest? Type1482 { get; set; }
+        public global::Portkey.PutCollectionsRequest? Type1482 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptVersionRequest? Type1483 { get; set; }
+        public global::Portkey.CreatePromptRequest? Type1483 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptDefaultRequest? Type1484 { get; set; }
+        public global::Portkey.UpdatePromptRequest? Type1484 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptPartialRequest? Type1485 { get; set; }
+        public global::Portkey.UpdatePromptVersionRequest? Type1485 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptPartialRequest? Type1486 { get; set; }
+        public global::Portkey.UpdatePromptDefaultRequest? Type1486 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptPartialDefaultRequest? Type1487 { get; set; }
+        public global::Portkey.CreatePromptPartialRequest? Type1487 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptCompletionRequest2? Type1488 { get; set; }
+        public global::Portkey.UpdatePromptPartialRequest? Type1488 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptRenderRequest2? Type1489 { get; set; }
+        public global::Portkey.UpdatePromptPartialDefaultRequest? Type1489 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<global::Portkey.OpenAIFinetuneJob, global::Portkey.BedrockFinetuneJob, global::Portkey.PortkeyFinetuneJob>? Type1490 { get; set; }
+        public global::Portkey.CreatePromptCompletionRequest2? Type1490 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.AnyOf<global::Portkey.OpenAIBatchJob, global::Portkey.BedrockBatchJob, global::Portkey.VertexBatchJob, global::Portkey.PortkeyBatchJob>? Type1491 { get; set; }
+        public global::Portkey.CreatePromptRenderRequest2? Type1491 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateConfigRequest? Type1492 { get; set; }
+        public global::Portkey.AnyOf<global::Portkey.OpenAIFinetuneJob, global::Portkey.BedrockFinetuneJob, global::Portkey.PortkeyFinetuneJob>? Type1492 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateConfigRequest? Type1493 { get; set; }
+        public global::Portkey.AnyOf<global::Portkey.OpenAIBatchJob, global::Portkey.BedrockBatchJob, global::Portkey.VertexBatchJob, global::Portkey.PortkeyBatchJob>? Type1493 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateConfigRequestConfig? Type1494 { get; set; }
+        public global::Portkey.CreateConfigRequest? Type1494 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateProvidersRequest? Type1495 { get; set; }
+        public global::Portkey.UpdateConfigRequest? Type1495 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutProvidersRequest? Type1496 { get; set; }
+        public global::Portkey.UpdateConfigRequestConfig? Type1496 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysRequest? Type1497 { get; set; }
+        public global::Portkey.CreateProvidersRequest? Type1497 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysRequestProvider? Type1498 { get; set; }
+        public global::Portkey.PutProvidersRequest? Type1498 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateVirtualKeysRequestDeploymentConfigItem>? Type1499 { get; set; }
+        public global::Portkey.CreateVirtualKeysRequest? Type1499 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysRequestDeploymentConfigItem? Type1500 { get; set; }
+        public global::Portkey.CreateVirtualKeysRequestProvider? Type1500 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutVirtualKeysRequest? Type1501 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateVirtualKeysRequestDeploymentConfigItem>? Type1501 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PutVirtualKeysRequestDeploymentConfigItem>? Type1502 { get; set; }
+        public global::Portkey.CreateVirtualKeysRequestDeploymentConfigItem? Type1502 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutVirtualKeysRequestDeploymentConfigItem? Type1503 { get; set; }
+        public global::Portkey.PutVirtualKeysRequest? Type1503 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminUsersRequest? Type1504 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PutVirtualKeysRequestDeploymentConfigItem>? Type1504 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminUsersRequestRole? Type1505 { get; set; }
+        public global::Portkey.PutVirtualKeysRequestDeploymentConfigItem? Type1505 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminWorkspacesUsersRequest? Type1506 { get; set; }
+        public global::Portkey.PutAdminUsersRequest? Type1506 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CreateAdminWorkspacesUsersRequestUser>? Type1507 { get; set; }
+        public global::Portkey.PutAdminUsersRequestRole? Type1507 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminWorkspacesUsersRequestUser? Type1508 { get; set; }
+        public global::Portkey.CreateAdminWorkspacesUsersRequest? Type1508 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminWorkspacesUsersRequestUserRole? Type1509 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CreateAdminWorkspacesUsersRequestUser>? Type1509 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminWorkspacesUsersRequest? Type1510 { get; set; }
+        public global::Portkey.CreateAdminWorkspacesUsersRequestUser? Type1510 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminWorkspacesUsersRequestRole? Type1511 { get; set; }
+        public global::Portkey.CreateAdminWorkspacesUsersRequestUserRole? Type1511 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminWorkspacesRequest? Type1512 { get; set; }
+        public global::Portkey.PutAdminWorkspacesUsersRequest? Type1512 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminWorkspacesRequestDefaults? Type1513 { get; set; }
+        public global::Portkey.PutAdminWorkspacesUsersRequestRole? Type1513 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminWorkspacesRequest? Type1514 { get; set; }
+        public global::Portkey.CreateAdminWorkspacesRequest? Type1514 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutAdminWorkspacesRequestDefaults? Type1515 { get; set; }
+        public global::Portkey.CreateAdminWorkspacesRequestDefaults? Type1515 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateScimWorkspacesRequest? Type1516 { get; set; }
+        public global::Portkey.PutAdminWorkspacesRequest? Type1516 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateScimWorkspacesRequestRole? Type1517 { get; set; }
+        public global::Portkey.PutAdminWorkspacesRequestDefaults? Type1517 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.IList<global::Portkey.CustomLog>>? Type1518 { get; set; }
+        public global::Portkey.CreateScimWorkspacesRequest? Type1518 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CustomLog>? Type1519 { get; set; }
+        public global::Portkey.CreateScimWorkspacesRequestRole? Type1519 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutLogsExportsRequest? Type1520 { get; set; }
+        public global::Portkey.PutAdminOrganisationSettingsRequest? Type1520 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateLogsExportsRequest? Type1521 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsRequest? Type1521 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListModelsSort? Type1522 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettings? Type1522 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListModelsOrder? Type1523 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsRequestSsoSettingsType? Type1523 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListAssistantsOrder? Type1524 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsJwtRequest? Type1524 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListInputItemsOrder? Type1525 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimRequest? Type1525 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListMessagesOrder? Type1526 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequest? Type1526 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRunsOrder? Type1527 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsRequestRole? Type1527 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRunStepsOrder? Type1528 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequest? Type1528 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListVectorStoresOrder? Type1529 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsRequestRole? Type1529 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListVectorStoreFilesOrder? Type1530 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsDomainsRequest? Type1530 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListVectorStoreFilesFilter? Type1531 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsDomainsRequest? Type1531 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFilesInVectorStoreBatchOrder? Type1532 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsDomainsVerifyRequest? Type1532 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListFilesInVectorStoreBatchFilter? Type1533 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsRequest? Type1533 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetIntegrationsType? Type1534 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsRequestWorkspaceOverrides? Type1534 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAdminUsersInvitesRole? Type1535 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneRequest? Type1535 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAdminUsersInvitesStatus? Type1536 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionRequest? Type1536 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAdminUsersRole? Type1537 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionRequestEncryptionSettings? Type1537 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAdminWorkspacesUsersRole? Type1538 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsDataPlaneRequest? Type1538 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAdminWorkspacesStatus? Type1539 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaRequest? Type1539 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetScimWorkspacesRole? Type1540 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequest? Type1540 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationsListType? Type1541 { get; set; }
+        public global::Portkey.OneOf<int?, string>? Type1541 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpIntegrationCapabilitiesListType? Type1542 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope>? Type1542 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.McpServerCapabilitiesListType? Type1543 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope? Type1543 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetLogsPathFormat? Type1544 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequest? Type1544 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetLogsType? Type1545 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField>? Type1545 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAuditLogsMethod? Type1546 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField? Type1546 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAuditLogsUserType? Type1547 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.IList<global::Portkey.CustomLog>>? Type1547 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateKeysType? Type1548 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CustomLog>? Type1548 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateKeysSubType? Type1549 { get; set; }
+        public global::Portkey.PutLogsExportsRequest? Type1549 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListUsageLimitsPoliciesStatus? Type1550 { get; set; }
+        public global::Portkey.CreateLogsExportsRequest? Type1550 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListUsageLimitsPoliciesType? Type1551 { get; set; }
+        public global::Portkey.ListModelsSort? Type1551 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetUsageLimitsPolicyStatus? Type1552 { get; set; }
+        public global::Portkey.ListModelsOrder? Type1552 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListUsageLimitsPolicyEntitiesStatus? Type1553 { get; set; }
+        public global::Portkey.ListAssistantsOrder? Type1553 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRateLimitsPoliciesStatus? Type1554 { get; set; }
+        public global::Portkey.ListInputItemsOrder? Type1554 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRateLimitsPoliciesType? Type1555 { get; set; }
+        public global::Portkey.ListMessagesOrder? Type1555 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRateLimitsPoliciesUnit? Type1556 { get; set; }
+        public global::Portkey.ListRunsOrder? Type1556 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListRateLimitsPoliciesTarget? Type1557 { get; set; }
+        public global::Portkey.ListRunStepsOrder? Type1557 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetRateLimitsPolicyStatus? Type1558 { get; set; }
+        public global::Portkey.ListVectorStoresOrder? Type1558 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListAccessPoliciesEffect? Type1559 { get; set; }
+        public global::Portkey.ListVectorStoreFilesOrder? Type1559 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsProviderIncludeTotal? Type1560 { get; set; }
+        public global::Portkey.ListVectorStoreFilesFilter? Type1560 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListSecretReferencesManagerType? Type1561 { get; set; }
+        public global::Portkey.ListFilesInVectorStoreBatchOrder? Type1561 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListDeploymentsStatus? Type1562 { get; set; }
+        public global::Portkey.ListFilesInVectorStoreBatchFilter? Type1562 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListDeploymentsType? Type1563 { get; set; }
+        public global::Portkey.GetIntegrationsType? Type1563 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>? Type1564 { get; set; }
+        public global::Portkey.GetAdminUsersInvitesRole? Type1564 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateCollectionsResponse? Type1565 { get; set; }
+        public global::Portkey.GetAdminUsersInvitesStatus? Type1565 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetCollectionsResponse? Type1566 { get; set; }
+        public global::Portkey.GetAdminUsersRole? Type1566 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.CollectionWithDetails>? Type1567 { get; set; }
+        public global::Portkey.GetAdminWorkspacesUsersRole? Type1567 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptResponse? Type1568 { get; set; }
+        public global::Portkey.GetAdminWorkspacesStatus? Type1568 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptResponseObject? Type1569 { get; set; }
+        public global::Portkey.GetScimWorkspacesRole? Type1569 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListPromptsResponse? Type1570 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsRole? Type1570 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PromptSummary>? Type1571 { get; set; }
+        public global::Portkey.McpIntegrationsListType? Type1571 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptResponse? Type1572 { get; set; }
+        public global::Portkey.McpIntegrationCapabilitiesListType? Type1572 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PromptVersionSummary>? Type1573 { get; set; }
+        public global::Portkey.McpServerCapabilitiesListType? Type1573 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptPartialResponse? Type1574 { get; set; }
+        public global::Portkey.GetLogsPathFormat? Type1574 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PromptPartialSummary>? Type1575 { get; set; }
+        public global::Portkey.GetLogsType? Type1575 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdatePromptPartialResponse? Type1576 { get; set; }
+        public global::Portkey.GetAuditLogsMethod? Type1576 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.PromptPartialVersion>? Type1577 { get; set; }
+        public global::Portkey.GetAuditLogsUserType? Type1577 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreatePromptCompletionResponse? Type1578 { get; set; }
+        public global::Portkey.CreateKeysType? Type1578 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionResponse, global::Portkey.CreateCompletionResponse>? Type1579 { get; set; }
+        public global::Portkey.CreateKeysSubType? Type1579 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CreateTranscriptionResponseJson, global::Portkey.CreateTranscriptionResponseVerboseJson>? Type1580 { get; set; }
+        public global::Portkey.ListUsageLimitsPoliciesStatus? Type1580 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CreateTranslationResponseJson, global::Portkey.CreateTranslationResponseVerboseJson>? Type1581 { get; set; }
+        public global::Portkey.ListUsageLimitsPoliciesType? Type1581 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListConfigsResponse? Type1582 { get; set; }
+        public global::Portkey.GetUsageLimitsPolicyStatus? Type1582 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ListConfigsResponseDataItem>? Type1583 { get; set; }
+        public global::Portkey.ListUsageLimitsPolicyEntitiesStatus? Type1583 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListConfigsResponseDataItem? Type1584 { get; set; }
+        public global::Portkey.ListRateLimitsPoliciesStatus? Type1584 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateConfigResponse? Type1585 { get; set; }
+        public global::Portkey.ListRateLimitsPoliciesType? Type1585 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateConfigResponseData? Type1586 { get; set; }
+        public global::Portkey.ListRateLimitsPoliciesUnit? Type1586 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponse? Type1587 { get; set; }
+        public global::Portkey.ListRateLimitsPoliciesTarget? Type1587 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseData? Type1588 { get; set; }
+        public global::Portkey.GetRateLimitsPolicyStatus? Type1588 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseDataConfig? Type1589 { get; set; }
+        public global::Portkey.ListAccessPoliciesEffect? Type1589 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseDataConfigRetry? Type1590 { get; set; }
+        public global::Portkey.GetAnalyticsGroupsProviderIncludeTotal? Type1590 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseDataConfigCache? Type1591 { get; set; }
+        public global::Portkey.ListSecretReferencesManagerType? Type1591 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseDataConfigStrategy? Type1592 { get; set; }
+        public global::Portkey.ListDeploymentsStatus? Type1592 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetConfigResponseDataConfigTarget>? Type1593 { get; set; }
+        public global::Portkey.ListDeploymentsType? Type1593 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetConfigResponseDataConfigTarget? Type1594 { get; set; }
+        public global::Portkey.OneOf<string, global::System.Collections.Generic.Dictionary<string, string>>? Type1594 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateConfigResponse? Type1595 { get; set; }
+        public global::Portkey.CreateCollectionsResponse? Type1595 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.UpdateConfigResponseData? Type1596 { get; set; }
+        public global::Portkey.GetCollectionsResponse? Type1596 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListConfigVersionsResponse? Type1597 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.CollectionWithDetails>? Type1597 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.ListConfigVersionsResponseDataItem>? Type1598 { get; set; }
+        public global::Portkey.CreatePromptResponse? Type1598 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListConfigVersionsResponseDataItem? Type1599 { get; set; }
+        public global::Portkey.CreatePromptResponseObject? Type1599 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetIntegrationsResponse? Type1600 { get; set; }
+        public global::Portkey.ListPromptsResponse? Type1600 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetIntegrationsResponseObject? Type1601 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PromptSummary>? Type1601 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.IntegrationList>? Type1602 { get; set; }
+        public global::Portkey.UpdatePromptResponse? Type1602 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateIntegrationsResponse? Type1603 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PromptVersionSummary>? Type1603 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetProvidersResponse? Type1604 { get; set; }
+        public global::Portkey.CreatePromptPartialResponse? Type1604 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetProvidersResponseObject? Type1605 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PromptPartialSummary>? Type1605 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.Providers>? Type1606 { get; set; }
+        public global::Portkey.UpdatePromptPartialResponse? Type1606 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateProvidersResponse? Type1607 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PromptPartialVersion>? Type1607 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutProvidersResponse? Type1608 { get; set; }
+        public global::Portkey.CreatePromptCompletionResponse? Type1608 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetVirtualKeysResponse? Type1609 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CreateChatCompletionResponse, global::Portkey.CreateCompletionResponse>? Type1609 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetVirtualKeysResponseObject? Type1610 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CreateTranscriptionResponseJson, global::Portkey.CreateTranscriptionResponseVerboseJson>? Type1610 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.VirtualKeys>? Type1611 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CreateTranslationResponseJson, global::Portkey.CreateTranslationResponseVerboseJson>? Type1611 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetVirtualKeysResponse2? Type1612 { get; set; }
+        public global::Portkey.ListConfigsResponse? Type1612 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetVirtualKeysResponseData? Type1613 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ListConfigsResponseDataItem>? Type1613 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysResponse? Type1614 { get; set; }
+        public global::Portkey.ListConfigsResponseDataItem? Type1614 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysResponseData? Type1615 { get; set; }
+        public global::Portkey.CreateConfigResponse? Type1615 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysResponse2? Type1616 { get; set; }
+        public global::Portkey.CreateConfigResponseData? Type1616 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateVirtualKeysResponseData2? Type1617 { get; set; }
+        public global::Portkey.GetConfigResponse? Type1617 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetVirtualKeysResponse3? Type1618 { get; set; }
+        public global::Portkey.GetConfigResponseData? Type1618 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutVirtualKeysResponse2? Type1619 { get; set; }
+        public global::Portkey.GetConfigResponseDataConfig? Type1619 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.PutVirtualKeysResponseData? Type1620 { get; set; }
+        public global::Portkey.GetConfigResponseDataConfigRetry? Type1620 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVirtualKeysResponse2? Type1621 { get; set; }
+        public global::Portkey.GetConfigResponseDataConfigCache? Type1621 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteVirtualKeysResponseData? Type1622 { get; set; }
+        public global::Portkey.GetConfigResponseDataConfigStrategy? Type1622 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAdminUsersInvitesResendResponse? Type1623 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetConfigResponseDataConfigTarget>? Type1623 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetScimWorkspacesResponse? Type1624 { get; set; }
+        public global::Portkey.GetConfigResponseDataConfigTarget? Type1624 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetScimWorkspacesResponseMapping>? Type1625 { get; set; }
+        public global::Portkey.UpdateConfigResponse? Type1625 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetScimWorkspacesResponseMapping? Type1626 { get; set; }
+        public global::Portkey.UpdateConfigResponseData? Type1626 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetScimWorkspacesResponseMappingRole? Type1627 { get; set; }
+        public global::Portkey.ListConfigVersionsResponse? Type1627 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.DeleteScimWorkspacesResponse? Type1628 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.ListConfigVersionsResponseDataItem>? Type1628 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.McpIntegrationWorkspacesListResponse, global::Portkey.McpIntegrationWorkspacesLegacyResponse>? Type1629 { get; set; }
+        public global::Portkey.ListConfigVersionsResponseDataItem? Type1629 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateKeysResponse? Type1630 { get; set; }
+        public global::Portkey.GetIntegrationsResponse? Type1630 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateKeysResponseObject? Type1631 { get; set; }
+        public global::Portkey.GetIntegrationsResponseObject? Type1631 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAccessPolicyResponse? Type1632 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.IntegrationList>? Type1632 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateAccessPolicyResponseObject? Type1633 { get; set; }
+        public global::Portkey.CreateIntegrationsResponse? Type1633 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListAccessPoliciesResponse? Type1634 { get; set; }
+        public global::Portkey.GetProvidersResponse? Type1634 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListAccessPoliciesResponseObject? Type1635 { get; set; }
+        public global::Portkey.GetProvidersResponseObject? Type1635 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicyListItem>? Type1636 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.Providers>? Type1636 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsResponse? Type1637 { get; set; }
+        public global::Portkey.CreateProvidersResponse? Type1637 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsResponseSummary? Type1638 { get; set; }
+        public global::Portkey.PutProvidersResponse? Type1638 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint>? Type1639 { get; set; }
+        public global::Portkey.GetVirtualKeysResponse? Type1639 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint? Type1640 { get; set; }
+        public global::Portkey.GetVirtualKeysResponseObject? Type1640 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsResponseObject? Type1641 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.VirtualKeys>? Type1641 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCostResponse? Type1642 { get; set; }
+        public global::Portkey.GetVirtualKeysResponse2? Type1642 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCostResponseSummary? Type1643 { get; set; }
+        public global::Portkey.GetVirtualKeysResponseData? Type1643 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCostResponseDataPoint>? Type1644 { get; set; }
+        public global::Portkey.CreateVirtualKeysResponse? Type1644 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCostResponseDataPoint? Type1645 { get; set; }
+        public global::Portkey.CreateVirtualKeysResponseData? Type1645 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCostResponseObject? Type1646 { get; set; }
+        public global::Portkey.CreateVirtualKeysResponse2? Type1646 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsLatencyResponse? Type1647 { get; set; }
+        public global::Portkey.CreateVirtualKeysResponseData2? Type1647 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsLatencyResponseSummary? Type1648 { get; set; }
+        public global::Portkey.GetVirtualKeysResponse3? Type1648 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint>? Type1649 { get; set; }
+        public global::Portkey.PutVirtualKeysResponse2? Type1649 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint? Type1650 { get; set; }
+        public global::Portkey.PutVirtualKeysResponseData? Type1650 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsLatencyResponseObject? Type1651 { get; set; }
+        public global::Portkey.DeleteVirtualKeysResponse2? Type1651 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsTokensResponse? Type1652 { get; set; }
+        public global::Portkey.DeleteVirtualKeysResponseData? Type1652 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsTokensResponseSummary? Type1653 { get; set; }
+        public global::Portkey.CreateAdminUsersInvitesResendResponse? Type1653 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint>? Type1654 { get; set; }
+        public global::Portkey.GetScimWorkspacesResponse? Type1654 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint? Type1655 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetScimWorkspacesResponseMapping>? Type1655 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsTokensResponseObject? Type1656 { get; set; }
+        public global::Portkey.GetScimWorkspacesResponseMapping? Type1656 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersResponse? Type1657 { get; set; }
+        public global::Portkey.GetScimWorkspacesResponseMappingRole? Type1657 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersResponseSummary? Type1658 { get; set; }
+        public global::Portkey.DeleteScimWorkspacesResponse? Type1658 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint>? Type1659 { get; set; }
+        public global::Portkey.GetAdminOrganisationSettingsResponse? Type1659 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint? Type1660 { get; set; }
+        public global::Portkey.GetAdminOrganisationSettingsResponseObject? Type1660 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersResponseObject? Type1661 { get; set; }
+        public global::Portkey.PutAdminOrganisationSettingsResponse? Type1661 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponse? Type1662 { get; set; }
+        public global::Portkey.PutAdminOrganisationSettingsResponseObject? Type1662 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseSummary? Type1663 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsResponse? Type1663 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint>? Type1664 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsResponseObject? Type1664 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint? Type1665 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsResponseSsoSettings? Type1665 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseObject? Type1666 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsResponse? Type1666 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsResponse? Type1667 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsResponseObject? Type1667 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsResponseSummary? Type1668 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsJwtResponse? Type1668 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint>? Type1669 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseObject? Type1669 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint? Type1670 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsJwtResponseJwks? Type1670 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsResponseObject? Type1671 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsJwtResponse? Type1671 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsRateResponse? Type1672 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseObject? Type1672 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseSummary? Type1673 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsJwtResponseJwks? Type1673 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint>? Type1674 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimResponse? Type1674 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint? Type1675 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimResponseObject? Type1675 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseObject? Type1676 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimResponseScimSettings? Type1676 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponse? Type1677 { get; set; }
+        public global::Portkey.OneOf<int?, bool?>? Type1677 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseSummary? Type1678 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimResponse? Type1678 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint>? Type1679 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimResponseObject? Type1679 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint? Type1680 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimResponseScimSettings? Type1680 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat>? Type1681 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponse? Type1681 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat? Type1682 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseObject? Type1682 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseObject? Type1683 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping>? Type1683 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponse? Type1684 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping? Type1684 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseSummary? Type1685 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMappingRole? Type1685 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint>? Type1686 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponse? Type1686 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint? Type1687 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseObject? Type1687 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseObject? Type1688 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsScimMappingsResponseRole? Type1688 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponse? Type1689 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponse? Type1689 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseSummary? Type1690 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseObject? Type1690 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint>? Type1691 { get; set; }
+        public global::Portkey.PutAdminOrganisationAuthSettingsScimMappingsResponseRole? Type1691 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint? Type1692 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponse? Type1692 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem>? Type1693 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseObject? Type1693 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem? Type1694 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain>? Type1694 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseObject? Type1695 { get; set; }
+        public global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain? Type1695 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponse? Type1696 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponse? Type1696 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseSummary? Type1697 { get; set; }
+        public global::Portkey.CreateAdminOrganisationAuthSettingsDomainsResponseObject? Type1697 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint>? Type1698 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponse? Type1698 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint? Type1699 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseObject? Type1699 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseObject? Type1700 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsPermissionsResponseWorkspaceOverrides? Type1700 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponse? Type1701 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponse? Type1701 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint>? Type1702 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseObject? Type1702 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint? Type1703 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsPermissionsResponseWorkspaceOverrides? Type1703 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponseObject? Type1704 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponse? Type1704 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksResponse? Type1705 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsDataPlaneResponseObject? Type1705 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseSummary? Type1706 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponse? Type1706 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint>? Type1707 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsDataPlaneResponseObject? Type1707 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint? Type1708 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponse? Type1708 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseObject? Type1709 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseObject? Type1709 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponse? Type1710 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseType? Type1710 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseSummary? Type1711 { get; set; }
+        public global::Portkey.GetAdminOrganisationSecuritySettingsEncryptionResponseProvider? Type1711 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint>? Type1712 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponse? Type1712 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint? Type1713 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseObject? Type1713 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseObject? Type1714 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseType? Type1714 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponse? Type1715 { get; set; }
+        public global::Portkey.PutAdminOrganisationSecuritySettingsEncryptionResponseProvider? Type1715 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseSummary? Type1716 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponse? Type1716 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint>? Type1717 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsDataPlaneResponseObject? Type1717 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint? Type1718 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponse? Type1718 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseObject? Type1719 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsDataPlaneResponseObject? Type1719 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponse? Type1720 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponse? Type1720 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint>? Type1721 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsMetadataSchemaResponseObject? Type1721 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint? Type1722 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponse? Type1722 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseObject? Type1723 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsMetadataSchemaResponseObject? Type1723 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsSummaryCacheResponse? Type1724 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponse? Type1724 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsSummaryCacheResponseSummary? Type1725 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseObject? Type1725 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsSummaryCacheResponseObject? Type1726 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>? Type1726 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsUsersResponse? Type1727 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope? Type1727 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsUsersResponseObject? Type1728 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponse? Type1728 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsUsersResponseDataItem>? Type1729 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseObject? Type1729 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsUsersResponseDataItem? Type1730 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>? Type1730 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsUsersResponseDataItemObject? Type1731 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope? Type1731 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsAiModelsResponse? Type1732 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponse? Type1732 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsAiModelsResponseObject? Type1733 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseObject? Type1733 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem>? Type1734 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField>? Type1734 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem? Type1735 { get; set; }
+        public global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField? Type1735 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItemObject? Type1736 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponse? Type1736 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsProviderResponse? Type1737 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseObject? Type1737 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsProviderResponseObject? Type1738 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField>? Type1738 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsProviderResponseDataItem>? Type1739 { get; set; }
+        public global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField? Type1739 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsProviderResponseDataItem? Type1740 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.McpIntegrationWorkspacesListResponse, global::Portkey.McpIntegrationWorkspacesLegacyResponse>? Type1740 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMetadataResponse? Type1741 { get; set; }
+        public global::Portkey.CreateKeysResponse? Type1741 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMetadataResponseObject? Type1742 { get; set; }
+        public global::Portkey.CreateKeysResponseObject? Type1742 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem>? Type1743 { get; set; }
+        public global::Portkey.CreateAccessPolicyResponse? Type1743 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem? Type1744 { get; set; }
+        public global::Portkey.CreateAccessPolicyResponseObject? Type1744 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMetadataResponseDataItemObject? Type1745 { get; set; }
+        public global::Portkey.ListAccessPoliciesResponse? Type1745 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMcpResponse? Type1746 { get; set; }
+        public global::Portkey.ListAccessPoliciesResponseObject? Type1746 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMcpResponseObject? Type1747 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.AccessPolicyListItem>? Type1747 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsMcpResponseDataItem>? Type1748 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsRequestsResponse? Type1748 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMcpResponseDataItem? Type1749 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsRequestsResponseSummary? Type1749 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsMcpResponseDataItemObject? Type1750 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint>? Type1750 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsA2aResponse? Type1751 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint? Type1751 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsA2aResponseObject? Type1752 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsRequestsResponseObject? Type1752 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsA2aResponseDataItem>? Type1753 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsCostResponse? Type1753 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsA2aResponseDataItem? Type1754 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsCostResponseSummary? Type1754 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsA2aResponseDataItemObject? Type1755 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCostResponseDataPoint>? Type1755 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsWorkspacesResponse? Type1756 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsCostResponseDataPoint? Type1756 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseObject? Type1757 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsCostResponseObject? Type1757 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem>? Type1758 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsLatencyResponse? Type1758 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem? Type1759 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsLatencyResponseSummary? Type1759 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItemObject? Type1760 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint>? Type1760 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.GetModelPricingResponse? Type1761 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint? Type1761 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListSecretReferencesResponse? Type1762 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsLatencyResponseObject? Type1762 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListSecretReferencesResponseObject? Type1763 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsTokensResponse? Type1763 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.SecretReferenceListItem>? Type1764 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsTokensResponseSummary? Type1764 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceResponse? Type1765 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint>? Type1765 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateSecretReferenceResponseObject? Type1766 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint? Type1766 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListDeploymentsResponse? Type1767 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsTokensResponseObject? Type1767 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListDeploymentsResponseObject? Type1768 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersResponse? Type1768 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.DeploymentListItem>? Type1769 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersResponseSummary? Type1769 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListEgressAllowlistResponse? Type1770 { get; set; }
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint>? Type1770 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.ListEgressAllowlistResponseObject? Type1771 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint? Type1771 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Portkey.EgressAllowlistEntry>? Type1772 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersResponseObject? Type1772 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEgressAllowlistEntryResponse? Type1773 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponse? Type1773 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.CreateEgressAllowlistEntryResponseObject? Type1774 { get; set; }
+        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseSummary? Type1774 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint>? Type1775 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint? Type1776 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsUsersRequestsResponseObject? Type1777 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsResponse? Type1778 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsResponseSummary? Type1779 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint>? Type1780 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint? Type1781 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsResponseObject? Type1782 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsRateResponse? Type1783 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseSummary? Type1784 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint>? Type1785 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint? Type1786 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsRateResponseObject? Type1787 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponse? Type1788 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseSummary? Type1789 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint>? Type1790 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint? Type1791 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat>? Type1792 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat? Type1793 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStacksResponseObject? Type1794 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponse? Type1795 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseSummary? Type1796 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint>? Type1797 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint? Type1798 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseObject? Type1799 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponse? Type1800 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseSummary? Type1801 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint>? Type1802 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint? Type1803 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem>? Type1804 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem? Type1805 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseObject? Type1806 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponse? Type1807 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseSummary? Type1808 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint>? Type1809 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint? Type1810 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheHitRateResponseObject? Type1811 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponse? Type1812 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint>? Type1813 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint? Type1814 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsCacheLatencyResponseObject? Type1815 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksResponse? Type1816 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseSummary? Type1817 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint>? Type1818 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint? Type1819 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksResponseObject? Type1820 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponse? Type1821 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseSummary? Type1822 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint>? Type1823 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint? Type1824 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseObject? Type1825 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponse? Type1826 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseSummary? Type1827 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint>? Type1828 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint? Type1829 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseObject? Type1830 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponse? Type1831 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint>? Type1832 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint? Type1833 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseObject? Type1834 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsSummaryCacheResponse? Type1835 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsSummaryCacheResponseSummary? Type1836 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsSummaryCacheResponseObject? Type1837 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsUsersResponse? Type1838 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsUsersResponseObject? Type1839 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsUsersResponseDataItem>? Type1840 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsUsersResponseDataItem? Type1841 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsUsersResponseDataItemObject? Type1842 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsAiModelsResponse? Type1843 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsAiModelsResponseObject? Type1844 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem>? Type1845 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem? Type1846 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItemObject? Type1847 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsProviderResponse? Type1848 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsProviderResponseObject? Type1849 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsProviderResponseDataItem>? Type1850 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsProviderResponseDataItem? Type1851 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMetadataResponse? Type1852 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMetadataResponseObject? Type1853 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem>? Type1854 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem? Type1855 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMetadataResponseDataItemObject? Type1856 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMcpResponse? Type1857 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMcpResponseObject? Type1858 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsMcpResponseDataItem>? Type1859 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMcpResponseDataItem? Type1860 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsMcpResponseDataItemObject? Type1861 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsA2aResponse? Type1862 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsA2aResponseObject? Type1863 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsA2aResponseDataItem>? Type1864 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsA2aResponseDataItem? Type1865 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsA2aResponseDataItemObject? Type1866 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsWorkspacesResponse? Type1867 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseObject? Type1868 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem>? Type1869 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem? Type1870 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItemObject? Type1871 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.GetModelPricingResponse? Type1872 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListSecretReferencesResponse? Type1873 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListSecretReferencesResponseObject? Type1874 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.SecretReferenceListItem>? Type1875 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.CreateSecretReferenceResponse? Type1876 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.CreateSecretReferenceResponseObject? Type1877 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListDeploymentsResponse? Type1878 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListDeploymentsResponseObject? Type1879 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.DeploymentListItem>? Type1880 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListEgressAllowlistResponse? Type1881 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.ListEgressAllowlistResponseObject? Type1882 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.IList<global::Portkey.EgressAllowlistEntry>? Type1883 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.CreateEgressAllowlistEntryResponse? Type1884 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Portkey.CreateEgressAllowlistEntryResponseObject? Type1885 { get; set; }
 
         /// <summary>
         ///
@@ -7759,178 +8203,210 @@ namespace Portkey
         /// <summary>
         ///
         /// </summary>
-        public global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.List<global::Portkey.CustomLog>>? ListType155 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyRequestUserApiKeyAutoCreateScope>? ListType155 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.CustomLog>? ListType156 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsLogExportsRequestDeniedField>? ListType156 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.CollectionWithDetails>? ListType157 { get; set; }
+        public global::Portkey.OneOf<global::Portkey.CustomLog, global::System.Collections.Generic.List<global::Portkey.CustomLog>>? ListType157 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.PromptSummary>? ListType158 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.CustomLog>? ListType158 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.PromptVersionSummary>? ListType159 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.CollectionWithDetails>? ListType159 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.PromptPartialSummary>? ListType160 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PromptSummary>? ListType160 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.PromptPartialVersion>? ListType161 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PromptVersionSummary>? ListType161 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.ListConfigsResponseDataItem>? ListType162 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PromptPartialSummary>? ListType162 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetConfigResponseDataConfigTarget>? ListType163 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PromptPartialVersion>? ListType163 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.ListConfigVersionsResponseDataItem>? ListType164 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.ListConfigsResponseDataItem>? ListType164 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.IntegrationList>? ListType165 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetConfigResponseDataConfigTarget>? ListType165 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.Providers>? ListType166 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.ListConfigVersionsResponseDataItem>? ListType166 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.VirtualKeys>? ListType167 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.IntegrationList>? ListType167 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetScimWorkspacesResponseMapping>? ListType168 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.Providers>? ListType168 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.AccessPolicyListItem>? ListType169 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.VirtualKeys>? ListType169 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint>? ListType170 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetScimWorkspacesResponseMapping>? ListType170 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCostResponseDataPoint>? ListType171 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationAuthSettingsScimMappingsResponseMapping>? ListType171 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint>? ListType172 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationAuthSettingsDomainsResponseDomain>? ListType172 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint>? ListType173 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>? ListType173 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint>? ListType174 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsUserApiKeyResponseUserApiKeyAutoCreateScope>? ListType174 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint>? ListType175 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAdminOrganisationEnforcementsLogExportsResponseDeniedField>? ListType175 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint>? ListType176 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.PutAdminOrganisationEnforcementsLogExportsResponseDeniedField>? ListType176 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint>? ListType177 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.AccessPolicyListItem>? ListType177 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint>? ListType178 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsResponseDataPoint>? ListType178 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat>? ListType179 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCostResponseDataPoint>? ListType179 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint>? ListType180 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsLatencyResponseDataPoint>? ListType180 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint>? ListType181 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsTokensResponseDataPoint>? ListType181 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem>? ListType182 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsUsersResponseDataPoint>? ListType182 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint>? ListType183 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsUsersRequestsResponseDataPoint>? ListType183 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint>? ListType184 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsResponseDataPoint>? ListType184 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint>? ListType185 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsRateResponseDataPoint>? ListType185 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint>? ListType186 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPoint>? ListType186 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint>? ListType187 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStacksResponseDataPointStat>? ListType187 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint>? ListType188 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsErrorsStatusCodesResponseDataPoint>? ListType188 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsUsersResponseDataItem>? ListType189 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPoint>? ListType189 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem>? ListType190 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsRequestsRescuedResponseDataPointRetryItem>? ListType190 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsProviderResponseDataItem>? ListType191 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCacheHitRateResponseDataPoint>? ListType191 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem>? ListType192 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsCacheLatencyResponseDataPoint>? ListType192 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsMcpResponseDataItem>? ListType193 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksResponseDataPoint>? ListType193 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsA2aResponseDataItem>? ListType194 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksScoresResponseDataPoint>? ListType194 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem>? ListType195 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksWeightedResponseDataPoint>? ListType195 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.SecretReferenceListItem>? ListType196 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGraphsFeedbacksAiModelsResponseDataPoint>? ListType196 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.DeploymentListItem>? ListType197 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsUsersResponseDataItem>? ListType197 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.List<global::Portkey.EgressAllowlistEntry>? ListType198 { get; set; }
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsAiModelsResponseDataItem>? ListType198 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsProviderResponseDataItem>? ListType199 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsMetadataResponseDataItem>? ListType200 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsMcpResponseDataItem>? ListType201 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsA2aResponseDataItem>? ListType202 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.GetAnalyticsGroupsWorkspacesResponseDataItem>? ListType203 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.SecretReferenceListItem>? ListType204 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.DeploymentListItem>? ListType205 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::System.Collections.Generic.List<global::Portkey.EgressAllowlistEntry>? ListType206 { get; set; }
     }
 }
