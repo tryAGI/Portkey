@@ -59,7 +59,8 @@ namespace Portkey
             ref string content);
 
         /// <summary>
-        /// Get All
+        /// Get All<br/>
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>
@@ -85,7 +86,8 @@ namespace Portkey
             return __response.Body;
         }
         /// <summary>
-        /// Get All
+        /// Get All<br/>
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>

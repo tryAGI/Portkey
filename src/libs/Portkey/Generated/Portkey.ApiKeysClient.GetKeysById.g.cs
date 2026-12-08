@@ -40,11 +40,13 @@ namespace Portkey
             };
         partial void PrepareGetKeysByIdArguments(
             global::System.Net.Http.HttpClient httpClient,
-            ref global::System.Guid id);
+            ref global::System.Guid id,
+            ref bool? reveal);
         partial void PrepareGetKeysByIdRequest(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpRequestMessage httpRequestMessage,
-            global::System.Guid id);
+            global::System.Guid id,
+            bool? reveal);
         partial void ProcessGetKeysByIdResponse(
             global::System.Net.Http.HttpClient httpClient,
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
@@ -55,19 +57,26 @@ namespace Portkey
             ref string content);
 
         /// <summary>
-        /// Get API Keys
+        /// Get API Keys<br/>
+        /// Retrieves an API key. The key value is masked unless `reveal=true` is set.<br/>
+        /// `reveal=true` returns the raw key only to signed-in users with `update` permission on that key type. Workspace-user keys can be revealed only by their owner. Requests authenticated with an API key or OAuth token, and callers without permission, get the masked value. Each reveal is recorded in the audit logs with the API key ID.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="reveal">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Portkey.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Portkey.ApiKeyObject> GetKeysByIdAsync(
             global::System.Guid id,
+            bool? reveal = default,
             global::Portkey.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
             var __response = await GetKeysByIdAsResponseAsync(
                 id: id,
+                reveal: reveal,
                 requestOptions: requestOptions,
                 cancellationToken: cancellationToken
             ).ConfigureAwait(false);
@@ -75,14 +84,20 @@ namespace Portkey
             return __response.Body;
         }
         /// <summary>
-        /// Get API Keys
+        /// Get API Keys<br/>
+        /// Retrieves an API key. The key value is masked unless `reveal=true` is set.<br/>
+        /// `reveal=true` returns the raw key only to signed-in users with `update` permission on that key type. Workspace-user keys can be revealed only by their owner. Requests authenticated with an API key or OAuth token, and callers without permission, get the masked value. Each reveal is recorded in the audit logs with the API key ID.
         /// </summary>
         /// <param name="id"></param>
+        /// <param name="reveal">
+        /// Default Value: false
+        /// </param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
         /// <exception cref="global::Portkey.ApiException"></exception>
         public async global::System.Threading.Tasks.Task<global::Portkey.AutoSDKHttpResponse<global::Portkey.ApiKeyObject>> GetKeysByIdAsResponseAsync(
             global::System.Guid id,
+            bool? reveal = default,
             global::Portkey.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default)
         {
@@ -90,7 +105,8 @@ namespace Portkey
                 client: HttpClient);
             PrepareGetKeysByIdArguments(
                 httpClient: HttpClient,
-                id: ref id);
+                id: ref id,
+                reveal: ref reveal);
 
 
             var __authorizations = global::Portkey.EndPointSecurityResolver.ResolveAuthorizations(
@@ -120,6 +136,9 @@ namespace Portkey
                                 baseUri: ResolveBaseUri(
                                 servers: s_GetKeysByIdServers,
                                 defaultBaseUrl: "https://api.portkey.ai/v1"));
+                            __pathBuilder
+                                .AddOptionalParameter("reveal", reveal?.ToString().ToLowerInvariant())
+                                ;
                             var __path = __pathBuilder.ToString();
                 __path = global::Portkey.AutoSDKRequestOptionsSupport.AppendQueryParameters(
                     path: __path,
@@ -160,7 +179,8 @@ namespace Portkey
                 PrepareGetKeysByIdRequest(
                     httpClient: HttpClient,
                     httpRequestMessage: __httpRequest,
-                    id: id);
+                    id: id,
+                    reveal: reveal);
 
                 return __httpRequest;
             }

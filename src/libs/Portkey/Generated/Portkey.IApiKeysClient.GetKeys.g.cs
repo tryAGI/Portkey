@@ -5,7 +5,8 @@ namespace Portkey
     public partial interface IApiKeysClient
     {
         /// <summary>
-        /// Get All
+        /// Get All<br/>
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>
@@ -20,7 +21,8 @@ namespace Portkey
             global::Portkey.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Get All
+        /// Get All<br/>
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>
