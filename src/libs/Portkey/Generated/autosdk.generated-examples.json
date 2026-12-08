@@ -345,7 +345,7 @@
       "Order": 32,
       "Title": "Get All",
       "Slug": "get-all",
-      "Description": "Generated from OpenAPI examples.",
+      "Description": "Lists API keys. Key values are always masked in list responses. To get a raw key, call \u0060GET /api-keys/{id}\u0060 with \u0060reveal=true\u0060.",
       "Language": "csharp",
       "Code": "using var client = new PortkeyClient(apiKey);\n\nvar response = await client.ApiKeys.GetKeysAsync(\n    pageSize: \u00221\u0022,\n    currentPage: \u00220\u0022,\n    workspaceId: \u0022ws-shared-123\u0022\n);",
       "Format": "sdk",
