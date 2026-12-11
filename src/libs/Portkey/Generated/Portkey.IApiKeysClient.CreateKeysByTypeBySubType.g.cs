@@ -6,7 +6,8 @@ namespace Portkey
     {
         /// <summary>
         /// Create API Keys<br/>
-        /// Creates a new API key.
+        /// Creates a new API key.<br/>
+        /// The `allowed_ips` field (IP/CIDR allowlist) is only supported on organisation service API keys (`type=organisation`, `sub-type=service`). Passing it for any other key type returns a validation error.
         /// </summary>
         /// <param name="type"></param>
         /// <param name="subType"></param>
@@ -23,7 +24,8 @@ namespace Portkey
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create API Keys<br/>
-        /// Creates a new API key.
+        /// Creates a new API key.<br/>
+        /// The `allowed_ips` field (IP/CIDR allowlist) is only supported on organisation service API keys (`type=organisation`, `sub-type=service`). Passing it for any other key type returns a validation error.
         /// </summary>
         /// <param name="type"></param>
         /// <param name="subType"></param>
@@ -40,7 +42,8 @@ namespace Portkey
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create API Keys<br/>
-        /// Creates a new API key.
+        /// Creates a new API key.<br/>
+        /// The `allowed_ips` field (IP/CIDR allowlist) is only supported on organisation service API keys (`type=organisation`, `sub-type=service`). Passing it for any other key type returns a validation error.
         /// </summary>
         /// <param name="type"></param>
         /// <param name="subType"></param>
@@ -70,6 +73,10 @@ namespace Portkey
         /// </param>
         /// <param name="defaults"></param>
         /// <param name="alertEmails"></param>
+        /// <param name="allowedIps">
+        /// IP addresses or CIDR ranges (IPv4/IPv6) allowed to use this API key. Only supported on organisation service API keys. Omit or set to null for no IP restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </param>
         /// <param name="expiresAt">
         /// ISO 8601 datetime at which this key expires. Must not exceed the org/workspace maximum TTL if configured.<br/>
         /// Example: 2026-12-31T23:59:59Z
@@ -93,6 +100,7 @@ namespace Portkey
             global::Portkey.UsageLimits? usageLimits = default,
             global::Portkey.CreateApiKeyObjectDefaults? defaults = default,
             global::System.Collections.Generic.IList<string>? alertEmails = default,
+            global::System.Collections.Generic.IList<string>? allowedIps = default,
             global::System.DateTime? expiresAt = default,
             global::Portkey.CreateApiKeyObjectRotationPolicy? rotationPolicy = default,
             global::Portkey.AutoSDKRequestOptions? requestOptions = default,
