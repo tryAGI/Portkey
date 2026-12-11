@@ -323,7 +323,7 @@
       "Order": 30,
       "Title": "Create API Keys",
       "Slug": "create-api-keys",
-      "Description": "Creates a new API key.",
+      "Description": "Creates a new API key.\n\nThe \u0060allowed_ips\u0060 field (IP/CIDR allowlist) is only supported on organisation service API keys (\u0060type=organisation\u0060, \u0060sub-type=service\u0060). Passing it for any other key type returns a validation error.",
       "Language": "csharp",
       "Code": "using var client = new PortkeyClient(apiKey);\n\nvar request = global::System.Text.Json.JsonSerializer.Deserialize\u003Cglobal::Portkey.CreateApiKeyObject\u003E(\n    @\u0022{\n  \u0022\u0022name\u0022\u0022: \u0022\u0022API_KEY_NAME_0909\u0022\u0022,\n  \u0022\u0022scopes\u0022\u0022: [\n    \u0022\u0022completions.write\u0022\u0022\n  ]\n}\u0022)!;\n\nvar response = await client.ApiKeys.CreateKeysByTypeBySubTypeAsync(\n    type: global::Portkey.CreateKeysType.Organisation,\n    subType: global::Portkey.CreateKeysSubType.User,\n    request: request\n);",
       "Format": "sdk",

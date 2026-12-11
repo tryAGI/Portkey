@@ -58,6 +58,10 @@ namespace Portkey
         /// </param>
         /// <param name="defaults"></param>
         /// <param name="alertEmails"></param>
+        /// <param name="allowedIps">
+        /// IP addresses or CIDR ranges (IPv4/IPv6) allowed to use this API key. Only supported on organisation service API keys. Set to null to remove the restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </param>
         /// <param name="expiresAt">
         /// ISO 8601 datetime at which this key expires.<br/>
         /// Example: 2026-12-31T23:59:59Z
@@ -78,6 +82,7 @@ namespace Portkey
             global::System.Collections.Generic.IList<string>? scopes = default,
             global::Portkey.UpdateApiKeyObjectDefaults? defaults = default,
             global::System.Collections.Generic.IList<string>? alertEmails = default,
+            global::System.Collections.Generic.IList<string>? allowedIps = default,
             global::System.DateTime? expiresAt = default,
             global::Portkey.UpdateApiKeyObjectRotationPolicy? rotationPolicy = default,
             global::Portkey.AutoSDKRequestOptions? requestOptions = default,

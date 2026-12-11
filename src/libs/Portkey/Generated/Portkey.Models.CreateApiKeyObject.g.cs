@@ -80,6 +80,14 @@ namespace Portkey
         public global::System.Collections.Generic.IList<string>? AlertEmails { get; set; }
 
         /// <summary>
+        /// IP addresses or CIDR ranges (IPv4/IPv6) allowed to use this API key. Only supported on organisation service API keys. Omit or set to null for no IP restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </summary>
+        /// <example>[203.0.113.10, 198.51.100.0/24]</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("allowed_ips")]
+        public global::System.Collections.Generic.IList<string>? AllowedIps { get; set; }
+
+        /// <summary>
         /// ISO 8601 datetime at which this key expires. Must not exceed the org/workspace maximum TTL if configured.<br/>
         /// Example: 2026-12-31T23:59:59Z
         /// </summary>
@@ -128,6 +136,10 @@ namespace Portkey
         /// </param>
         /// <param name="defaults"></param>
         /// <param name="alertEmails"></param>
+        /// <param name="allowedIps">
+        /// IP addresses or CIDR ranges (IPv4/IPv6) allowed to use this API key. Only supported on organisation service API keys. Omit or set to null for no IP restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </param>
         /// <param name="expiresAt">
         /// ISO 8601 datetime at which this key expires. Must not exceed the org/workspace maximum TTL if configured.<br/>
         /// Example: 2026-12-31T23:59:59Z
@@ -149,6 +161,7 @@ namespace Portkey
             global::Portkey.UsageLimits? usageLimits,
             global::Portkey.CreateApiKeyObjectDefaults? defaults,
             global::System.Collections.Generic.IList<string>? alertEmails,
+            global::System.Collections.Generic.IList<string>? allowedIps,
             global::System.DateTime? expiresAt,
             global::Portkey.CreateApiKeyObjectRotationPolicy? rotationPolicy)
         {
@@ -162,6 +175,7 @@ namespace Portkey
             this.Scopes = scopes ?? throw new global::System.ArgumentNullException(nameof(scopes));
             this.Defaults = defaults;
             this.AlertEmails = alertEmails;
+            this.AllowedIps = allowedIps;
             this.ExpiresAt = expiresAt;
             this.RotationPolicy = rotationPolicy;
         }

@@ -135,6 +135,14 @@ namespace Portkey
         public global::System.Collections.Generic.IList<string>? AlertEmails { get; set; }
 
         /// <summary>
+        /// IP addresses or CIDR ranges allowed to use this API key. Null or omitted means no IP restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </summary>
+        /// <example>[203.0.113.10, 198.51.100.0/24]</example>
+        [global::System.Text.Json.Serialization.JsonPropertyName("allowed_ips")]
+        public global::System.Collections.Generic.IList<string>? AllowedIps { get; set; }
+
+        /// <summary>
         ///
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("expires_at")]
@@ -205,6 +213,10 @@ namespace Portkey
         /// </param>
         /// <param name="defaults"></param>
         /// <param name="alertEmails"></param>
+        /// <param name="allowedIps">
+        /// IP addresses or CIDR ranges allowed to use this API key. Null or omitted means no IP restriction.<br/>
+        /// Example: [203.0.113.10, 198.51.100.0/24]
+        /// </param>
         /// <param name="expiresAt"></param>
         /// <param name="object">
         /// Example: api-key
@@ -231,6 +243,7 @@ namespace Portkey
             global::System.Collections.Generic.IList<string>? scopes,
             global::Portkey.ApiKeyObjectDefaults? defaults,
             global::System.Collections.Generic.IList<string>? alertEmails,
+            global::System.Collections.Generic.IList<string>? allowedIps,
             global::System.DateTime? expiresAt,
             global::Portkey.ApiKeyObjectObject? @object)
         {
@@ -252,6 +265,7 @@ namespace Portkey
             this.Scopes = scopes;
             this.Defaults = defaults;
             this.AlertEmails = alertEmails;
+            this.AllowedIps = allowedIps;
             this.ExpiresAt = expiresAt;
             this.Object = @object;
         }
