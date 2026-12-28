@@ -60,7 +60,7 @@ namespace Portkey
 
         /// <summary>
         /// Get All<br/>
-        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `POST /api-keys/{id}/reveal`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>
@@ -87,7 +87,7 @@ namespace Portkey
         }
         /// <summary>
         /// Get All<br/>
-        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `GET /api-keys/{id}` with `reveal=true`.
+        /// Lists API keys. Key values are always masked in list responses. To get a raw key, call `POST /api-keys/{id}/reveal`.
         /// </summary>
         /// <param name="pageSize"></param>
         /// <param name="currentPage"></param>
